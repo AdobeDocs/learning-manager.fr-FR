@@ -7,9 +7,9 @@ exl-id: ae9251b6-5326-42c2-881e-2ab3393d9e17
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: ba51f210cd63e074c009aa167173cfee35a44fe1
+source-git-commit: ef9a0b2025b894d8bf1211ab868d6a8e21426570
 workflow-type: tm+mt
-source-wordcount: '40347'
+source-wordcount: '40424'
 ht-degree: 55%
 ---
 # Notes de mise à jour de Adobe Learning Manager
@@ -64,6 +64,10 @@ Live Hub prend désormais en charge les sessions de 5 000 participants maximum, 
 **Serveur de protocole de contexte de modèle pour l&#39;Assistant Élève :** les élèves peuvent accéder à Learning Manager à partir d&#39;outils qu&#39;ils utilisent déjà, tels que ChatGPT, Claude et des agents personnalisés, via un serveur MCP (Model Context Protocol). Les administrateurs configurent le serveur dans l’application Administrateur d’intégration. Elle fournit des fonctionnalités de recherche, de liste des inscriptions, d’obtention d’objet d’apprentissage, d’obtention de profil utilisateur, de réponse aux questions sur le contenu d’apprentissage et d’obtention de parcours d’apprentissage personnalisé.
 
 [En savoir plus](/help/migrated/integration-admin/feature-summary/configure-alm-mcp-server.md)
+
+Prise en charge de **LTI pour NRPS :** Adobe Learning Manager lit désormais les attributs personnalisés de l&#39;élève via le point de terminaison facultatif Noms et services de provisionnement de rôle de l&#39;interopérabilité des outils d&#39;apprentissage. Il les lit également à partir de la demande de lancement. Les attributs tels que le pays ou la ville sont stockés dans des champs de profil regroupables. Les paramètres de lancement nécessitent un préfixe obligatoire afin que Adobe Learning Manager les reconnaisse. Certains systèmes d’apprentissage, tels que Moodle, ne prennent pas en charge ce point de terminaison. Pour en savoir plus, consultez la documentation d’intégration.
+
+[En savoir plus](/help/migrated/integration-admin/feature-summary/lti-support-for-nrps.md)
 
 **Email Builder pour les cours et les instances :** l’expérience complète d’Email Builder est désormais disponible pour les e-mails au niveau du cours et de l’instance. Les administrateurs définissent les mises en page et les modèles de compte, et les auteurs personnalisent les e-mails des cours et des instances tout en héritant de la mise en page et du formatage. Un modèle est lié à la mise en page disponible la plus proche et vous pouvez dissocier un modèle pour le modifier indépendamment. Les paramètres de **bannière** et de **signature** sont passés de l&#39;onglet **Paramètres**, qui a été supprimé, à la **Disposition globale**. Si Email Builder est déjà activé pour votre compte, vous recevez automatiquement ces modifications.
 
@@ -320,7 +324,7 @@ Seule la ligne d’en-tête est affectée ; les données d’emplacement sous-ja
 **L’instructeur ne peut pas rejoindre la salle de classe virtuelle entre les modules**
 Les instructeurs ne peuvent pas rejoindre la salle de classe virtuelle lorsqu’ils tentent d’entrer dans une salle en dehors de l’heure planifiée pour le module de cours qui leur est attribué.
 
-Adobe Learning Manager utilise une seule salle de classe virtuelle pour tous les modules d’un cours. Lorsqu&#39;un instructeur lance l&#39;espace, la session est associée au module lié à l&#39;URL de jointure de cet instructeur. Toute demande de jointure ultérieure doit correspondre au module actif associé à l&#39;espace. Si un autre instructeur tente de rejoindre la session à l’aide d’un lien de jointure d’un autre module alors qu’un autre module est actif, l’accès à la salle est refusé. Un seul module peut être actif dans la salle partagée à la fois.
+Adobe Learning Manager utilise une seule salle de classe virtuelle pour tous les modules d’un cours. Lorsqu&#39;un instructeur lance l&#39;espace, la session est associée au module lié à l&#39;URL de jointure de cet instructeur. Toute demande de jointure ultérieure doit correspondre au module actif associé à l&#39;espace. Si un autre instructeur tente de rejoindre la session à l&#39;aide d&#39;un lien de jointure d&#39;un autre module alors qu&#39;un autre module est actif, l&#39;accès à la salle est refusé. Un seul module peut être actif dans la salle partagée à la fois.
 
 Ce comportement est attendu dans la version actuelle. Des améliorations permettant aux instructeurs de cours de rejoindre la salle, quel que soit le module actif, sont prévues pour une prochaine version.
 
@@ -349,7 +353,7 @@ Dans Adobe Learning Manager, les élèves peuvent rejoindre une session Live Hub
 **L&#39;instructeur ne peut pas rejoindre un module déjà utilisé**
 Lorsque les instructeurs tentent de lancer deux modules de cours qui utilisent la même salle de classe virtuelle en même temps, seul le premier instructeur peut entrer avec succès dans la salle.
 
-Adobe Learning Manager utilise une seule salle de classe virtuelle partagée pour une instance de cours. Lorsque le premier instructeur rejoint l&#39;espace, celui-ci est associé à son module. Les demandes de jointure supplémentaires sont validées par rapport au module actif. Si un autre instructeur tente de participer à l’aide d’un lien de module différent, l’accès est refusé. Par conséquent, des sessions simultanées dirigées par un instructeur ne peuvent pas être menées au sein de la même instance de cours à l’aide de modules distincts qui partagent une salle.
+Adobe Learning Manager utilise une seule salle de classe virtuelle partagée pour une instance de cours. Lorsque le premier instructeur rejoint l&#39;espace, celui-ci est associé au module de cet instructeur. Les demandes de jointure supplémentaires sont validées par rapport au module actif. Si un autre instructeur tente de participer à l’aide d’un lien de module différent, l’accès est refusé. Par conséquent, des sessions simultanées dirigées par un instructeur ne peuvent pas être menées au sein de la même instance de cours à l’aide de modules distincts qui partagent une salle.
 
 Ce comportement est attendu dans la version actuelle et est cohérent avec l&#39;architecture d&#39;espace existante. La fonctionnalité est en cours d’examen pour une amélioration future sur la base des commentaires des clients.
 
