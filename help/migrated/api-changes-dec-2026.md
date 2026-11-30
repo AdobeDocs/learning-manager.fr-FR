@@ -3,9 +3,9 @@ description: Découvrez comment utiliser les paramètres d’abonnement au forum
 jcr-language: en_us
 title: Modifications apportées aux API en novembre 2026
 exl-id: 9b2d3856-810c-4352-bf18-667f698d4d70
-source-git-commit: 4234f3cc3b9d77a7f9d197d2df2160ec62edd6d6
+source-git-commit: 030a9e5a75f26d10140d086ec7f00c293fe68641
 workflow-type: tm+mt
-source-wordcount: '5724'
+source-wordcount: '9743'
 ht-degree: 4%
 ---
 
@@ -743,25 +743,25 @@ vrai. False par défaut.
 
 **Corps de la réponse**
 
-&lbrace;
+{
 
-« links » : &lbrace;
+« links » : {
 
 « self » : « [https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page\[limit\]=10&amp;filter.loTypes=course&amp;sort=dateEnrolled&amp;includeHierarchicalEnrollments=false&amp;includeMultiInstanceEnrollments=true](https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page%5blimit%5d=10&filter.loTypes=course&sort=dateEnrolled&includeHierarchicalEnrollments=false&includeMultiInstanceEnrollments=true) »,
 
-« next » : « [https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page\[limit\]=10&amp;filter.loTypes=course&amp;sort=dateEnrolled&amp;includeHierarchicalEnrollments=false&amp;includeMultiInstanceEnrollments=true&amp;page\[cursor\]=eyJjb3Vyc2VNdWx0aSI6MCwiam9iQWlkIjowLCJjb3Vyc2UiOjOjOjOjEwLCJsZWFybmluZ1B2dyYcn0i&rbrace; »](https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page%5blimit%5d=10&filter.loTypes=course&sort=dateEnrolled&includeHierarchicalEnrollments=false&includeMultiInstanceEnrollments=true&page%5bcursor%5d=eyJjb3Vyc2VNdWx0aSI6MCwiam9iQWlkIjowLCJjb3Vyc2UiOjEwLCJsZWFybmluZ1Byb2dyYW0iOjAsImNlcnRpZmljYXRpb24iOjB9)
+« next » : « [https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page\[limit\]=10&amp;filter.loTypes=course&amp;sort=dateEnrolled&amp;includeHierarchicalEnrollments=false&amp;includeMultiInstanceEnrollments=true&amp;page\[cursor\]=eyJjb3Vyc2VNdWx0aSI6MCwiam9iQWlkIjowLCJjb3Vyc2UiOjOjOjOjEwLCJsZWFybmluZ1B2dyYcn0i} »](https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page%5blimit%5d=10&filter.loTypes=course&sort=dateEnrolled&includeHierarchicalEnrollments=false&includeMultiInstanceEnrollments=true&page%5bcursor%5d=eyJjb3Vyc2VNdWx0aSI6MCwiam9iQWlkIjowLCJjb3Vyc2UiOjEwLCJsZWFybmluZ1Byb2dyYW0iOjAsImNlcnRpZmljYXRpb24iOjB9)
 
-&rbrace;,
+},
 
-« data » : \&lbrack;
+« data » : \[
 
-&lbrace;
+{
 
 « id »: « course:15067_30122_3400468 »,
 
 « type »: « learningObjectInstanceEnenrollment »,
 
-« attributes » : &lbrace;
+« attributes » : {
 
 « completionDeadline » : « 2026-02-24T10:50:45.000Z »,
 
@@ -775,73 +775,73 @@ vrai. False par défaut.
 
 « state »: « APPROBATION_EN_ATTENTE »
 
-&rbrace;,
+},
 
-« relations » : &lbrace;
+« relations » : {
 
-« learner » : &lbrace;
+« learner » : {
 
-« data » : &lbrace;
+« data » : {
 
 « id »: « 3400468 »,
 
 « type »: « utilisateur »
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-« learningObject » : &lbrace;
+« learningObject » : {
 
-« data » : &lbrace;
+« data » : {
 
 « id »: « course:15067 »,
 
 « type »: « learningObject »
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-« loInstance » : &lbrace;
+« loInstance » : {
 
-« data » : &lbrace;
+« data » : {
 
 « id »: « course:15067_30122 »,
 
 « type »: « learningObjectInstance »
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-« loResourceGrades » : &lbrace;
+« loResourceGrades » : {
 
-« data » : \&lbrack;
+« data » : \[
 
-&lbrace;
+{
 
 « id »: « course:15067_30122_41715_1_3400468 »,
 
 « type »: « learningObjectResourceGrade »
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&lbrace;
+{
 
 « id »: « course:1108800_1997400_3400468 »,
 
 « type »: « learningObjectInstanceEnenrollment »,
 
-« attributes » : &lbrace;
+« attributes » : {
 
 « enrollmentSource »: « SELF_ENROLL »,
 
@@ -853,73 +853,73 @@ vrai. False par défaut.
 
 « state »: « APPROBATION_EN_ATTENTE »
 
-&rbrace;,
+},
 
-« relations » : &lbrace;
+« relations » : {
 
-« learner » : &lbrace;
+« learner » : {
 
-« data » : &lbrace;
+« data » : {
 
 « id »: « 3400468 »,
 
 « type »: « utilisateur »
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-« learningObject » : &lbrace;
+« learningObject » : {
 
-« data » : &lbrace;
+« data » : {
 
 « id »: « course:1108800 »,
 
 « type »: « learningObject »
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-« loInstance » : &lbrace;
+« loInstance » : {
 
-« data » : &lbrace;
+« data » : {
 
 « id »: « course:1108800_1997400 »,
 
 « type »: « learningObjectInstance »
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-« loResourceGrades » : &lbrace;
+« loResourceGrades » : {
 
-« data » : \&lbrack;
+« data » : \[
 
-&lbrace;
+{
 
 « id »: « course:1108800_1997400_2174574_0_3400468 »,
 
 « type »: « learningObjectResourceGrade »
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&lbrace;
+{
 
 « id »: « course:2027668_3707328_3400468 »,
 
 « type »: « learningObjectInstanceEnenrollment »,
 
-« attributes » : &lbrace;
+« attributes » : {
 
 « enrollmentSource »: « MGR_APPROVAL »,
 
@@ -931,73 +931,73 @@ vrai. False par défaut.
 
 « state »: « APPROBATION_EN_ATTENTE »
 
-&rbrace;,
+},
 
-« relations » : &lbrace;
+« relations » : {
 
-« learner » : &lbrace;
+« learner » : {
 
-« data » : &lbrace;
+« data » : {
 
 « id »: « 3400468 »,
 
 « type »: « utilisateur »
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-« learningObject » : &lbrace;
+« learningObject » : {
 
-« data » : &lbrace;
+« data » : {
 
 « id »: « course:2027668 »,
 
 « type »: « learningObject »
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-« loInstance » : &lbrace;
+« loInstance » : {
 
-« data » : &lbrace;
+« data » : {
 
 « id »: « course:2027668_3707328 »,
 
 « type »: « learningObjectInstance »
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-« loResourceGrades » : &lbrace;
+« loResourceGrades » : {
 
-« data » : \&lbrack;
+« data » : \[
 
-&lbrace;
+{
 
 « id »: « course:2027668_3707328_2665897_0_3400468 »,
 
 « type »: « learningObjectResourceGrade »
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&lbrace;
+{
 
 « id »: « course:2030067_3709862_3400468 »,
 
 « type »: « learningObjectInstanceEnenrollment »,
 
-« attributes » : &lbrace;
+« attributes » : {
 
 « enrollmentSource »: « MGR_APPROVAL »,
 
@@ -1009,73 +1009,73 @@ vrai. False par défaut.
 
 « state »: « APPROBATION_EN_ATTENTE »
 
-&rbrace;,
+},
 
-« relations » : &lbrace;
+« relations » : {
 
-« learner » : &lbrace;
+« learner » : {
 
-« data » : &lbrace;
+« data » : {
 
 « id »: « 3400468 »,
 
 « type »: « utilisateur »
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-« learningObject » : &lbrace;
+« learningObject » : {
 
-« data » : &lbrace;
+« data » : {
 
 « id »: « course:2030067 »,
 
 « type »: « learningObject »
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-« loInstance » : &lbrace;
+« loInstance » : {
 
-« data » : &lbrace;
+« data » : {
 
 « id »: « course:2030067_3709862 »,
 
 « type »: « learningObjectInstance »
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-« loResourceGrades » : &lbrace;
+« loResourceGrades » : {
 
-« data » : \&lbrack;
+« data » : \[
 
-&lbrace;
+{
 
 « id »: « course:2030067_3709862_2668467_0_3400468 »,
 
 « type »: « learningObjectResourceGrade »
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&lbrace;
+{
 
 « id »: « course:3081896_5749155_3400468 »,
 
 « type »: « learningObjectInstanceEnenrollment »,
 
-« attributes » : &lbrace;
+« attributes » : {
 
 « enrollmentSource »: « MGR_APPROVAL »,
 
@@ -1087,81 +1087,81 @@ vrai. False par défaut.
 
 « state »: « APPROBATION_EN_ATTENTE »
 
-&rbrace;,
+},
 
-« relations » : &lbrace;
+« relations » : {
 
-« learner » : &lbrace;
+« learner » : {
 
-« data » : &lbrace;
+« data » : {
 
 « id »: « 3400468 »,
 
 « type »: « utilisateur »
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-« learningObject » : &lbrace;
+« learningObject » : {
 
-« data » : &lbrace;
+« data » : {
 
 « id »: « course:3081896 »,
 
 « type »: « learningObject »
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-« loInstance » : &lbrace;
+« loInstance » : {
 
-« data » : &lbrace;
+« data » : {
 
 « id »: « course:3081896_5749155 »,
 
 « type »: « learningObjectInstance »
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-« loResourceGrades » : &lbrace;
+« loResourceGrades » : {
 
-« data » : \&lbrack;
+« data » : \[
 
-&lbrace;
+{
 
 « id »: « course:3081896_5749155_3737554_0_3400468 »,
 
 « type »: « learningObjectResourceGrade »
 
-&rbrace;,
+},
 
-&lbrace;
+{
 
 « id »: « course:3081896_5749155_3737555_0_3400468 »,
 
 « type »: « learningObjectResourceGrade »
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&lbrace;
+{
 
 « id »: « course:2037893_3717940_3400468 »,
 
 « type »: « learningObjectInstanceEnenrollment »,
 
-« attributes » : &lbrace;
+« attributes » : {
 
 « enrollmentSource »: « MGR_APPROVAL »,
 
@@ -1173,73 +1173,73 @@ vrai. False par défaut.
 
 « state »: « APPROBATION_EN_ATTENTE »
 
-&rbrace;,
+},
 
-« relations » : &lbrace;
+« relations » : {
 
-« learner » : &lbrace;
+« learner » : {
 
-« data » : &lbrace;
+« data » : {
 
 « id »: « 3400468 »,
 
 « type »: « utilisateur »
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-« learningObject » : &lbrace;
+« learningObject » : {
 
-« data » : &lbrace;
+« data » : {
 
 « id »: « course:2037893 »,
 
 « type »: « learningObject »
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-« loInstance » : &lbrace;
+« loInstance » : {
 
-« data » : &lbrace;
+« data » : {
 
 « id »: « course:2037893_3717940 »,
 
 « type »: « learningObjectInstance »
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-« loResourceGrades » : &lbrace;
+« loResourceGrades » : {
 
-« data » : \&lbrack;
+« data » : \[
 
-&lbrace;
+{
 
 « id »: « course:2037893_3717940_3676856_0_3400468 »,
 
 « type »: « learningObjectResourceGrade »
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&lbrace;
+{
 
 « id »: « course:3049434_5713130_3400468 »,
 
 « type »: « learningObjectInstanceEnenrollment »,
 
-« attributes » : &lbrace;
+« attributes » : {
 
 « completionDeadline » : « 2020-05-05T18:29:59.000Z »,
 
@@ -1253,73 +1253,73 @@ vrai. False par défaut.
 
 « state »: « APPROBATION_EN_ATTENTE »
 
-&rbrace;,
+},
 
-« relations » : &lbrace;
+« relations » : {
 
-« learner » : &lbrace;
+« learner » : {
 
-« data » : &lbrace;
+« data » : {
 
 « id »: « 3400468 »,
 
 « type »: « utilisateur »
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-« learningObject » : &lbrace;
+« learningObject » : {
 
-« data » : &lbrace;
+« data » : {
 
 « id »: « course:3049434 »,
 
 « type »: « learningObject »
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-« loInstance » : &lbrace;
+« loInstance » : {
 
-« data » : &lbrace;
+« data » : {
 
 « id »: « course:3049434_5713130 »,
 
 « type »: « learningObjectInstance »
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-« loResourceGrades » : &lbrace;
+« loResourceGrades » : {
 
-« data » : \&lbrack;
+« data » : \[
 
-&lbrace;
+{
 
 « id »: « course:3049434_5713130_3693595_0_3400468 »,
 
 « type »: « learningObjectResourceGrade »
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&lbrace;
+{
 
 « id »: « course:2001397_3679403_3400468 »,
 
 « type »: « learningObjectInstanceEnenrollment »,
 
-« attributes » : &lbrace;
+« attributes » : {
 
 « enrollmentSource »: « MGR_APPROVAL »,
 
@@ -1331,73 +1331,73 @@ vrai. False par défaut.
 
 « state »: « APPROBATION_EN_ATTENTE »
 
-&rbrace;,
+},
 
-« relations » : &lbrace;
+« relations » : {
 
-« learner » : &lbrace;
+« learner » : {
 
-« data » : &lbrace;
+« data » : {
 
 « id »: « 3400468 »,
 
 « type »: « utilisateur »
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-« learningObject » : &lbrace;
+« learningObject » : {
 
-« data » : &lbrace;
+« data » : {
 
 « id »: « course:2001397 »,
 
 « type »: « learningObject »
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-« loInstance » : &lbrace;
+« loInstance » : {
 
-« data » : &lbrace;
+« data » : {
 
 « id »: « course:2001397_3679403 »,
 
 « type »: « learningObjectInstance »
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-« loResourceGrades » : &lbrace;
+« loResourceGrades » : {
 
-« data » : \&lbrack;
+« data » : \[
 
-&lbrace;
+{
 
 « id »: « course:2001397_3679403_2635974_0_3400468 »,
 
 « type »: « learningObjectResourceGrade »
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&lbrace;
+{
 
 « id »: « course:2037862_3717900_3400468 »,
 
 « type »: « learningObjectInstanceEnenrollment »,
 
-« attributes » : &lbrace;
+« attributes » : {
 
 « enrollmentSource »: « MGR_APPROVAL »,
 
@@ -1409,73 +1409,73 @@ vrai. False par défaut.
 
 « state »: « APPROBATION_EN_ATTENTE »
 
-&rbrace;,
+},
 
-« relations » : &lbrace;
+« relations » : {
 
-« learner » : &lbrace;
+« learner » : {
 
-« data » : &lbrace;
+« data » : {
 
 « id »: « 3400468 »,
 
 « type »: « utilisateur »
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-« learningObject » : &lbrace;
+« learningObject » : {
 
-« data » : &lbrace;
+« data » : {
 
 « id »: « course:2037862 »,
 
 « type »: « learningObject »
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-« loInstance » : &lbrace;
+« loInstance » : {
 
-« data » : &lbrace;
+« data » : {
 
 « id »: « course:2037862_3717900 »,
 
 « type »: « learningObjectInstance »
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-« loResourceGrades » : &lbrace;
+« loResourceGrades » : {
 
-« data » : \&lbrack;
+« data » : \[
 
-&lbrace;
+{
 
 « id »: « course:2037862_3717900_3676816_0_3400468 »,
 
 « type »: « learningObjectResourceGrade »
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&lbrace;
+{
 
 « id »: « course:2037837_3717863_3400468 »,
 
 « type »: « learningObjectInstanceEnenrollment »,
 
-« attributes » : &lbrace;
+« attributes » : {
 
 « completionDeadline » : « 2020-02-29T18:29:59.000Z »,
 
@@ -1489,69 +1489,69 @@ vrai. False par défaut.
 
 « state »: « AUTRE »
 
-&rbrace;,
+},
 
-« relations » : &lbrace;
+« relations » : {
 
-« learner » : &lbrace;
+« learner » : {
 
-« data » : &lbrace;
+« data » : {
 
 « id »: « 3400468 »,
 
 « type »: « utilisateur »
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-« learningObject » : &lbrace;
+« learningObject » : {
 
-« data » : &lbrace;
+« data » : {
 
 « id »: « course:2037837 »,
 
 « type »: « learningObject »
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-« loInstance » : &lbrace;
+« loInstance » : {
 
-« data » : &lbrace;
+« data » : {
 
 « id »: « course:2037837_3717863 »,
 
 « type »: « learningObjectInstance »
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-« loResourceGrades » : &lbrace;
+« loResourceGrades » : {
 
-« data » : \&lbrack;
+« data » : \[
 
-&lbrace;
+{
 
 « id »: « course:2037837_3717863_3597363_0_3400468 »,
 
 « type »: « learningObjectResourceGrade »
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
 ## Date du dernier accès pour l’inscription au parcours d’apprentissage {#api-last-access-date-lp-enrollment}
 
@@ -2067,4 +2067,641 @@ La configuration automatisée d’un connecteur Zoom pour un nouveau compte ou p
 5. Appelez `POST /ctr/xtsas/{connectionId}/enable` avec `val` défini sur `true` ou `false` pour activer ou désactiver la connexion. Appelez ensuite `GET /ctr/xtsas` et vérifiez l&#39;indicateur `enabled` pour confirmer l&#39;état.
 6. Pour modifier les informations d’identification ultérieurement, répétez les étapes 2 et 3 avec l’ID de connexion.
 
+## Référence API de recherche de catalogue public
 
+Utilisez l&#39;API de recherche de catalogue public pour rechercher, répertorier et filtrer les objets d&#39;apprentissage que vous rendez publics avec le catalogue public dans Adobe Learning Manager. Appelez l’API à partir de votre frontal personnalisé ou sans en-tête pour créer des pages de catalogue, des zones de recherche, des filtres et des affichages de disponibilité de cours pour les visiteurs qui ne sont pas connectés.
+
+L’API renvoie uniquement les objets d’apprentissage disponibles via le catalogue public.
+
+### Avant de commencer
+
+1. Un administrateur active le catalogue public et sélectionne les catalogues auxquels exposer.
+2. Copiez l&#39;**URL du service de recherche** depuis **Paramètres** > **Catalogue public** > **Remise des données**. Il comprend votre environnement, l’ID de compte et l’UUID.
+3. Ajoutez les domaines de votre front-end à **Autoriser les domaines répertoriés**. Cette opération est nécessaire si vous diffusez du contenu via votre propre frontal personnalisé ou sans tête.
+
+#### URL de base et points de terminaison
+
+Chaque point de terminaison utilise l’URL de base suivante. Copiez-le à partir du champ **URL du service de recherche**. Ne le construis pas à la main.
+
+[https://{host}/almsearch/api/v1/{env}/{accountId}/{uuid}](https://{host}/almsearch/api/v1/{env}/{accountId}/{uuid})
+
+| **Paramètre de chemin** | **Type** | **Description** |
+|----|----|----|
+| env | chaîne | Segment d’environnement, par exemple stage1. |
+| accountId | chaîne | Votre ID de compte Adobe Learning Manager, un entier 64 bits écrit sous forme de chaîne. |
+| uuid | chaîne | Identifiant qui autorise les demandes à votre compte. |
+
+Les chemins sont sensibles à la casse. Par exemple, searchfilters est en minuscules.
+
+| **Méthode** | **Chemin** | **Objectif** |
+|----|----|----|
+| POST | /search | Rechercher ou répertorier les objets d’apprentissage. |
+| GET | /filterableData | Obtenez les valeurs de filtre disponibles dans votre compte. |
+| GET | /learningObjectIds | Répertoriez les ID des objets d’apprentissage publics. |
+| GET | /loSummary | Obtenir les données de siège et de liste d&#39;attente pour les instances d&#39;un cours. |
+| POST | /categories | Obtenez des catalogues, des rôles de recommandation et des produits de recommandation. |
+| POST | /searchfilters | Suggérer des noms de catalogue, de compétence et de balise en tant que types de visiteurs. |
+
+Toutes les réponses réussies utilisent HTTP 200. Une demande de POST nécessite un corps JSON, même si tous les champs sont facultatifs. Envoyer {} plutôt que pas de corps. les demandes de GET n&#39;ont pas de corps.
+
+### Autorisation
+
+L’API n’utilise pas de jeton de support. L’ID de compte et l’UUID dans l’URL autorisent chaque demande. Si l’UUID ne correspond pas à la configuration de votre compte, la plupart des points de terminaison renvoient HTTP 401.
+
+Traitez l’UUID comme un secret :
+
+* Ne validez pas l’URL dans des référentiels publics.
+* Supprimez l’UUID des journaux et des exemples partagés.
+* Si vous appelez l’API à partir d’un code de navigateur, toute personne qui consulte votre page peut voir l’URL. Appelez l’API à partir de votre serveur lorsque vous devez conserver l’URL privée.
+
+L’API ne définit pas de réponse de limite de débit. Votre déploiement peut appliquer des contrôles d’accès supplémentaires, tels que les domaines autorisés.
+
+### Conventions de demande et de réponse
+
+| **Convention** | **Détail** |
+|----|----|
+| En-tête de la demande | Send Content-Type : application/json sur les demandes du POST. Envoyer Accepter : application/json pour toutes les demandes. |
+| Codage de la réponse | JSON, UTF-8. |
+| ID | Les ID sont des chaînes. |
+| Tableaux | Les ensembles sont renvoyés sous la forme de tableaux de valeurs distinctes, dans un ordre non garanti. |
+| Valeurs nulles | La plupart des réponses omettent les propriétés qui n’ont pas de valeur. Les tableaux et objets vides ne sont généralement pas omis. |
+| Champs de demande inconnus | Les champs de niveau supérieur inconnus sont ignorés. Les clés inconnues dans filters.term, filters.terms et filters.range renvoient une erreur. |
+| Exemples | Les exemples de cette référence utilisent des données synthétiques. |
+
+Tous les objets d’apprentissage ne contiennent pas tous les champs. Un champ dans un exemple ne garantit pas que chaque réponse l’inclut.
+
+### Objets d’apprentissage renvoyés par l’API
+
+`Search`, `learningObjectIds` et les données de recommandation dans `categories` retournent un objet d’apprentissage uniquement lorsque toutes les conditions suivantes sont remplies :
+
+* Il s&#39;agit d&#39;un cours, d&#39;un parcours d&#39;apprentissage, d&#39;une certification ou d&#39;une aide à la tâche.
+* Il est publié et ouvert aux inscriptions, ou autrement actif.
+* Il appartient à un catalogue activé et public. Si le catalogue par défaut est activé et public, tous les objets d’apprentissage de votre compte remplissent cette condition.
+* Il est disponible via le **Catalogue public** pour votre compte.
+
+Les réponses translatent les valeurs internes aux valeurs publiques. Les parcours d’apprentissage s’affichent sous la forme learningProgram et tous les états éligibles sous la forme **Publié**.
+
+Les autres points de terminaison utilisent des portées différentes, décrites dans leurs sections.
+
+### POST /search
+
+Recherche des objets d&#39;apprentissage publics. Si la requête est Null, omise ou vide, le point de terminaison répertorie les objets d’apprentissage à la place.
+
+```
+POST {baseUrl}/search?page=0&size=10\
+Content-Type: application/json
+```
+
+#### Paramètres de requête
+
+| **Nom** | **Type** | **Par défaut** | **Description** |
+|----|----|----|----|
+| page | entier | 0 | Numéro de page basé sur zéro. Le décalage est page * format. |
+| taille | entier | 10 | Nombre de résultats par page. La valeur maximale est 1 000. |
+
+Ce point de terminaison utilise la pagination de décalage. Les pages très profondes peuvent échouer en raison des limites de la fenêtre de résultats du back-end.
+
+#### Corps de la demande
+
+| **Champ** | **Type** | **Requis** | **Description** |
+|----|----|----|----|
+| requête | chaîne | Non | Texte à rechercher. S’il est vide ou omis, le point de terminaison répertorie les objets d’apprentissage. |
+| filtres | objet | Non | Filtres à appliquer. Envoyer {} sans filtre. Voir [Filtres](https://word-edit.officeapps.live.com/we/wordeditorframe.aspx?new=1&ui=en-US&rs=en-US&mscc=1&hid=70F851A2-90AA-0001-383D-04A932A38E59&wopisrc=https%3A%2F%2Fadobe.sharepoint.com%2Fsites%2FD-ALP%2F_vti_bin%2Fwopi.ashx%2Ffiles%2Fbdc33f847de7467794be30f88524d995&wdenableroaming=1&jsapi=1&jsapiver=inline&corrid=4f2836e3-4a21-a03e-e084-535bf4331d78&usid=4f2836e3-4a21-a03e-e084-535bf4331d78&newsession=1&sftc=1&uih=sharepointcom&uihit=docaspx-inline&muv=1&ats=PairwiseBroker&cac=1&sams=1&mtf=1&sfp=1&sdp=1&hch=1&hwfh=1&dchat=1&afdflight=63&sc=%7B%22pmo%22%3A%22https%3A%2F%2Fadobe.sharepoint.com%22%2C%22pmshare%22%3Atrue%7D&wdlcid=en-US&ctp=LeastProtected&rct=Normal&csiro=1&wdredirectionreason=Unified_SingleFlush&wdorigin=Other#filters). |
+| tri | objet | Non | Ordre de tri. Voir [Trier](https://word-edit.officeapps.live.com/we/wordeditorframe.aspx?new=1&ui=en-US&rs=en-US&mscc=1&hid=70F851A2-90AA-0001-383D-04A932A38E59&wopisrc=https%3A%2F%2Fadobe.sharepoint.com%2Fsites%2FD-ALP%2F_vti_bin%2Fwopi.ashx%2Ffiles%2Fbdc33f847de7467794be30f88524d995&wdenableroaming=1&jsapi=1&jsapiver=inline&corrid=4f2836e3-4a21-a03e-e084-535bf4331d78&usid=4f2836e3-4a21-a03e-e084-535bf4331d78&newsession=1&sftc=1&uih=sharepointcom&uihit=docaspx-inline&muv=1&ats=PairwiseBroker&cac=1&sams=1&mtf=1&sfp=1&sdp=1&hch=1&hwfh=1&dchat=1&afdflight=63&sc=%7B%22pmo%22%3A%22https%3A%2F%2Fadobe.sharepoint.com%22%2C%22pmshare%22%3Atrue%7D&wdlcid=en-US&ctp=LeastProtected&rct=Normal&csiro=1&wdredirectionreason=Unified_SingleFlush&wdorigin=Other#sort). |
+| lang | tableau de chaînes | Non | Préférences de paramètres régionaux ordonnées pour le texte de réponse, par exemple [« en_US »,« fr_FR »]. |
+| queryMatchType | chaîne | Non | Définissez phrase_prefix pour qu’il corresponde au début des phrases, ce qui convient à la fonction typeahead. Toute autre valeur ou aucune valeur utilise la stratégie par défaut. |
+| includeOrQueryInSearch | booléen | Non | Vrai par défaut. Élargit la correspondance de texte par défaut afin que les résultats qui correspondent à certains mots apparaissent également. N&#39;a aucun effet en mode liste ou avec phrase_prefix. |
+
+**Recherche de texte.** Une requête de texte recherche les noms et descriptions localisés dans toutes les langues, y compris les noms de compétence et de catalogue. Les correspondances de nom sont supérieures aux correspondances de description.
+
+**Localisation.** lang choisit la langue du texte dans la réponse. Cela ne limite pas les champs localisés qui peuvent correspondre. L’API compare les deux premières lettres de chaque préférence dans l’ordre et revient à la première valeur non vide disponible. Un champ localisé peut être une chaîne vide. Pour une présentation et des descriptions longues, la langue par défaut est en_US.
+
+#### Trier
+
+| **Champ** | **Type** | **Description** |
+|----|----|----|
+| name | chaîne | Champ de tri. dateCreated et publishDate sont des alias pris en charge pour les dates de création et de publication. |
+| commande | chaîne | asc ou desc, non-respect de la casse. |
+
+Si vous omettez le tri, les recherches de texte renvoient les résultats par ordre de pertinence. Seuls publishDate et dateCreated sont des champs de tri documentés. Les autres champs ne sont pas validés et un champ non pris en charge ou un ordre non valide peut entraîner l’échec de la demande.
+
+#### Filtres
+
+Toutes les touches de filtre sont sensibles à la casse.
+
+| **Champ** | **Type** | **Combinaison** |
+|----|----|----|
+| conditions | objet : clé de filtre → tableau de chaînes | OU dans une clé. ET entre les touches. |
+| terme | objet : clé de filtre → chaîne | Filtres à valeur unique. |
+| plage | objet : clé de filtre → tableau d&#39;objets de plage | OU entre des plages pour la même clé. ET entre les touches. |
+
+**touches filters.terms**
+
+Toutes les valeurs sont des tableaux de chaînes, y compris les ID numériques et les niveaux.
+
+| **Touche** | **Valeurs et comportement** |
+|----|----|
+| loType | course, learningProgram, certification, jobAid. |
+| loId | Jusqu&#39;à **25** identifiants tapés, par exemple course:101. Les ID nus sont acceptés, mais peuvent correspondre à plusieurs types. Les identifiants inconnus ne renvoient pas d’erreur. Ils ne correspondent à rien. |
+| balises | Chaînes de balises exactes. |
+| auteurs | Auteur **ID**, pas noms d&#39;affichage. |
+| deliveryType | Salle de classe, Salle de classe virtuelle, Mixte, Auto-apprentissage, Activité. |
+| loSkillNames | Noms de compétence exacts. |
+| loSkillLevels | Chaînes d’ID de niveau de compétence. |
+| catalogNames | Noms de catalogue. Seuls les catalogues activés correspondent. Les noms inconnus ne correspondent à rien. |
+| villes | Noms de ville exacts. Le champ de réponse est nommé ville. |
+| disponibilité | seatAvailable, waitlistAvailable. Combinaison de plusieurs valeurs avec OR. Les cours en salle de classe, en salle de classe virtuelle et fusionnés doivent avoir une instance avec l’indicateur. Les autres objets d’apprentissage passent ce filtre. |
+| recommendationRoleNames | Noms exacts des rôles de recommandation. |
+| recommendationProductNames | Noms de produits de recommandation exacts. |
+| recommendationRoleLevels | Chaînes de niveau rôle de recommandation. |
+| recommendationProductLevels | Chaînes de niveau produit recommandées. |
+
+Les noms et niveaux de rôle et de produit sont filtrés indépendamment. Filtrage sur un nom et un niveau ne signifie pas que le niveau appartient à ce nom.
+
+**filters.term keys**
+
+| **Touche** | **Valeur** | **Comportement** |
+|----|----|----|
+| enrollmentDeadlinePassed | Chaîne « true » ou « false » | Malgré le nom, « true » conserve les objets d’apprentissage dont la dernière échéance d’inscription n’est pas passée ou qui n’ont pas d’échéance. « false » n&#39;ajoute aucune restriction. Envoyez une chaîne, pas un booléen JSON. |
+
+**touches filters.range**
+
+Chaque objet range possède des champs de chaîne facultatifs gt, gte, lt et lte. Il s’agit de limites inférieure et supérieure exclusives et inclusives.
+
+| **Touche** | **Format lié** |
+|----|----|
+| durée | Chaîne numérique, dans la même unité que le champ de réponse de durée. |
+| publishDate | Chaîne de date/heure. |
+| dateCreated | Chaîne de date/heure. |
+| AverageRating | Chaîne numérique sur une échelle de 0 à 5, par exemple « 4.5 ». |
+| ratingsCount | Chaîne numérique. |
+| prix | Chaîne numérique. L’API ne fournit pas de devise et ne convertit pas les devises. |
+| sessionStartTime | Chaîne de date/heure, mise en correspondance avec les heures de début de session. |
+| sessionEndTime | Chaîne de date/heure, mise en correspondance avec les heures de fin de session. |
+
+**Format date-heure :** aaaa-MM-jj&#39;T&#39;HH:mm:ss.SSS&#39;Z&#39;, par exemple 2026-11-01T00:00:00.000Z. Utiliser UTC.
+
+**Règles de plage**
+
+* Utilisez au maximum une limite inférieure (gt ou gte) et une limite supérieure (lt ou lte) par plage. Ne combinez pas gt avec gte, ni lt avec lte.
+* Les plages de session nécessitent **sessionStartTime et sessionEndTime**, avec un objet de plage non vide chacune.
+* Les limites de début de session ne peuvent pas être antérieures au début de la journée en cours (UTC).
+* Lorsque vous fournissez une limite inférieure de début, la plage jusqu&#39;à la dernière limite de fin ne peut pas être négative et ne peut pas dépasser **366 jours civils**.
+
+#### Exemple de requête
+
+```
+BASE_URL='https://search.example.com/almsearch/api/v1/stage1/950001/REPLACE_WITH_UUID'
+curl --request POST "$BASE_URL/search?page=0&size=10" 
+--header 'Content-Type: application/json' 
+--header 'Accept: application/json' 
+--data '{
+"query": "leadership",
+"lang": ["en_US"],
+"queryMatchType": "phrase_and_match",
+"includeOrQueryInSearch": true,
+"filters": {
+"terms": {
+"loType": ["course"],
+"deliveryType": ["Self Paced"]
+},
+"range": {
+"averageRating": [{"gte": "4.0"}]
+}
+},
+"sort": {"name": "publishDate", "order": "desc"}
+}'
+```
+
+Pour répertorier les objets d&#39;apprentissage, envoyez `{"filters":{},"lang":["en_US"]}` à la même URL.
+
+#### Réponse
+
+| **Champ** | **Type** | **Description** |
+|----|----|----|
+| résultats | tableau de PublicSearchResponse | Page active. [] si rien ne correspond. |
+| demande | objet | La demande telle que le service l&#39;a interprétée, y compris les valeurs par défaut. Ce n&#39;est pas nécessairement identique à ce que vous avez envoyé. |
+| self | chaîne | URL absolue de la page active. |
+| suivant | chaîne | URL de la page suivante. Omis lorsque la page contient moins de résultats que le format. Une dernière page complète peut toujours inclure la suivante, et la suivre ne renvoie aucun résultat. |
+| comptage | entier | Nombre total de correspondances, et non longueur de page. Pour des jeux de résultats très volumineux, le total peut être approximatif. |
+
+Pour obtenir la page suivante, envoyez une demande de **POST avec le même corps** à l&#39;URL suivante. N’envoyez pas de demande de GET. L’URL suivante conserve la page et le format, mais pas les autres paramètres de requête.
+
+```
+{
+"results": [
+{
+"loId": "course:101",
+"loType": "course",
+"status": "Published",
+"name": "Leadership foundations",
+"briefDescription": "Build leadership skills.",
+"deliveryType": "Self Paced",
+"duration": 3600,
+"authors": ["Example Author"],
+"tags": ["leadership"],
+"catalogInfo": [{"id": "10", "name": "Default Catalog"}]
+}
+],
+"request": {
+"filters": {},
+"lang": ["en_US"],
+"includeOrQueryInSearch": true
+},
+"self": "<https://search.example.com/almsearch/api/v1/stage1/950001/REPLACE_WITH_UUID/search?page=0&size=10>",
+"count": 1
+}
+```
+
+### GET /filterableData
+
+Renvoie les valeurs de filtre qui existent dans votre compte. Utilisez-le pour créer des contrôles de filtre. Il n’est pas conditionné par une requête. Il ne prend aucun paramètre et n’est pas paginé.
+
+`GET {baseUrl}/filterableData`
+
+`curl "$BASE_URL/filterableData" --header 'Accept: application/json'`
+
+#### Réponse
+
+| **Champ** | **Type** | **Description** |
+|----|----|----|
+| conditions | objet : clé de filtre → tableau de chaînes | Filtres à valeurs multiples disponibles. |
+| plage | objet : clé de filtre → tableau de chaînes | Les valeurs distinctes qui existent. Il ne s&#39;agit pas de limites minimum et maximum ou de regroupements prédéfinis. |
+| terme | objet : clé de filtre → tableau de chaînes | Données de filtre à valeur unique disponibles. |
+
+Chaque filtre renvoie jusqu&#39;à **1 000** valeurs distinctes. Les filtres sans valeur sont absents. terms.availability contient toujours seatAvailable et waitlistAvailable. Les valeurs range.AverageRating utilisent une échelle de 0 à 5 décimales.
+
+```
+{
+"terms": {
+"loType": ["course", "learningProgram"],
+"deliveryType": ["Self Paced"],
+"tags": ["leadership"],
+"catalogNames": ["Default Catalog"],
+"loId": ["course:101", "learningProgram:102"],
+"availability": ["seatAvailable", "waitlistAvailable"]
+},
+"range": {
+"duration": ["3600"],
+"averageRating": ["4.5"],
+"ratingsCount": ["12"]
+},
+"term": {}
+}
+```
+
+**Important :** ne transmettez pas toutes les valeurs de facette renvoyées directement dans les filtres de recherche. En particulier, les valeurs auteurs sont des noms d’affichage, mais le filtre de recherche auteurs attend des ID d’auteur. Les valeurs d’échéance d’inscription sont des échéances et non les chaînes « true » et « false » attendues par le filtre enrollmentDeadlinePassed.
+
+Si l’UUID n’est pas valide, le point de terminaison renvoie HTTP 401 avec {}.
+
+### GET /learningObjectIds
+
+Répertorie les ID tapés des objets d&#39;apprentissage publics. Il ne prend aucun paramètre et n’est pas paginé.
+
+`GET {baseUrl}/learningObjectIds`
+
+`bash`
+
+`curl "\$BASE_URL/learningObjectIds" --header 'Accept: application/json'`
+
+#### Réponse
+
+| **Champ** | **Type** | **Description** |
+|----|----|----|
+| loIds | tableau de chaînes | Identifiants typographiques distincts, tels que course:101, learningProgram:102, certification:103 et jobAid:104. [] s&#39;il n&#39;y en a pas. |
+
+Le point de terminaison renvoie au maximum **10 000** ID. Il n&#39;est donc pas garanti que l&#39;exportation soit complète. Aucune commande n&#39;est garantie.
+
+```
+{
+"loIds": ["course:101", "learningProgram:102", "jobAid:104"]
+}
+```
+
+### GET /loSummary
+
+Renvoie les données de places et de liste d&#39;attente pour chaque instance d&#39;un cours.
+
+`GET {baseUrl}/loSummary?loId=course%3A101`
+
+| **Paramètre de requête** | **Type** | **Requis** | **Description** |
+|----|----|----|----|
+| loId | chaîne | Oui | ID saisi d&#39;un cours, par exemple course:101. L’API utilise la partie située après les deux-points comme ID de cours. |
+
+```
+curl --get "$BASE_URL/loSummary"
+--data-urlencode 'loId=course:101'
+--header 'Accept: application/json'
+```
+
+#### Réponse
+
+| **Champ** | **Type** | **Description** |
+|----|----|----|
+| résultats | tableau de LOSummaryResponseEntity | Jusqu&#39;à **1000** résumés d&#39;instances. Non paginé. |
+| comptage | entier | Nombre total de correspondances. Peut dépasser le nombre d’entrées renvoyées. |
+
+```
+{
+"results": [
+{
+"instanceId": "201",
+"courseId": "101",
+"accountId": "950001",
+"seatConsumed": 15,
+"seatLimit": 20,
+"waitlistLimit": null,
+"waitlistCount": 0,
+"seatAvailable": true,
+"waitlistAvailable": true
+}
+],
+"count": 1
+}
+```
+
+Si rien ne correspond, la réponse est `{"results":[],"count":0}`. Si vous omettez loId, le point de terminaison renvoie HTTP 400. Si l&#39;UUID n&#39;est pas valide, il renvoie HTTP 401 avec `{"results":null,"count":0}`.
+
+Ce point de terminaison vérifie l&#39;UUID, le compte et le cours. Il ne vérifie pas si le cours est lui-même disponible via le Catalogue public. Utilisez `search` pour rechercher des cours publics.
+
+Une réponse HTTP 200 avec un corps vide ou partiel ne prouve pas toujours que chaque recherche a abouti.
+
+### POST /catégories
+
+Obtient les catalogues, les rôles de recommandation et les produits de recommandation.
+
+```
+POST {baseUrl}/categories
+Content-Type: application/json
+```
+
+#### Corps de la demande
+
+| **Champ** | **Type** | **Par défaut** | **Description** |
+|----|----|----|----|
+| includeCatalogInfo | booléen | faux | Inclure les catalogues. |
+| includeRecommendationsRoles | booléen | faux | Inclure les rôles de recommandation. |
+| includeRecommendationsProducts | booléen | faux | Incluez les produits de recommandation. |
+| catalogIds | tableau de chaînes | Aucune | Retournez uniquement ces catalogues, par exemple [« 10 »,« 11 »]. |
+| roleIds | tableau de chaînes | Aucune | Renvoyer uniquement ces rôles. Accepte « 923 » ou « recommendationRole:924 ». |
+| productIds | tableau de chaînes | Aucune | Ne retourner que ces produits. Accepte « 23 » ou « recommendationProduct:24 ». |
+| lang | chaîne | Aucune | Accepté, mais ne modifie pas la réponse actuellement. |
+| page | entier | 0 | Page à base zéro, appliquée séparément à chaque liste de catégories pour laquelle vous ne filtrez pas par ID. |
+| taille | entier | 10 | Format de page pour chaque liste de catégories, et non pour la réponse entière. |
+
+Comportement à connaître :
+
+* {} renvoie {}. Une liste d’ID n’active pas son indicateur d’inclusion. Définissez également l’indicateur.
+* Une liste d&#39;ID non vide **contourne la pagination** pour sa catégorie, jusqu&#39;à 10 000 entrées. Une liste vide signifie qu’il n’y a pas de filtre d’ID.
+* Pour les ID de rôle et de produit, l’API utilise l’article situé après les deux-points précédents, et uniquement s’il est numérique. Les entrées non valides sont ignorées. Une liste non vide contenant uniquement des ID non valides ne renvoie aucune entrée. Cela ne revient pas à une liste non filtrée.
+* L’ordre de réponse ne suit pas l’ordre de demande.
+
+#### Exemple de requête
+
+```
+{
+"includeRecommendationRoles": true,
+"includeRecommendationProducts": true,
+"includeCatalogInfo": true,
+"catalogIds": ["10"],
+"roleIds": ["recommendationRole:923"],
+"productIds": ["recommendationProduct:23"],
+"lang": "en_US",
+"page": 0,
+"size": 10
+}
+```
+
+#### Réponse
+
+| **Champ** | **Type** | **Description** |
+|----|----|----|
+| catalogInfo | tableau de CatalogInfo | Présent uniquement lorsqu’il est demandé et non vide. Activé, catalogues publics uniquement. |
+| recommendationRoles | tableau de RecommendationsRoleInfo | Présent uniquement lorsqu’il est demandé et non vide. |
+| recommendationProducts | tableau de RecommendationsRoleInfo | Présent uniquement lorsqu’il est demandé et non vide. Même forme que les rôles. |
+
+Les rôles et les produits proviennent des objets d’apprentissage visibles via le catalogue public. Sans filtre d’ID, les entrées ont un nom et des niveaux, mais pas d’ID. Avec un filtre d&#39;ID, les ID sont renvoyés sous la forme `recommendationRole` :<id> et `recommendationProduct` :<id>. Chaque rôle reçoit le même ensemble de niveaux à l’échelle du compte. Les niveaux ne sont pas mappés par nom de rôle. Il en va de même pour les produits.
+
+```
+{
+"catalogInfo": [
+{"id": "10", "name": "Leadership", "description": "Leadership learning"}
+],
+"recommendationRoles": [
+{"id": "recommendationRole:923", "name": "Manager", "levels": ["1", "2"]}
+],
+"recommendationProducts": [
+{"id": "recommendationProduct:23", "name": "Example Product", "levels": ["1"]}
+]
+}
+```
+
+S’il n’y a aucune entrée, la réponse est {}. Si l’UUID n’est pas valide, le point de terminaison renvoie HTTP 401. Un échec inattendu renvoie HTTP 500 avec {}.
+
+```
+curl --request POST "$BASE_URL/categories"
+--header 'Content-Type: application/json'
+--data '{"includeCatalogInfo":true,"page":0,"size":10}'
+```
+
+### POST /searchfilters
+
+Suggère des noms de catalogue, de compétence et de balise en tant que types de visiteurs. Il ne recherche pas les objets d’apprentissage.
+
+```
+POST {baseUrl}/searchfilters
+Content-Type: application/json
+```
+
+#### Corps de la demande
+
+| **Champ** | **Type** | **Par défaut** | **Description** |
+|----|----|----|----|
+| requête | chaîne | Aucune | Texte saisi jusqu’à présent. Si la valeur est NULL ou vide, le point de terminaison renvoie HTTP 200 avec {}. Le service réduit les minuscules et raccorde la requête. |
+| filterLoType | chaîne | Aucune | Obligatoire lorsque la requête a une valeur. catalogue, compétence, balise ou une combinaison séparée par des virgules. Non-respect de la casse. |
+| taille | entier | 10 | Nombre maximal de correspondances récupérées **pour chaque type**, et non la longueur totale de la réponse. |
+
+Les types en double sont supprimés. Les types inconnus sont ignorés lorsqu&#39;il reste au moins un type valide. S’il ne reste aucun type valide, le point de terminaison renvoie HTTP 500 avec {}. Si filterLoType est manquant ou vide pour une requête non vide, le point de terminaison renvoie HTTP 400.
+
+Ne vous fiez pas à une requête comportant uniquement des espaces blancs qui se comporte comme une chaîne vide.
+
+#### Réponse
+
+| **Champ** | **Type** | **Description** |
+|----|----|----|
+| catalogues | tableau de chaînes | Noms de catalogue. S’affiche uniquement si vous avez demandé un catalogue. |
+| compétences | tableau de chaînes | Noms des compétences. Présenter uniquement si vous avez demandé une compétence. |
+| balises | tableau de chaînes | Noms des balises. Présente uniquement si vous avez demandé une balise. |
+
+Un type demandé sans correspondance renvoie []. Un type que vous n’avez pas demandé est omis. Les résultats sont des noms et non des identifiants. Le service limite les correspondances par taille avant de supprimer les noms en double, de sorte que vous pouvez obtenir moins de noms distincts que la taille. Aucun ordre, nombre ou pagination n’est fourni.
+
+La correspondance utilise le début de l’expression saisie. Les noms de catalogue proviennent de catalogues publics activés. Les compétences et les balises ne sont pas limitées aux objets d’apprentissage dans une recherche active.
+
+```
+curl --request POST "$BASE_URL/searchfilters"
+--header 'Content-Type: application/json'
+--data '{"query":"lead","filterLoType":"catalog,skill,tag","size":10}'
+```
+
+```
+{
+"catalogs": ["Leadership"],
+"skills": ["Leadership fundamentals"],
+"tags": ["leadership"]
+}
+```
+
+### Schémas de réponse
+
+#### PublicSearchResponse
+
+Les champs sans valeur sont omis. Les champs qui apparaissent dépendent du type d’objet d’apprentissage et de ses données.
+
+| **Champ** | **Type** | **Description** |
+|----|----|----|
+| loId | chaîne | ID saisi, \&lt;loType\>:\&lt;id\>. |
+| loType | chaîne | course, learningProgram, certification ou jobAid. |
+| l&#39;état | chaîne | Publié. |
+| name | chaîne | Nom localisé. Il peut s&#39;agir d&#39;une chaîne vide. |
+| description | chaîne | Présentation localisée des cours, des parcours d’apprentissage et des certifications. Non renseigné pour les assistances à la tâche. |
+| briefDescription | chaîne | Description courte localisée. Il peut s&#39;agir d&#39;une chaîne vide. |
+| deliveryType | chaîne | Salle de classe, salle de classe virtuelle, fusionnée, auto-apprentissage ou activité. Une valeur brute inconnue est renvoyée sans modification. |
+| durée | entier | Durée, sans conversion d’unité. |
+| publishDate | chaîne | Date de publication. |
+| dateCreated | chaîne | Date de création. |
+| auteurs | tableau de chaînes | Noms d’affichage des auteurs. [] si aucun. Le filtre Auteurs utilise des ID. |
+| balises | tableau de chaînes | Balises, pour les cours et les assistances à la tâche. |
+| loSkillNames | tableau de chaînes | Noms des compétences. |
+| loSkillLevels | tableau de chaînes | ID de niveau de compétence, et non pas étiquettes d’affichage. |
+| AverageRating | Nombre | Évaluation moyenne des cours et des parcours d’apprentissage. Voir [Notes d&#39;utilisation](https://word-edit.officeapps.live.com/we/wordeditorframe.aspx?new=1&ui=en-US&rs=en-US&mscc=1&hid=70F851A2-90AA-0001-383D-04A932A38E59&wopisrc=https%3A%2F%2Fadobe.sharepoint.com%2Fsites%2FD-ALP%2F_vti_bin%2Fwopi.ashx%2Ffiles%2Fbdc33f847de7467794be30f88524d995&wdenableroaming=1&jsapi=1&jsapiver=inline&corrid=4f2836e3-4a21-a03e-e084-535bf4331d78&usid=4f2836e3-4a21-a03e-e084-535bf4331d78&newsession=1&sftc=1&uih=sharepointcom&uihit=docaspx-inline&muv=1&ats=PairwiseBroker&cac=1&sams=1&mtf=1&sfp=1&sdp=1&hch=1&hwfh=1&dchat=1&afdflight=63&sc=%7B%22pmo%22%3A%22https%3A%2F%2Fadobe.sharepoint.com%22%2C%22pmshare%22%3Atrue%7D&wdlcid=en-US&ctp=LeastProtected&rct=Normal&csiro=1&wdredirectionreason=Unified_SingleFlush&wdorigin=Other#usage-notes). |
+| ratingsCount | entier | Nombre d’évaluations, pour les cours et les parcours d’apprentissage. |
+| thumbnailImageUrl | chaîne | URL miniature. |
+| loInstances | tableau de [LOInstance](https://word-edit.officeapps.live.com/we/wordeditorframe.aspx?new=1&ui=en-US&rs=en-US&mscc=1&hid=70F851A2-90AA-0001-383D-04A932A38E59&wopisrc=https%3A%2F%2Fadobe.sharepoint.com%2Fsites%2FD-ALP%2F_vti_bin%2Fwopi.ashx%2Ffiles%2Fbdc33f847de7467794be30f88524d995&wdenableroaming=1&jsapi=1&jsapiver=inline&corrid=4f2836e3-4a21-a03e-e084-535bf4331d78&usid=4f2836e3-4a21-a03e-e084-535bf4331d78&newsession=1&sftc=1&uih=sharepointcom&uihit=docaspx-inline&muv=1&ats=PairwiseBroker&cac=1&sams=1&mtf=1&sfp=1&sdp=1&hch=1&hwfh=1&dchat=1&afdflight=63&sc=%7B%22pmo%22%3A%22https%3A%2F%2Fadobe.sharepoint.com%22%2C%22pmshare%22%3Atrue%7D&wdlcid=en-US&ctp=LeastProtected&rct=Normal&csiro=1&wdredirectionreason=Unified_SingleFlush&wdorigin=Other#loinstance) | Instances, pour les cours, parcours d’apprentissage et certifications. Omis pour les assistances à la tâche. |
+| catalogInfo | tableau de [CatalogInfo](https://word-edit.officeapps.live.com/we/wordeditorframe.aspx?new=1&ui=en-US&rs=en-US&mscc=1&hid=70F851A2-90AA-0001-383D-04A932A38E59&wopisrc=https%3A%2F%2Fadobe.sharepoint.com%2Fsites%2FD-ALP%2F_vti_bin%2Fwopi.ashx%2Ffiles%2Fbdc33f847de7467794be30f88524d995&wdenableroaming=1&jsapi=1&jsapiver=inline&corrid=4f2836e3-4a21-a03e-e084-535bf4331d78&usid=4f2836e3-4a21-a03e-e084-535bf4331d78&newsession=1&sftc=1&uih=sharepointcom&uihit=docaspx-inline&muv=1&ats=PairwiseBroker&cac=1&sams=1&mtf=1&sfp=1&sdp=1&hch=1&hwfh=1&dchat=1&afdflight=63&sc=%7B%22pmo%22%3A%22https%3A%2F%2Fadobe.sharepoint.com%22%2C%22pmshare%22%3Atrue%7D&wdlcid=en-US&ctp=LeastProtected&rct=Normal&csiro=1&wdredirectionreason=Unified_SingleFlush&wdorigin=Other#cataloginfo) | Catalogues contenant l’objet d’apprentissage. |
+| ville | tableau de chaînes | Villes, pour les cours. Le nom de la propriété est singulier. |
+| recommendationRoles | tableau d&#39;objets | Rôles de recommandation : id, nom, niveaux. Omis si vide. |
+| recommendationProducts | tableau d&#39;objets | Produits de recommandation : id, nom, niveaux. Omis si vide. |
+
+Dans `recommendationRoles` et `recommendationProducts`, les noms et les niveaux ne sont pas associés. Chaque nom reçoit le jeu de niveaux fusionné pour cet objet d’apprentissage. N&#39;utilisez pas d&#39;id contenant la valeur null, tel que `recommendationRole:null`.
+
+#### LOInstance
+
+| **Champ** | **Type** | **Description** |
+|----|----|----|
+| l&#39;identifiant | chaîne | ID de l’instance. |
+| name | chaîne | Nom de l’instance. |
+| l&#39;état | chaîne | Actif, Retiré ou Supprimé. |
+| prix | Nombre | Prix de l’objet d’apprentissage, répété sur chaque instance. Ce n&#39;est pas un prix distinct pour chaque cas. |
+
+#### LOSummaryResponseEntity
+
+| **Champ** | **Type** | **Description** |
+|----|----|----|
+| instanceId | chaîne | ID de l’instance. |
+| courseId | chaîne | ID du cours. |
+| accountId | chaîne | ID de compte. |
+| seatConsumed | entier | Places en cours d’utilisation. 0 en cas d’absence. |
+| seatLimit | entier ou nul | Toujours renvoyé. null signifie illimité. |
+| waitlistLimit | entier ou nul | Toujours renvoyé. null signifie illimité. |
+| waitlistCount | entier | Nombre d’élèves inscrits sur liste d’attente. 0 en cas d’absence. |
+| seatAvailable | booléen | Si des places sont disponibles. Omis si inconnu. |
+| waitlistAvailable | booléen | Indique si la liste d’attente accepte les élèves. Omis si inconnu. |
+
+#### CatalogInfo
+
+| **Champ** | **Type** | **Description** |
+|-------------|----------|----------------------------------------------------|
+| l&#39;identifiant | chaîne | ID de catalogue. |
+| name | chaîne | Nom du catalogue. |
+| description | chaîne | Description du catalogue. Renvoyé par `categories` uniquement. |
+
+#### recommendationRoleInfo et recommendationProductInfo
+
+Les deux utilisent ce schéma dans les réponses `categories`.
+
+| **Champ** | **Type** | **Description** |
+|----|----|----|
+| l&#39;identifiant | chaîne | ID de préfixe. Renvoyé uniquement lorsque vous filtrez par ID. |
+| name | chaîne | Nom du rôle ou du produit. |
+| niveaux | tableau de chaînes | Niveaux distincts à l’échelle du compte pour la catégorie. Peut être vide. |
+
+### Erreurs
+
+L’API n’utilise pas un format d’erreur pour chaque échec. Certains échecs renvoient un objet d’erreur JSON, d’autres un objet de réponse vide et d’autres encore une réponse HTTP 401 simple dont le corps dépend du serveur.
+
+#### Objet Error
+
+| **Champ** | **Type** | **Description** |
+|----|----|----|
+| l&#39;état | chaîne | Nom d’état, par exemple BAD_REQUEST ou UNAUTHORIZED. Le code d’état HTTP est l’état réel. |
+| code | chaîne | Code d’erreur facultatif. |
+| titre | chaîne | Résumé. |
+| détail | chaîne | Détail facultatif. |
+| source | objet | Facultatif. {« info »:« \&lt;nomParamètre\>« }. |
+
+```
+{
+"status": "BAD_REQUEST",
+"code": "SIZE_ERROR",
+"title": "Page size exceeded",
+"detail": "The max supported value for the page size is 1000"
+}
+```
+
+#### Échecs
+
+| **Cause** | **État HTTP** | **Réponse** |
+|----|----|----|
+| Corps manquant, JSON mal formé ou champ de type incorrect | 400 | Objet d’erreur, titre Corps de la demande non valide. |
+| loId manquant dans /loSummary | 400 | Objet Error, titre Paramètre manquant, source.info défini sur loId. |
+| taille supérieure à 1 000 sur /search | 400 | Objet Error, code SIZE_ERROR, titre Taille de page dépassée. |
+| Plus de 25 valeurs dans filters.terms.loId | 400 | Objet Error, code SIZE_ERROR, titre Trop d&#39;ID. |
+| Clé inconnue dans filters.term, filters.terms ou filters.range | 400 | Objet Error, code UNSUPPORTED_FILTER. |
+| Plage de dates ou de sessions non valide | 400 | Objet Error. Certains échecs ont défini le code RANGE_ERROR. |
+| Autre entrée non valide, telle qu&#39;un paramètre de requête non numérique ou un tri non valide | 400 | Objet Error, titre Generic Error. Vérifiez votre saisie. |
+| Requête non vide sans filterLoType sur /searchfilters | 400 | Erreur simple. Le corps dépend du serveur. |
+| UUID non valide sur /search, /categories ou /searchfilters | 401 | Erreur simple. Le corps dépend du serveur. |
+| UUID non valide sur /filterableData | 401 | {} |
+| UUID non valide sur /loSummary | 401 | {« results »:null,« count »:0} |
+| Demande /searchfilters sans type valide | 500 | {} |
+| Échec inattendu sur /categories ou /searchfilters | 500 | {} |
+| Une recherche qui échoue dans le service | Souvent 200 | Corps vide ou partiel. |
+
+Votre client ne doit pas exiger que chaque corps non 2xx corresponde à l’objet d’erreur. Les erreurs générées avant que la demande n’atteigne l’API, telles que les erreurs de routage et de négociation de contenu, peuvent renvoyer d’autres corps.
+
+### Mise en cache
+
+Les réponses de chaque point de terminaison, sauf `learningObjectIds`, peuvent être mises en cache sur le serveur. Par défaut, les réponses mises en cache durent environ 15 minutes. Les modifications que vous apportez dans Adobe Learning Manager peuvent donc prendre du temps à apparaître dans les réponses de l’API.
+
+| **Point de terminaison** | **Une réponse mise en cache est partagée par des demandes avec le même** |
+|-----------------|-----------------------------------------------------------|
+| /search | Compte, corps de la demande, page et taille. |
+| /filterableData | Compte. |
+| /loSummary | Compte et loId. |
+| /categories | UUID et corps de la demande, **sauf page**. |
+| /searchfilters | UUID et corps de la demande. |
+
+### Limites d’API
+
+| **Élément** | **Limite** |
+|----|----|
+| taille de la recherche | 1000 |
+| valeurs filters.terms.loId | 25 |
+| Plage de sessions | 366 jours civils |
+| valeurs filterableData par filtre | 1000 |
+| ID learningObjectIds | 10,000 |
+| entrées loSummary | 1000 |
+| entrées de catégorie pour une catégorie filtrée par ID ou non filtrée | 10,000 |
+| searchfilters taille par défaut | 10, par type |
+
+Aucun point de terminaison ne renvoie de curseur d’exportation complète. N’utilisez pas ces points de terminaison pour exporter tous vos objets d’apprentissage.
+
+### Recommandation d’utilisation
+
+* **Filtres non pris en charge.** N’utilisez pas catalogLabelIds, andOfOrTerms ni compositeMatch. Ils ne sont pas pris en charge.
+* **Échelle des évaluations.** Le filtre AverageRating et filterableData utilisent une échelle de 0 à 5. La valeur AverageRating dans les résultats de recherche peut ne pas utiliser la même échelle.
+* **Comptages.** count peut être supérieur au nombre d&#39;éléments renvoyés par la réponse. L’API ignore les éléments qu’elle ne peut pas analyser.
+* **Résultats vides.** Un résultat vide n&#39;est pas toujours la preuve que rien ne correspond. Une erreur de recherche peut produire un résultat vide avec HTTP 200.
+* **Champs non renseignés.** Les champs tels que bannerImageUrl, catalogLabels et les échéances d&#39;inscription et d&#39;achèvement sur les instances ne sont actuellement pas renvoyés. N&#39;y touchez pas.
+* **Segment d&#39;environnement.** env fait partie du chemin, mais ne modifie pas les données renvoyées par l’API.
+* **URL et domaines de service.** Utilisez l&#39;**URL du service de recherche** de la section **Remise des données**. Seuls les domaines de **Autoriser les domaines répertoriés** peuvent appeler les points de terminaison à partir de votre serveur frontal.
