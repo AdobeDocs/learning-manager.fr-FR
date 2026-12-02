@@ -5,10 +5,10 @@ title: Modifications apportées aux API dans la version d’août 2026 de Adobe 
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: f00d2be7e631c4c16cde39f504897731a12acd37
 workflow-type: tm+mt
-source-wordcount: '3357'
-ht-degree: 3%
+source-wordcount: '4879'
+ht-degree: 2%
 ---
 
 # Modifications apportées aux API dans la version d’août 2026 de Adobe Learning Manager
@@ -19,7 +19,7 @@ Cette version ajoute trois nouveaux points d’entrée API publics de portée ad
 
 Ces points de terminaison fonctionnent uniquement avec des groupes d’utilisateurs personnalisés. Les groupes gérés par le système, tels que le groupe Tous les utilisateurs et les groupes d’utilisateurs générés automatiquement, ont la valeur readOnly : true dans la réponse de l’API et ne peuvent pas être modifiés ou supprimés via ces points de terminaison.
 
-Pour connaître les exigences d&#39;authentification d&#39;API, voir [Authentification d&#39;API Adobe Learning Manager](https://experienceleague.adobe.com/fr/docs/learning-manager/using/integration/developer-manual#authentication-using-oauth-20).
+Pour connaître les exigences d&#39;authentification d&#39;API, voir [Authentification d&#39;API Adobe Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual#authentication-using-oauth-20).
 
 ### Groupes d’utilisateurs points de terminaison d’API
 
@@ -31,7 +31,7 @@ Les trois points de terminaison nécessitent un jeton d’accès administrateur 
 | PUT | /primeapi/v2/userGroups/{id} | Mise à jour du nom ou de la description d’un groupe | 200 OK |
 | DELETE | /primeapi/v2/userGroups/{id} | Suppression d’un groupe d’utilisateurs personnalisé | 204 Aucun contenu |
 
-## **En-têtes de demande courants**
+### **En-têtes de demande courants**
 
 Les trois points de terminaison nécessitent les en-têtes suivants.
 
@@ -75,7 +75,9 @@ Crée un nouveau groupe d&#39;utilisateurs personnalisé avec une liste initiale
 | data[].type | Oui | chaîne | Doit être « utilisateur ». Aucun autre type de ressource n’est accepté. |
 | data[].id | Oui | chaîne | Chaîne d’ID utilisateur numérique. L’utilisateur doit appartenir au compte et avoir le statut ACTIF. |
 
-> **Remarque :** le tableau de données est utilisé uniquement lors de la création pour définir la liste de membres initiale. Pour ajouter ou supprimer des membres après la création, utilisez les points de terminaison d’appartenance de groupe d’utilisateurs existants.
+>[!NOTE]
+>
+>Le tableau de données est utilisé uniquement lors de la création pour définir la liste de membres initiale. Pour ajouter ou supprimer des membres après la création, utilisez les points de terminaison d’appartenance de groupe d’utilisateurs existants.
 
 #### **Réponse 201 Créée**
 
@@ -186,7 +188,9 @@ X-acap-caller-role: ROLE_ADMIN
 
 Le corps de la réponse est vide.
 
-> **Remarque :** le DELETE n&#39;est pas idempotent. L’envoi d’une deuxième demande de DELETE au même ID de groupe renvoie une erreur 400 avec le code DELETED_USERGROUP — et non 204. Considérez une réponse 400 DELETED_USERGROUP comme une confirmation que le groupe est déjà supprimé. La suppression en bloc n’est pas prise en charge ; chaque groupe nécessite une demande de DELETE distincte.
+>[!NOTE]
+>
+>Le mot de DELETE n’est pas impuissant. L’envoi d’une deuxième demande de DELETE au même ID de groupe renvoie une erreur 400 avec le code DELETED_USERGROUP — et non 204. Considérez une réponse 400 DELETED_USERGROUP comme une confirmation que le groupe est déjà supprimé. La suppression en bloc n’est pas prise en charge ; chaque groupe nécessite une demande de DELETE distincte.
 
 #### **Mot de DELETE des règles de validation**
 
@@ -205,7 +209,7 @@ Le workflow d’apprentissage externe via l’API reflète le workflow dans l’
 
 Les cinq points d’entrée ont une portée d’élève. Un élève ne peut accéder qu’à ses propres envois : l’API renvoie une erreur si un élève tente d’accéder aux données d’un autre élève.
 
-Pour connaître les exigences d&#39;authentification d&#39;API, voir [Authentification d&#39;API Adobe Learning Manager](https://experienceleague.adobe.com/fr/docs/learning-manager/using/integration/developer-manual#authentication-using-oauth-20).
+Pour connaître les exigences d&#39;authentification d&#39;API, voir [Authentification d&#39;API Adobe Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual#authentication-using-oauth-20).
 
 ### Points de terminaison d’API d’apprentissage externe
 
@@ -542,7 +546,9 @@ Résout la version de certification qui s’applique à l’élève actuel, en f
 | **Limite de taux (identifiants d’API élevés ou de niveau administrateur)** | 500 demandes par heure |
 | **Format de réponse** | application/vnd.api+json |
 
-**Remarque** : cette API renvoie des informations de version pour un seul élève à la fois. Elle ne renvoie pas la liste de toutes les versions d’une certification.
+>[!NOTE]
+>
+>Cette API renvoie des informations de version pour un seul élève à la fois. Elle ne renvoie pas la liste de toutes les versions d’une certification.
 
 **Paramètres de chemin**
 
@@ -576,7 +582,9 @@ curl -X GET --header 'Accept: application/vnd.api+json' \
 
 La réponse utilise la même structure qu’une réponse d’objet d’apprentissage standard, renvoyant la certification résolue.
 
-**Important :** le champ d&#39;ID dans la réponse est l&#39;ID de la certification **résolu**, la version spécifique applicable à cet élève. Il sera généralement différent de l’ID de certification racine que vous avez transmis en tant que loId, puisque l’objectif de cette API est de translater un ID racine dans la version correcte.
+>[!IMPORTANT]
+>
+>Le champ d&#39;ID dans la réponse est l&#39;ID de la certification **résolue**, la version spécifique applicable à cet élève. Il sera généralement différent de l’ID de certification racine que vous avez transmis en tant que loId, puisque l’objectif de cette API est de translater un ID racine dans la version correcte.
 
 ```
 {
@@ -617,31 +625,29 @@ La réponse utilise la même structure qu’une réponse d’objet d’apprentis
 }
 ```
 
-**Remarque :** cette API résout la version pour un élève par appel. Elle ne renvoie pas la liste de toutes les versions qui existent pour une certification racine.
+>[!NOTE]
+>
+>Cette API résout la version pour un élève par appel. Elle ne renvoie pas la liste de toutes les versions qui existent pour une certification racine.
 
 **Points importants**
 
-- **Certifications non récurrentes : I** si le loId que vous passez est une certification qui n&#39;est pas configurée pour se répéter, l&#39;API renvoie cette certification elle-même.
+* **Certifications non récurrentes : I** si le loId que vous passez est une certification qui n&#39;est pas configurée pour se répéter, l&#39;API renvoie cette certification elle-même.
+* **Versions intermédiaires ignorées : I** si l&#39;inscription active d&#39;un élève est passée directement d&#39;une version antérieure à une version ultérieure sans inscription active entre, l&#39;API résout toujours correctement la version actuelle de l&#39;élève. La présence de versions intermédiaires avec lesquelles l’élève n’a pas collaboré activement n’affecte pas la résolution.
+* **Certifications supprimées ou retirées :** une version de certification qui a été supprimée est entièrement exclue de la résolution. Une certification retirée peut toujours être considérée en fonction de son état ; si vous comptez sur une version spécifique restant résoluble, confirmez son état actuel plutôt que de supposer que la suppression à elle seule la supprime de la considération.
+* **La résolution est déterministe :** si les données d&#39;inscription d&#39;un élève sont dans un état incohérent (par exemple, plusieurs inscriptions sont marquées comme actuelles), l&#39;API résout vers la dernière version créée plutôt que de renvoyer un résultat imprévisible ou une erreur.
 
-- **Versions intermédiaires ignorées : I** si l&#39;inscription active d&#39;un élève est passée directement d&#39;une version antérieure à une version ultérieure sans inscription active entre, l&#39;API résout toujours correctement la version actuelle de l&#39;élève. La présence de versions intermédiaires avec lesquelles l’élève n’a pas collaboré activement n’affecte pas la résolution.
-
-- **Certifications supprimées ou retirées :** une version de certification qui a été supprimée est entièrement exclue de la résolution. Une certification retirée peut toujours être considérée en fonction de son état ; si vous comptez sur une version spécifique restant résoluble, confirmez son état actuel plutôt que de supposer que la suppression à elle seule la supprime de la considération.
-
-- **La résolution est déterministe :** si les données d&#39;inscription d&#39;un élève sont dans un état incohérent (par exemple, plusieurs inscriptions sont marquées comme actuelles), l&#39;API résout vers la dernière version créée plutôt que de renvoyer un résultat imprévisible ou une erreur.
-
-**Remarque** : un équivalent de portée administrateur de cette API n&#39;est pas disponible actuellement et est en cours d&#39;évaluation pour une prochaine version.
+>[!NOTE]
+>
+>Un équivalent de portée administrateur de cette API n’est pas disponible actuellement et est en cours d’évaluation pour une prochaine version.
 
 ### Utiliser cette API dans votre intégration
 
 Un cas d’utilisation courant est une page ou un portail externe qui répertorie les certifications auxquelles un élève peut accéder. Plutôt que de créer un lien direct vers un ID de certification spécifique, qui peut devenir obsolète après une périodicité. Créez un lien à l’aide de l’ID de certification racine et résolvez la version correcte au moment où l’élève la sélectionne.
 
-&#x200B;1. Stockez ou référencez des certifications dans votre intégration à l&#39;aide de l&#39;**ID de certification racine**, l&#39;ID de la certification telle qu&#39;elle a été créée au départ, avant toute périodicité.
-
-&#x200B;2. Lorsqu’un élève sélectionne une certification pour l’afficher ou l’utiliser, appelez GET /primeapi/v2/learningObjects/{loId}/applicableCertification, en transmettant l’ID de certification racine loId.
-
-&#x200B;3. Utilisez la version de certification renvoyée dans la réponse pour diriger l’élève vers la destination correcte, qu’il s’agisse d’une action d’inscription ou d’une vue de la progression actuelle.
-
-Cela garantit que les élèves obtiennent toujours la version de la certification qui correspond à leur inscription et à leur progression réelles, même si la certification se reproduit au fil du temps et génère de nouvelles versions.
+* Stockez ou référencez des certifications dans votre intégration à l&#39;aide de l&#39;**ID de certification racine**, l&#39;ID de la certification telle qu&#39;elle a été créée au départ, avant toute répétition.
+* Lorsqu’un élève sélectionne une certification pour l’afficher ou l’utiliser, appelez GET /primeapi/v2/learningObjects/{loId}/applicableCertification, en transmettant l’ID de certification racine loId.
+* Utilisez la version de certification renvoyée dans la réponse pour diriger l’élève vers la destination correcte, qu’il s’agisse d’une action d’inscription ou d’une vue de la progression actuelle.
+* Cela garantit que les élèves obtiennent toujours la version de la certification qui correspond à leur inscription et à leur progression réelles, même si la certification se reproduit au fil du temps et génère de nouvelles versions.
 
 ## Rapport : ID de formation racine dans le relevé de notes de l’élève
 
@@ -654,9 +660,326 @@ La colonne **ID de formation racine** est disponible par défaut dans le relevé
 | Cours intégré à une certification | ID de certification racine de la certification parent, et non le propre ID du cours |
 | Cours ou parcours d’apprentissage qui ne fait partie d’aucune certification | La même valeur que l’ID de formation ou l’ID de cours intégré pour cette ligne |
 
-**Remarque** : pour les comptes très volumineux avec un volume élevé de certifications, les valeurs d&#39;ID de formation racine dans le relevé de notes de l&#39;élève sont résolues par lots. Cela ne modifie pas l’exactitude des données, mais la génération de transcriptions très volumineuses peut prendre plus de temps.
+>[!NOTE]
+>
+>Pour les comptes très volumineux avec un volume élevé de certifications, les valeurs d’ID de formation racine dans le relevé de notes de l’élève sont résolues par lots. Cela ne modifie pas l’exactitude des données, mais la génération de transcriptions très volumineuses peut prendre plus de temps.
 
 Cette colonne vous permet de regrouper et de générer des rapports sur l&#39;historique complet d&#39;un élève pour chaque version d&#39;une certification périodique, plutôt que de traiter chaque périodicité comme un enregistrement indépendant et sans rapport. Chaque périodicité apparaît toujours comme sa propre ligne dans le relevé de notes de l&#39;élève. La colonne ID de formation racine identifie simplement les lignes appartenant à la même certification sous-jacente.
 
-**Remarque :** utilisez la colonne ID de formation racine pour suivre l&#39;historique complet de participation d&#39;un élève tout au long d&#39;une certification récurrente.
+>[!NOTE]
+>
+>Utilisez la colonne ID de formation racine lorsque vous devez suivre l’historique complet de participation d’un élève tout au long d’une certification récurrente.
 
+## Rapport utilisateur incrémentiel (API de tâche) {#incremental-user-report}
+
+### Présentation
+
+Le rapport d’utilisateur incrémentiel de Adobe Learning Manager est une nouvelle fonctionnalité d’API de tâche qui permet aux administrateurs et aux développeurs d’intégration d’exporter uniquement les utilisateurs dont les données ont été modifiées dans une fenêtre de date et d’heure spécifiée. Au lieu d’extraire à chaque fois la liste complète des utilisateurs, vous pouvez demander une tranche ciblée couvrant uniquement les utilisateurs nouveaux ou modifiés.
+
+Ce document couvre :
+
+- Pourquoi les rapports incrémentiels existent et quand les utiliser
+- Fonctionnement de la fonctionnalité, y compris le modèle de suivi des modifications
+- La nouvelle API de tâche pour les rapports utilisateur incrémentiels (payload, parameters, pagination)
+- Comment gérer les grands comptes (plus de 5 00 000 utilisateurs)
+- Champs suivis et non suivis
+- Limites et non-objectifs
+
+### Pourquoi utiliser les rapports incrémentiels
+
+Cette section explique la motivation de la fonctionnalité et doit vous aider à décider si les exportations incrémentielles ou complètes correspondent le mieux à votre intégration.
+
+### Problème avec les exportations d’utilisateurs complets
+
+L’exportation utilisateur complète actuelle (type de tâche generateUsers) renvoie chaque utilisateur d’un compte à chaque exécution. Pour les grands comptes d&#39;entreprise, cela crée deux problèmes importants :
+
+| Client | Volume utilisateur |
+|----------|-------------|
+| Client A | 2,1 millions d’utilisateurs |
+| Client B | 7 millions d’utilisateurs |
+| Client C | Plus de 1 million d’utilisateurs |
+| ID client | 7,7 millions d’utilisateurs (migration) |
+
+* À ces échelles, le pipeline d’exportation s’exécute à environ 90 % de l’utilisation du processeur lors de la récupération, du traitement et du stockage des données.
+* Les tableaux de bord en aval (PowerBI, Salesforce, intégrations personnalisées) réingèrent les enregistrements d’utilisateur inchangés à chaque exécution, ce qui fait perdre de la bande passante et du temps de traitement.
+* Il est impossible de demander « quels utilisateurs ont changé depuis ma dernière exportation ? » à l’aide de l’API actuelle.
+
+### Quand utiliser les rapports incrémentiels
+
+Utilisez l’exportation incrémentielle lorsque vous devez garder un système externe synchronisé avec les données utilisateur Adobe Learning Manager. Cas d’utilisation typiques :
+
+* Maintenir un tableau de bord d’entreprise (PowerBI, Tableau, SFDC) à jour avec les modifications de profil utilisateur.
+* Alimentation des systèmes de gestion des identités en aval avec des modifications de rôle, d’état ou de métadonnées.
+* Exécution nocturne ou horaire des pipelines de synchronisation delta au lieu de rechargements complets.
+* Réduction de la charge d’API et des coûts de transfert de données pour les comptes comptant des millions d’utilisateurs.
+
+Utilisez l’exportation complète (generateUsers) lorsque vous avez besoin d’une ligne de base faisant autorité, par exemple lors de la première configuration ou après un long intervalle entre les synchronisations.
+
+| Mode d’exportation | Utiliser quand... |
+|-------------|-----------|
+| Exportation complète (generateUsers) | Données d’amorçage initiales ; comptes avec moins de 50 000 utilisateurs ; récupération après une fenêtre de synchronisation manquée. |
+| Exportation incrémentielle (generateUserIncrementalReport) | Synchronisation delta régulière ; grands comptes ; pipelines ne nécessitant que des enregistrements modifiés |
+
+### Rapport sur l’utilisateur complet actuel
+
+(generateUsers) Cette section documente le rapport utilisateur d’API de tâche existant à titre de référence. Si vous le connaissez déjà, passez à la section suivante.
+
+### Fonctionnement
+
+Le rapport CSV de l’utilisateur actuel est soumis en tant que travail via l’API de travaux. Un pipeline Snaplogic récupère la tâche, exécute une requête MySQL sur la base de données du CAPTIVATE (tables user, usergroup, usergroup_user) et génère un fichier CSV.
+
+### Filtres disponibles
+
+La charge utile prend en charge trois filtres facultatifs :
+
+* `expandMetadata` - Transmettez true pour exporter les métadonnées en tant que colonne distincte.
+* `fetchActiveUsers` - Passe true pour exporter uniquement les utilisateurs actifs.
+* `peerAccountId` - Pour générer le rapport d&#39;utilisateur pour un compte de pairs.
+
+### Colonnes CSV
+
+Le fichier CSV exporté contient les colonnes suivantes :
+
+```
+internalUserID, userEmail, customerDefinedUniqueUserId, name, managerEmail,
+
+userType, state, excludedFromGamification, pointsEarned, profile, roles,
+
+dateCreated, lastLoginDate, dateDeleted, uiLocale, contentLocale,
+
+timeZoneCode, userSource, group, AF_location, AF_login, AF_externalaf,
+
+lastSocialActivityDate
+```
+
+### Charge utile de la demande
+
+Type de tâche : generateUsers. Rôle d’administrateur uniquement.
+
+```
+{
+
+  "data": {
+
+    "type": "job",
+
+    "attributes": {
+
+      "description": "<description of your choice>",
+
+      "jobType": "generateUsers",
+
+      "payload": {
+
+        "expandMetadata": "<true to export metadata as separate column>",
+
+        "fetchActiveUsers": "<true to export ACTIVE users only>",
+
+        "peerAccountId": "<peerAccountId for peer account report>"
+
+      }
+
+    }
+
+  }
+
+}
+```
+
+### Limitations
+
+* Aucun filtrage basé sur la date : chaque exécution exporte tous les utilisateurs.
+* Impossible pour les grands comptes - épuisement des ressources de pipeline supérieur à ~1 million d&#39;utilisateurs.
+* Aucune capacité incrémentielle ou delta.
+
+### Rapport utilisateur incrémentiel (generateUserIncrementalReport)
+
+Cette section décrit la nouvelle fonctionnalité : Rapport utilisateur incrémentiel.
+
+### Qu’est-ce qu’une exportation incrémentielle ?
+
+Une exportation incrémentielle renvoie uniquement les utilisateurs dont les données suivies ont été modifiées dans une fenêtre de date et d’heure de début et de fin spécifiée. Le serveur principal stocke un horodatage de la dernière modification pour les champs suivis de chaque utilisateur. Lorsque vous demandez un état pour une fenêtre donnée, seuls les utilisateurs dont la modification la plus récente se situe dans cette fenêtre sont inclus.
+
+### Fonctionnement du modèle de suivi des modifications
+
+Adobe Learning Manager conserve un horodatage de la dernière modification qui est mis à jour chaque fois qu’un champ suivi d’un utilisateur est modifié.
+
+Lorsque vous demandez un rapport incrémentiel avec start_date_time et end_date_time, le système renvoie les utilisateurs dont l&#39;horodatage de la dernière modification est compris entre [start_date_time, end_date_time]. Si un utilisateur a été modifié à la fois pendant et après la fenêtre (c&#39;est-à-dire qu&#39;il a été modifié à nouveau après end_date_time), cet utilisateur n&#39;est pas inclus dans le rapport, car son horodatage modifié en dernier lieu se trouve désormais au-delà de la fenêtre.
+
+>[!NOTE]
+>
+>Cela signifie qu’une exportation incrémentielle capture les utilisateurs dont la modification la plus récente se trouve dans la fenêtre spécifiée - tous les utilisateurs qui ont été touchés à un moment donné pendant la fenêtre.
+
+### Champs suivis pour les modifications
+
+Un utilisateur est inclus dans un rapport incrémentiel si l’un des champs suivants a été modifié :
+
+| Champ | Notes |
+|---|---|
+| userEmail | Adresse e-mail de l’utilisateur |
+| name | Prénom de l’utilisateur |
+| managerId | La table utilisateur stocke managerId. Si le managerId change, le champ est marqué comme étant modifié. Si seule l’adresse e-mail du responsable change (même managerId), ce champ n’est PAS considéré comme modifié. |
+| type | Classification interne ou externe des utilisateurs |
+| l&#39;état | Actif ou supprimé |
+| profile | Affectation de profil utilisateur |
+| Rôles | Ajouts ou suppressions de rôles |
+| uiLocale | Paramètres régionaux de l’interface utilisateur |
+| contentLocale | Paramètres régionaux du contenu |
+| timeZoneCode | Fuseau horaire de l’utilisateur |
+| Champs actifs (AF_*) | Tous les champs actifs configurés, par exemple AF_location, AF_login |
+| métadonnées | Tous les champs de métadonnées configurés |
+
+### Champs non suivis pour les modifications
+
+Les champs suivants apparaissent dans la sortie CSV, mais ne déclenchent pas l’inclusion dans une exportation incrémentielle lorsqu’ils sont modifiés :
+
+* excludeFromGamification
+* pointsEarned
+* lastLoginDate
+* dateDeleted
+* dateCreated
+* userSource
+* lastSocialActivityDate
+
+### Format de sortie
+
+Le rapport CSV incrémentiel a les mêmes colonnes et le même format que le rapport CSV de l’utilisateur complet. Toutes les colonnes apparaissent dans le même ordre, y compris toutes les colonnes de champs actifs et de métadonnées, indépendamment des champs modifiés pour les utilisateurs exportés.
+
+>[!NOTE]
+>
+>Si un nouveau champ actif est ajouté ou qu’un champ existant est supprimé, tous les utilisateurs affectés par cette modification apparaîtront lors de la prochaine exportation incrémentielle. Les nouvelles colonnes des nouveaux champs actifs sont ajoutées à la fin du rapport afin que les intégrations existantes liées à la position des colonnes ne soient pas rompues.
+
+### Nouvelle API de tâche pour le rapport utilisateur incrémentiel
+
+Le rapport utilisateur incrémentiel utilise l’API de tâche pour générer un fichier CSV contenant les utilisateurs dont les données suivies ont changé dans la fenêtre de date et d’heure spécifiée. Pour les jeux de résultats volumineux, utilisez le même modèle de pagination décrit plus loin dans ce document : soumettez la même fenêtre de date dans chaque demande et passez le dernier ID utilisateur reçu dans la réponse précédente en tant que fromUserId pour récupérer le bloc suivant.
+
+### Type de tâche
+
+Type de tâche : generateUserIncrementalReport
+
+### Charge utile de la demande
+
+```
+{
+
+    "data": {
+
+        "type": "job",
+
+        "attributes": {
+
+            "description": "description of your choice",
+
+            "jobType": "generateUserIncrementalReport",
+
+            "payload":{
+
+                 "fullExport": <Pass true to export all users. If fullExport is true, fromDate and toDate are ignored>,
+
+                 "expandMetadata": <Pass true to export metadata as separate columns>,
+
+                 "fromDate": <Start of the change window in ISO format, for example 2020-01-01T18:30:00.000Z>,
+
+                 "toDate": <End of the change window in ISO format, for example 2020-01-31T18:30:00.000Z>,
+
+                 "fromUserId": <For paginated requests, pass the last userId received in the previous response>
+
+            }
+
+        }
+
+   }
+
+}
+```
+
+### Paramètres de charge utile
+
+| Paramètre | Type | Description |
+|---|---|---|
+| fromDate | Chaîne (ISO 8601) | Requis pour l’exportation incrémentielle. Au début de la fenêtre de modification. Utiliser le format ISO 8601. |
+| toDate | Chaîne (ISO 8601) | Requis pour l’exportation incrémentielle. Fin de la fenêtre de modification. Utiliser le format ISO 8601. |
+| fromUserId | String | Facultatif. Pour les demandes paginées, transmettez le dernier ID utilisateur reçu dans la réponse précédente en tant que fromUserId. Omettez ce paramètre pour la première demande. |
+| expandMetadata | Booléen | Facultatif. Si la valeur est True, les métadonnées sont exportées sous forme de colonnes distinctes. |
+
+Pour une exportation incrémentielle, passez `fromDate` et `toDate` pour définir la fenêtre de modification. Si le jeu de résultats est supérieur à un bloc, poursuivez la pagination en envoyant les mêmes `fromDate` et `toDate` et en transmettant le dernier `userId` de la réponse précédente en tant que `fromUserId`. Si fullExport a la valeur true, la fenêtre de date est ignorée et l’API génère une exportation utilisateur complète.
+
+### Gestion des grands comptes (plus de 500 000 utilisateurs)
+
+Les rapports des utilisateurs sont générés à l’aide d’un pipeline de plateforme de données et la sortie est retournée par blocs pour prendre en charge les comptes volumineux. Si une exportation incrémentielle couvre plus de 500 000 utilisateurs, le rapport est paginé.
+
+### Modèle de pagination
+
+Pour récupérer toutes les pages d’une exportation incrémentielle volumineuse, transmettez les mêmes startDateTime et endDateTime dans chaque demande, ainsi que l’ID utilisateur du dernier utilisateur reçu dans le segment précédent à partir de l’ID utilisateur. L’API renvoie le prochain ensemble de 500 000 utilisateurs maximum avec un ID utilisateur supérieur à l’ID transmis par l’utilisateur.
+
+### Workflow de pagination
+
+Étape 1 : soumettez la première demande sans fromUserId.
+
+```
+// First request – no fromUserId
+
+{
+
+  "payload": {
+
+    "startDateTime": "2026-05-01T00:00:00Z",
+
+    "endDateTime": "2026-05-31T23:59:59Z"
+
+  }
+
+}
+```
+
+Étape 2 : recevez le premier bloc (jusqu’à 500 000 utilisateurs). Notez le dernier ID utilisateur dans la réponse.
+
+Étape 3 : soumettez la demande suivante, en passant la même fenêtre de date et le dernier ID utilisateur de la réponse précédente que fromUserId.
+
+```
+// Subsequent request – pass last userId from previous response as fromUserId
+
+{
+
+  "payload": {
+
+    "startDateTime": "2026-05-01T00:00:00Z",
+
+    "endDateTime": "2026-05-31T23:59:59Z",
+
+    "fromUserId": "<last userId from previous response>"
+
+  }
+
+}
+```
+
+Étape 4 : répétez l’opération jusqu’à ce qu’une réponse renvoie moins de 500 000 enregistrements, indiquant que vous avez atteint la dernière page.
+
+| Requête | fromUserId, paramètre |
+|---|---|
+| Première page | Ignorer de l’ID utilisateur |
+| Deuxième page | Transmettez le dernier ID utilisateur de la première page comme fromUserId. |
+| Troisième page | Transmettez le dernier ID utilisateur de la deuxième page en tant que fromUserId. |
+| ... (continuer) | ... |
+| Dernière page | La réponse contient moins de 500 000 enregistrements |
+
+>[!NOTE]
+>
+>Assurez-vous que vos `startDateTime` et `endDateTime` restent identiques dans toutes les demandes paginées pour une seule exécution d’exportation. La modification de la fenêtre de date au milieu de la pagination produira des résultats incohérents.
+
+### Limitations
+
+La portée du rapport utilisateur incrémentiel est intentionnelle. Les fonctionnalités suivantes ne sont pas couvertes :
+
+* Pas un rapport d’audit de l’utilisateur : il ne répertorie pas les champs spécifiques modifiés.
+* Aucune comparaison entre anciennes et nouvelles valeurs : le rapport affiche uniquement les valeurs de champ actuelles.
+* Aucun horodatage par modification : l’heure des modifications individuelles des champs n’est pas affichée.
+* Aucune indication du nombre de modifications : un utilisateur modifié une fois et un utilisateur modifié dix fois apparaissent de manière identique dans l’exportation.
+* Le format de rapport existant reste inchangé : la structure des colonnes du fichier CSV est identique à celle du rapport complet de l’utilisateur.
+
+### intégration de connecteur
+
+Le rapport utilisateur incrémentiel est conçu pour être utilisé dans les connecteurs Adobe Learning Manager (PowerBI, Salesforce et autres) en tant que remplacement compensé pour le rapport utilisateur complet dans les pipelines de synchronisation régulière. Cela permet aux connecteurs qui utilisent actuellement generateUsers de migrer vers le modèle incrémentiel sans apporter de modifications au schéma de données en aval.
+
+Les connecteurs peuvent utiliser le rapport incrémentiel pour la synchronisation delta et revenir au rapport complet pour les données d’amorçage ou la récupération.
