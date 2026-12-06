@@ -6,13 +6,15 @@ exl-id: c33ec5e4-0e96-4452-ada7-d48f9c71a123
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 374e4c4191fad77cf58e9261bc15b050cd5c074b
 workflow-type: tm+mt
-source-wordcount: '926'
+source-wordcount: '969'
 ht-degree: 0%
 ---
 
 # Ajout d’un jeu de rôle d’entraîneur virtuel à un cours
+
+## Présentation
 
 Publish d’un jeu de rôle de coach virtuel pour faciliter la tâche, puis ajoutez-le à un cours afin que les élèves puissent y accéder dans le cadre d’un parcours d’apprentissage structuré.
 
@@ -65,6 +67,8 @@ Une fois l’assistance à la tâche publiée, ajoutez-la à n’importe quel co
 >[!NOTE]
 >
 >Toutes les mises à jour apportées à l’assistance à la tâche, y compris les modifications apportées au contenu du jeu de rôles, sont automatiquement répercutées dans tous les cours auxquels elle a été ajoutée. Si le jeu de rôles fait partie d’une évaluation formelle, republiez l’assistance à la tâche après avoir apporté des modifications afin que les élèves puissent voir la dernière version.
+>
+>Cela ne s’applique pas au score de réussite, aux pondérations de rubrique, au ratio Connaissances/Style ou à l’option de chargement de la présentation de l’élève. Ils sont verrouillés une fois le jeu de rôle publié, de sorte que la mise à jour de l’assistance à la tâche ne peut pas les modifier. Afficher [Paramètres verrouillés après la publication](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing) pour plus d&#39;informations.
 
 ## Inclusion d’un coach virtuel dans un parcours d’apprentissage
 

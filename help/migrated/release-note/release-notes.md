@@ -7,9 +7,9 @@ exl-id: ae9251b6-5326-42c2-881e-2ab3393d9e17
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: ef9a0b2025b894d8bf1211ab868d6a8e21426570
+source-git-commit: 20a0924f2fb9abe907806aae75fc4da118c33c84
 workflow-type: tm+mt
-source-wordcount: '40424'
+source-wordcount: '40487'
 ht-degree: 55%
 ---
 # Notes de mise à jour de Adobe Learning Manager
@@ -77,15 +77,15 @@ Prise en charge de **LTI pour NRPS :** Adobe Learning Manager lit désormais les
 
 [En savoir plus](/help/migrated/administrators/feature-summary/safe-exam-browser.md)
 
-**Améliorations hors connexion :** Learning Manager permet désormais un accès contrôlé au contenu d’apprentissage sans que les utilisateurs aient à se connecter.
+**Améliorations de l&#39;expérience hors connexion :** Adobe Learning Manager introduit le catalogue public, une page de configuration centralisée qui permet aux administrateurs de gérer l&#39;accès public au contenu d&#39;apprentissage et de contrôler la façon dont les offres d&#39;apprentissage sont découvertes par les visiteurs non connectés, les moteurs de recherche et les assistants IA.
 
-* **Consommation de contenu sans connexion :** les administrateurs activent ou désactivent l&#39;accès sans connexion pour le compte. Les auteurs rendent un cours entier, ou des modules spécifiques, disponibles sans connexion. Les parcours d’apprentissage et les certifications suivent les paramètres des cours qu’ils contiennent. Seul le contenu individualisé est pris en charge.
-* **Catalogues publics :** les administrateurs choisissent les catalogues qui apparaissent dans l&#39;académie publique.
-* **Découverte par les moteurs de recherche et les assistants IA (Beta) :** les académies publiques peuvent être découvertes par les moteurs de recherche et les assistants IA. Chaque académie reçoit son propre plan de site et robots.txt, et Learning Manager génère automatiquement des méta-titres, des méta-descriptions et des données structurées. Cette fonctionnalité nécessite un domaine personnalisé sur Adobe Learning Manager natif.
+Le connecteur Training Data Access (TDA), précédemment disponible pour les administrateurs d’intégration, est obsolète et sa fonctionnalité est désormais disponible dans les paramètres du catalogue public.  Les administrateurs peuvent gérer les domaines autorisés et l’extraction de données, et rechercher des points de terminaison de service à partir de la livraison de données dans les paramètres du catalogue public.
 
->[!NOTE]
->
->La documentation de cette fonctionnalité sera disponible sous peu.
+**Fonctionnement des catalogues publics**
+
+* Les administrateurs peuvent activer Catalogue public à partir des paramètres avancés, sélectionner les catalogues à afficher dans l&#39;académie publique et contrôler la façon dont les moteurs de recherche et les assistants d&#39;IA découvrent les pages d&#39;apprentissage publiques. Adobe Learning Manager prend également en charge la découvrabilité par le biais de sitemaps générés automatiquement, de fichiers robots.txt et de données structurées. Voir [Expérience hors connexion](../administrators/feature-summary/non-logged-in-experience.md) pour plus d&#39;informations.
+* Les auteurs peuvent créer et gérer du contenu d’apprentissage qui peut être mis à disposition via des catalogues publics. Pour plus d&#39;informations, consultez [Créer un cours hors connexion](/help/migrated/authors/feature-summary/non-logged-in-course.md).
+* Les élèves peuvent explorer le contenu d’apprentissage accessible au public sans se connecter et découvrir des opportunités d’apprentissage pertinentes via les moteurs de recherche et les assistants IA. Afficher [Explorer les cours sans se connecter](../learners/feature-summary/non-logged-in-course-learners.md) pour plus d&#39;informations.
 
 **Coach virtuel :** Virtual Coach est une solution de coaching et de jeu de rôle basée sur l&#39;IA qui permet aux élèves de s&#39;entraîner à des conversations réalistes en milieu de travail. Il prend en charge neuf langues et peut être utilisé comme aide à la tâche autonome ou intégré à un cours.
 

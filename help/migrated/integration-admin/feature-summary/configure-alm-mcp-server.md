@@ -3,9 +3,9 @@ description: Configurez le serveur MCP (Model Context Protocol) une fois pour vo
 jcr-language: en_us
 title: Configuration du serveur MCP Adobe Learning Manager
 exl-id: b5d2c08e-a11e-4f55-9ba5-a652a9575678
-source-git-commit: 47770f784e9f88684c19d6c72cf08b1f36e859fe
+source-git-commit: 7e1fc94ef04248d9fe863ceedd7c9b2b4d9e5e97
 workflow-type: tm+mt
-source-wordcount: '2089'
+source-wordcount: '2173'
 ht-degree: 1%
 ---
 
@@ -27,11 +27,11 @@ Un client MCP, tel que Claude ou ChatGPT, envoie des demandes à l’URL du serv
 
 Le serveur utilise le flux de code d’autorisation OAuth 2.0. L’assistant IA s’authentifie en tant que client confidentiel avec l’ID client et le secret client d’une application Adobe Learning Manager. Le serveur ne prend pas en charge l&#39;inscription client dynamique OAuth.
 
-## Création d’un serveur MCP dans Learning Manager
+## Création d’un serveur MCP dans Adobe Learning Manager
 
 La création d’un serveur MCP configure une application OAuth et vous fournit l’URL du serveur MCP, l’ID du client et la clé secrète du client.
 
-1. Connectez-vous à Learning Manager en tant qu’administrateur d’intégration.
+1. Se connecter à Learning Manager en tant qu’administrateur d’intégration.
 2. Dans le menu de navigation, sélectionnez **Serveurs MCP**.
 3. Dans le coin supérieur droit, sélectionnez **Créer**.
 
@@ -40,7 +40,7 @@ La création d’un serveur MCP configure une application OAuth et vous fournit 
 4. Sur la page **Détails de l&#39;application**, saisissez ce qui suit, puis sélectionnez **Suivant** :
 
    * **Nom de l&#39;application :** Saisissez jusqu&#39;à 50 caractères, par exemple ALM pour Claude. Les élèves voient ce nom lorsqu’ils autorisent la connexion. Choisissez donc un nom qu’ils reconnaissent.
-   * **Rediriger les domaines :** entrez le domaine de rappel de chaque assistant IA, un domaine par ligne. Commencez chaque élément par et n’incluez pas de tracé. Ce champ est obligatoire.
+   * **Rediriger les domaines :** entrez le domaine HTTPS de chaque assistant IA qui se connectera, un domaine par ligne. Par exemple, entrez https://claude.ai ou https://chatgpt.com. N’incluez pas le chemin de rappel ni les paramètres de requête. Ce champ est obligatoire.
    * **Description :** entrez jusqu&#39;à 150 caractères, par exemple, pour permettre aux élèves d&#39;utiliser ALM de Claude.
 
 5. Sur la page **Configuration des outils**, passez en revue les outils et les descriptions utilisés par les assistants IA pour décider quand appeler chaque outil. Pour modifier une description, sélectionnez **Actions** (**...**) > **Modifier**. Pour restaurer la valeur par défaut, sélectionnez **Réinitialiser**. Sélectionnez ensuite **Suivant**.
@@ -57,7 +57,7 @@ Enregistrez le domaine de chaque assistant IA que vous envisagez de connecter.
 
 >[!IMPORTANT]
 >
->Enregistrez des domaines exacts, tels que [https://chatgpt.com](https://chatgpt.com/). N&#39;utilisez pas de caractères génériques partiels tels que [https://*chatgpt.com*](https://chatgpt.com)*, car ils peuvent correspondre à des domaines non liés. Pour autoriser les sous-domaines, utilisez un caractère générique de libellé entier tel que* [*https://*.example.com](https://encoded-592c9deb-987b-4562-aa3c-9fa3d37d83e9.uri/https%3a%2f%2f.example.com).
+>Saisissez uniquement le domaine dans **Rediriger les domaines**, et non l&#39;URL de rappel complète. Par exemple, pour l’URL de rappel https://claude.ai/api/mcp/auth_callback, entrez https://claude.ai. Pour une URL de rappel ChatGPT telle que https://chatgpt.com/connector/oauth/\&lt;id\>, entrez https://chatgpt.com. Les URL de rappel complètes du tableau sont fournies à titre de référence uniquement.
 
 Un serveur MCP peut desservir plusieurs assistants IA si vous listez tous leurs domaines de redirection. Pour révoquer l’accès d’un assistant sans affecter les autres, créez un serveur MCP distinct pour chacun d’eux. Tous les serveurs utilisent la même URL de serveur MCP.
 
@@ -69,20 +69,18 @@ L’administrateur de votre assistant AI connecte le serveur MCP. Les interfaces
 
 >[!NOTE]
 >
->Le client AI recadre et formate les réponses renvoyées par l’outil answer_learning_content_question, de sorte que la verbosité des réponses puisse varier d’un client à l’autre.
+>Lorsque vous posez une question sur le contenu d’apprentissage, Adobe Learning Manager renvoie le résultat via l’outil answer_learning_content_question. Le client AI utilise son propre modèle de langue, vos préférences, les instructions du projet et le libellé de votre question pour composer la réponse affichée. Son libellé, sa mise en forme et son niveau de détail peuvent donc différer d’une réponse à la même question dans l’assistant d’apprentissage Adobe Learning Manager. Il s’agit d’un comportement attendu. Adobe Learning Manager ne contrôle pas la présentation finale du client IA.
 
 Avant de commencer, vérifiez que le serveur MCP est activé pour votre compte et que vous disposez de l’URL du serveur MCP, de l’ID client et du secret client de la section précédente.
 
 ### Connecter Claude Pro ou Max
 
-**Remarque :** la verbalité des réponses aux questions posées change lorsque les réponses de l&#39;outil answer_learning_content_question sont recadrées et formatées par les clients.
-
-1. Dans Claude, accédez à **Personnaliser** \> **Connecteurs**.
+1. Dans Claude, accédez à **Personnaliser** > **Connecteurs**.
 2. Sélectionnez **Ajouter** (+), puis sélectionnez **Ajouter un connecteur personnalisé**.
 3. Saisissez les détails de connecteur, puis sélectionnez **Continuer** :
 
-   1. **Nom :** Saisissez un nom reconnu par vos élèves, par exemple, Adobe Learning Manager.
-   2. **URL du serveur MCP distant :** entrez l&#39;URL du serveur MCP à partir de la page Informations d&#39;identification du client, au format [https://\[alm-host\]/v1/mcp](https://[alm-host]/v1/mcp).
+   * **Nom :** Saisissez un nom reconnu par vos élèves, par exemple, Adobe Learning Manager.
+   * **URL du serveur MCP distant :** entrez l&#39;URL du serveur MCP à partir de la page Informations d&#39;identification du client, au format [https://\[alm-host\]/v1/mcp](https://[alm-host]/v1/mcp).
 
 4. Sous **Authentification**, conservez **Connexion**. Claude lit les paramètres OAuth de Learning Manager et marque les options correspondantes comme *Détecté*.
 5. Sous **Client OAuth**, sélectionnez **Utiliser votre propre client OAuth**. Collez l&#39;**ID client** et la **clé secrète client**.
@@ -96,12 +94,8 @@ Avant de commencer, vérifiez que le serveur MCP est activé pour votre compte e
 
 Seul le propriétaire de l’organisation, ou un membre avec un rôle qui peut gérer les connecteurs, peut ajouter le connecteur. Les membres ne voient jamais l’ID ou le secret du client.
 
->[!NOTE]
->
->Le niveau de détail des réponses aux questions posées change lorsque les réponses de l’outil answer_learning_content_question sont recadrées et formatées par les clients.
-
-1. Dans Claude, connectez-vous en tant que propriétaire d’organisation ou membre autorisé à gérer les connecteurs.
-2. Accédez à **Paramètres de l’organisation** \> **Connecteurs**.
+1. Dans Claude, connectez-vous en tant que propriétaire de l’organisation ou membre autorisé à gérer les connecteurs.
+2. Accédez à **Paramètres de l&#39;organisation** > **Connecteurs**.
 3. Sélectionnez **Ajouter**, survolez **Personnalisé**, puis sélectionnez **Web**.
 4. Saisissez le nom et l&#39;URL du serveur MCP, puis définissez **Authentification** et **Client OAuth** comme décrit aux étapes 4 et 5 de la procédure précédente.
 5. Sélectionnez **Ajouter**.
@@ -109,10 +103,6 @@ Seul le propriétaire de l’organisation, ou un membre avec un rôle qui peut g
 Le connecteur est maintenant disponible pour votre organisation. Chaque membre sélectionne **Connect** et se connecte à Learning Manager avec son propre compte.
 
 ### Connecter ChatGPT Team ou Enterprise
-
->[!NOTE]
->
->Le niveau de détail des réponses aux questions posées change lorsque les réponses de l’outil answer_learning_content_question sont recadrées et formatées par les clients.
 
 1. Connectez-vous à ChatGPT en tant que propriétaire ou administrateur de l’espace de travail.
 2. Dans la barre latérale gauche, cliquez sur **Plug-ins**.
@@ -127,12 +117,12 @@ Le connecteur est maintenant disponible pour votre organisation. Chaque membre s
 
 5. Cliquez sur **Paramètres OAuth avancés**. ChatGPT détecte automatiquement les points d’entrée OAuth ALM.
 6. Sous **Inscription du client**, conservez **Méthode d&#39;inscription** définie sur **Client OAuth défini par l&#39;utilisateur**, puis entrez l&#39;**ID de client OAuth** et le **secret de client OAuth** à partir de l&#39;étape 1.
-7. Vérifiez l&#39;**URL de rappel** affichée dans ce panneau. Son domaine (<https://chatgpt.com>) doit se trouver dans **Rediriger les domaines** du serveur MCP à partir de l&#39;étape 1.
+7. Vérifiez l&#39;**URL de rappel** affichée dans ce panneau. Son domaine, tel que https://chatgpt.com, doit être répertorié dans les **domaines de redirection** du serveur MCP. Ne copiez pas le chemin de rappel ou les paramètres de requête dans ce champ.
 
    ![](/help/migrated/integration-admin/feature-summary/assets/1.5-Integration-Administrator-Configure-ALM-MCP-server-image3.png)
 
-       **Les points de terminaison sont découverts automatiquement**
-   
+   **Les points de terminaison sont découverts automatiquement**
+
    En règle générale, il n’est pas nécessaire de modifier les points d’entrée OAuth. Si ChatGPT les demande, utilisez : Auth URL [https://\[alm-host\]/oauth/o/authority](https://[alm-host]/oauth/o/allow), Token URL [https://\[alm-host\]/oauth/token](https://[alm-host]/oauth/token), Registration URL empty, Resource [https://\[alm-host\]/v1/mcp](https://[alm-host]/v1/mcp), scope learner:write.
 
 8. Sélectionnez **Je comprends et je veux continuer**, puis cliquez sur **Créer**.
@@ -157,7 +147,7 @@ Vous ne pouvez pas régénérer une clé secrète client. Pour le faire pivoter 
 
 1. Créez un nouveau serveur MCP, comme décrit précédemment dans cet article.
 2. Mettez à jour votre assistant IA avec le nouvel ID client et la nouvelle clé secrète client.
-3. Dans **Administrateur d&#39;intégration** > **Serveurs MCP**, sélectionnez **Actions** (**...**) > **Supprimer** pour l&#39;ancien serveur.
+3. Dans **Administrateur d&#39;intégration** \> **Serveurs MCP**, sélectionnez **Actions** (**...**) \> **Supprimer** pour l&#39;ancien serveur.
 
 Les élèves doivent se reconnecter une fois que vous avez changé de compte.
 
@@ -182,30 +172,30 @@ Le serveur MCP expose les outils suivants. Tous s’exécutent avec les autorisa
 </thead>
 <tbody>
 <tr>
-<td>search_learning_items</td>
+<td>search_learning_itemsread-only</td>
 <td>Recherche dans le catalogue des cours, des parcours d’apprentissage, des certifications, des assistances à la tâche, des badges, des compétences, des catalogues et des balises. Filtres : type, état de l’élève, compétence, balise, catalogue, format de livraison, prix et langue. Renvoie jusqu’à 10 résultats par page.</td>
 <td>« Cours Python pour débutants »<br />
 « Formations gratuites en salle de classe en français »</td>
 </tr>
 <tr>
-<td>list_my_learning_enrollments</td>
+<td>list_my_learning_enrollmentsread-only</td>
 <td>Répertorie l’apprentissage auquel l’élève est inscrit, en cours et terminé, avec l’état, la progression et l’échéance. Inscription la plus récente en premier par défaut.</td>
 <td>« À quoi suis-je inscrit ? »<br />
 « Qu'est-ce qui va bientôt arriver ? »<br />
 « Mes formations terminées »</td>
 </tr>
 <tr>
-<td>get_learning_object</td>
+<td>get_learning_objectread-only</td>
 <td>Obtient des détails complets sur un cours, un parcours d'apprentissage, une certification ou une assistance à la tâche par ID, y compris éventuellement des instances, des compétences et des sous-éléments.</td>
 <td>« Parlez-moi du deuxième cours »</td>
 </tr>
 <tr>
-<td>get_my_learning_profile</td>
+<td>get_my_learning_profileread-only</td>
 <td>Obtient le profil ALM de l’élève, y compris le compte et le responsable.</td>
 <td>« Qui est mon responsable dans ALM ? »</td>
 </tr>
 <tr>
-<td>answer_learning_content_question</td>
+<td>answer_learning_content_questionuses utilise des crédits IA</td>
 <td>Répond aux questions sur le sujet du cours à l’aide de l’assistant d’apprentissage ALM, en s’appuyant sur le contenu du cours avec des citations. Renvoie un ID de conversation que l'assistant utilise pour les questions de suivi.</td>
 <td>« Expliquer TCP et UDP comme traité dans mon cours de mise en réseau »</td>
 </tr>
@@ -230,7 +220,7 @@ Les conversations démarrées via answer_learning_content_question apparaissent 
 
 ## Référence des points de terminaison OAuth {#oauth-endpoints-reference}
 
-Claude et ChatGPT les découvrent automatiquement. Ils sont répertoriés ici pour les clients ou les proxys qui ont besoin d’être saisis manuellement. Remplacez `alm-host` par l&#39;hôte dans l&#39;URL de votre serveur MCP (votre hôte de région ou domaine personnalisé ALM).
+Claude et ChatGPT les découvrent automatiquement. Ils sont répertoriés ici pour les clients ou les proxys qui ont besoin d’être saisis manuellement. Remplacez \[alm-host\] par l’hôte dans l’URL de votre serveur MCP (votre hôte de région ou domaine personnalisé ALM).
 
 | **Valeur** | **URL** |
 |----|----|
@@ -238,7 +228,7 @@ Claude et ChatGPT les découvrent automatiquement. Ils sont répertoriés ici po
 | URL d’autorisation | [https://\[alm-host\]/oauth/o/allow](https://[alm-host]/oauth/o/allow) |
 | URL du jeton | [https://\[alm-host\]/oauth/token](https://[alm-host]/oauth/token) |
 | Actualiser l’URL | [https://\[alm-host\]/oauth/token/refresh](https://[alm-host]/oauth/token/refresh) |
-| Base du serveur d’autorisations | [https://\[alm-host\]](https://[alm-host]) |
+| Base du serveur d’autorisations | &lbrack;https://\[alm-host](https://[alm-host)\] |
 | Ressource | [https://\[alm-host\]/v1/mcp](https://[alm-host]/v1/mcp) |
 | Portée | élève:write |
 
@@ -252,6 +242,7 @@ Claude et ChatGPT les découvrent automatiquement. Ils sont répertoriés ici po
 | Connecté avec le mauvais utilisateur ALM | Le navigateur disposait déjà d&#39;une session ALM. Déconnectez-vous, déconnectez-vous d’ALM (ou utilisez une fenêtre privée), puis reconnectez-vous. |
 | « Limite de taux dépassée » à partir de l’outil Q&amp;R | L’élève a dépassé la limite de taux de questions-réponses. Patientez une minute et réessayez. |
 | L’assistant demande à se reconnecter | Le jeton de l’élève a expiré ou a été révoqué. Cliquez à nouveau sur **Se connecter**. |
+| La sélection de **Suivant** sur **Configuration de l&#39;outil** renvoie 400 BAD_REQUEST avec le message « Ne fournissez aucun chemin ou paramètre de requête ». | Une valeur dans **Rediriger les domaines** inclut un chemin de rappel ou des paramètres de requête. Revenez à **Détails de l&#39;application** et entrez uniquement le domaine HTTPS de chaque assistant IA, tel que https://claude.ai ou https://chatgpt.com. Sélectionnez ensuite **Suivant** pour continuer la configuration. |
 
 ## FAQ
 
@@ -259,7 +250,7 @@ Claude et ChatGPT les découvrent automatiquement. Ils sont répertoriés ici po
 Non. Un administrateur d’intégration doit créer un serveur MCP dans Adobe Learning Manager (étape 1), car le serveur MCP ne prend pas en charge l’enregistrement dynamique des clients.
 
 **Pouvons-nous utiliser notre propre domaine ?**
-Oui. Si votre compte Adobe Learning Manager possède un domaine personnalisé, utilisez-le à la place de `alm-host` dans toutes les URL.
+Oui. Si votre compte Adobe Learning Manager possède un domaine personnalisé, utilisez-le à la place de [alm-host] dans toutes les URL.
 
 **Quels rôles ALM peuvent utiliser le serveur MCP ?**
 Tout utilisateur Adobe Learning Manager peut se connecter. Les outils agissent dans le contexte de l’élève et les propres vérifications d’autorisation d’ALM s’appliquent à chaque demande.

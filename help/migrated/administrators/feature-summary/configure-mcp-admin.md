@@ -3,9 +3,9 @@ description: Créez, gérez et retirez des serveurs Model Context Protocol dans 
 jcr-language: en_us
 title: Configuration d'un serveur Model Context Protocol
 exl-id: 3130c36d-e63e-4cd6-b0ed-561371b9b261
-source-git-commit: 89aa1b5ab02eed8a61507ab162fcbbd384e6c5fc
+source-git-commit: 7e1fc94ef04248d9fe863ceedd7c9b2b4d9e5e97
 workflow-type: tm+mt
-source-wordcount: '694'
+source-wordcount: '740'
 ht-degree: 1%
 ---
 
@@ -22,30 +22,30 @@ Chaque serveur MCP enregistre une application cliente OAuth 2.0 qui autorise les
 ## Création du serveur MCP
 
 1. Connectez-vous à Adobe Learning Manager en tant qu’administrateur.
-2. Accédez à **IA dans Learning** > **Serveurs MCP**.
+2. Accédez à **IA dans l&#39;apprentissage** > **Serveurs MCP**.
 3. Sélectionnez **Nouveau serveur MCP**.
 4. Saisissez les détails du serveur, y compris une description.
 
    * **Nom du serveur :** Saisissez un nom de 50 caractères maximum.
    * **Description :** entrez une brève description de 150 caractères maximum.
    * **URL :** entrez l&#39;URL de votre entreprise ou de votre application.
-   * **Rediriger les domaines :** Entrez le domaine de chaque client IA qui se connectera, tel que [http://\*.chatgpt.com](https://encoded-592c9deb-987b-4562-aa3c-9fa3d37d83e9.uri/http%3a%2f%2f*.chatgpt.com) ou [http://\*.claude.ai](https://encoded-592c9deb-987b-4562-aa3c-9fa3d37d83e9.uri/http%3a%2f%2f*.claude.ai). Ce champ est obligatoire.
+   * **Rediriger les domaines :** entrez le domaine HTTPS de chaque client IA qui se connectera, un domaine par ligne. Par exemple, entrez https://chatgpt.com ou https://claude.ai. Saisissez uniquement le domaine, et non l’URL de rappel complète, et n’incluez pas de chemin d’accès ni de paramètres de requête. Ce champ est obligatoire.
 
-   ![](assets/2_Administrator--Configure-MCP-image1.png)
+   ![](/help/migrated/administrators/feature-summary/assets/2_Administrator--Configure-MCP-image1.png)
 
 5. Sélectionnez **Suivant**.
 6. Sur la page **Outils disponibles**, passez en revue les outils d&#39;élève exposés par le serveur. Fournir des descriptions détaillées, contextuelles et axées sur les objectifs pour les outils MCP.Fournir des descriptions contextuelles détaillées pour chaque outil. Une description précise permet aux clients compatibles avec MCP de sélectionner et d&#39;appeler l&#39;outil approprié. Indiquez l’objectif de l’outil, les tâches prises en charge, les entrées attendues et les cas d’utilisation typiques.
 
-   ![](assets/2_Administrator--Configure-MCP-image2.png)
+   ![](/help/migrated/administrators/feature-summary/assets/2_Administrator--Configure-MCP-image2.png)
 
    Sélectionnez **Afficher** pour chaque outil afin d&#39;afficher les instructions permettant de déterminer quand l&#39;outil est sélectionné et comment l&#39;outil répond.
 
-   ![](assets/2_Administrator--Configure-MCP-image3.png)
+   ![](/help/migrated/administrators/feature-summary/assets/2_Administrator--Configure-MCP-image3.png)
 
 7. Sélectionnez **Informations d&#39;identification du client** dans le volet de navigation de gauche.
 8. Copiez l&#39;**URL du point de terminaison MCP**, l&#39;**ID client** et la **clé secrète**. Sélectionnez **Copier** en regard de chaque valeur.
 
-   ![](assets/2_Administrator--Configure-MCP-image4.png)
+   ![](/help/migrated/administrators/feature-summary/assets/2_Administrator--Configure-MCP-image4.png)
 
 9. Sélectionnez **Fermer**.
 
@@ -62,16 +62,16 @@ Une description de l’outil indique au client AI quand sélectionner l’outil 
 1. Sur la page **Outils disponibles**, sélectionnez le menu **Actions** d&#39;un outil.
 2. Sélectionnez **Configuration de l&#39;outil MCP** \> **Modifier**.
 
-   ![](assets/2_Administrator--Configure-MCP-image5.png)
+   ![](/help/migrated/administrators/feature-summary/assets/2_Administrator--Configure-MCP-image5.png)
 
 3. Dans la boîte de dialogue **Modifier l&#39;outil**, mettez à jour **Instructions/Description**.
 
-   ![](assets/2_Administrator--Configure-MCP-image6.png)
+   ![](/help/migrated/administrators/feature-summary/assets/2_Administrator--Configure-MCP-image6.png)
 
 4. Sous **Exemples d&#39;invites**, modifiez les invites. Pour ajouter une invite, sélectionnez **Ajouter un autre exemple**.
 5. Sélectionnez **Enregistrer**.
 
-Pour rétablir le libellé d&#39;origine d&#39;un outil, sélectionnez le menu **Actions** de l&#39;outil, puis sélectionnez **Configuration de l&#39;outil MCP** \> **Réinitialiser**.
+Pour rétablir le libellé d&#39;origine d&#39;un outil, sélectionnez le menu **Actions** de l&#39;outil, puis sélectionnez **Configuration de l&#39;outil MCP** > **Réinitialiser**.
 
 ## Modification d’un serveur MCP
 
@@ -101,6 +101,9 @@ Créez un nouveau serveur et fournissez les nouvelles informations d’identific
 
 **Le client AI utilise le mauvais outil.**
 Passez en revue les descriptions d’outils que vous avez modifiées. Sélectionnez **Réinitialiser** pour restaurer le libellé d&#39;origine.
+
+**La sélection de Suivant pendant l&#39;installation renvoie « Ne fournissez aucun chemin d&#39;accès ni paramètre de requête ».**
+Cochez **Rediriger les domaines** sur la page de détails de l’application. Remplacez toute URL de rappel complète par son domaine HTTPS. Par exemple, remplacez https://claude.ai/api/mcp/auth_callback par https://claude.ai. Supprimez tous les paramètres de requête, puis poursuivez la configuration.
 
 ## Bonnes pratiques
 

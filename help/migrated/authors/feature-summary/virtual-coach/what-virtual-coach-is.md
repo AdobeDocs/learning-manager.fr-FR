@@ -6,9 +6,9 @@ exl-id: f876ff9a-69d0-4317-883e-5d4a947aba29
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 374e4c4191fad77cf58e9261bc15b050cd5c074b
 workflow-type: tm+mt
-source-wordcount: '1637'
+source-wordcount: '1662'
 ht-degree: 0%
 ---
 
@@ -97,6 +97,8 @@ Un auteur crée chaque jeu de rôle à partir des matériaux qu’il fournit : d
 ## Fonctionnement du score
 
 Chaque jeu de rôle produit un score global composé d&#39;un **score de connaissances** (si l&#39;élève a couvert les sujets requis et fourni des informations précises) et d&#39;un **score de style** (comment l&#39;élève a communiqué : rythme, clarté, mots de remplissage, longueur de phrase et énergie). Les auteurs définissent le poids de chaque composant lorsqu’ils configurent le scénario. Comprendre la ventilation complète de la façon dont ces scores sont calculés et comment interpréter un rapport. Découvrez [comment comprendre votre rapport de performances Virtual Coach](/help/migrated/learners/feature-summary/virtual-coach/understand-virtual-coach-performance-report.md).
+
+Le score de réussite, les pondérations des sujets et le rapport Connaissances/Style sont verrouillés une fois le jeu de rôle publié. Afficher [Paramètres verrouillés après la publication](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing) pour plus d&#39;informations.
 
 ## Fonctionnalités clés
 

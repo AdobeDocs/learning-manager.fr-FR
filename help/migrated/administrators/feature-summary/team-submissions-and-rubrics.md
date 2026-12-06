@@ -3,17 +3,19 @@ description: Découvrez comment fonctionnent les soumissions d’équipe et l’
 jcr-language: en_us
 title: Soumissions et rubriques d’équipe dans Adobe Learning Manager
 exl-id: fa22d160-770e-4a39-aa66-0f0c58eb1980
-source-git-commit: 4bd1adb286e70ba4b11f32b0f5a17c2f82485e56
+source-git-commit: f087a34e49c4bb160e5a92797415abc637ff5934
 workflow-type: tm+mt
-source-wordcount: '1759'
+source-wordcount: '1760'
 ht-degree: 0%
 ---
 
 # Soumissions et évaluation de l’équipe dans Adobe Learning Manager
 
-De nombreux programmes de formation dépendent de deux choses : les apprenants qui collaborent sur un travail réel et les instructeurs qui évaluent ce travail de manière cohérente. Par exemple, un programme d&#39;intégration des ventes peut demander aux nouveaux employés d&#39;analyser un client en petites équipes. Un groupe d&#39;entraîneurs examine ensuite chaque soumission en fonction des mêmes normes. Soumissions d’équipe et évaluation basée sur des rubriques dans les programmes de support Adobe Learning Manager tels que celui-ci.
+## Présentation
 
-Les soumissions d&#39;équipe permettent aux élèves d&#39;une instance de cours de collaborer et de soumettre un seul fichier pour l&#39;équipe. Un membre télécharge le fichier, l’instructeur l’évalue une fois et le score et le retour d’informations sont transmis à chaque membre de l’équipe. L&#39;évaluation basée sur des règles permet à un instructeur d&#39;évaluer une soumission en fonction de critères définis par l&#39;auteur, de sorte que chaque élève est évalué par rapport aux mêmes normes. Vous pouvez utiliser chaque fonction séparément ou ensemble. Une rubrique fonctionne pour les soumissions individuelles et d’équipe.
+De nombreux programmes de formation dépendent de deux choses : les élèves qui collaborent sur un travail réel et les instructeurs qui évaluent ce travail de manière cohérente. Par exemple, un programme d&#39;intégration des ventes peut demander aux nouveaux employés d&#39;analyser un client en petites équipes. Un groupe d&#39;entraîneurs examine ensuite chaque soumission en fonction des mêmes normes. Soumissions d’équipe et évaluation basée sur des rubriques dans les programmes de support Adobe Learning Manager tels que celui-ci.
+
+Les soumissions d&#39;équipe permettent aux élèves d&#39;une instance de cours de collaborer et de soumettre un seul fichier pour l&#39;équipe. Un membre télécharge le fichier, l’instructeur l’évalue une fois et le score et le retour d’informations sont transmis à chaque membre de l’équipe. L&#39;évaluation basée sur les règles permet à un instructeur d&#39;évaluer une soumission en fonction de critères définis par l&#39;auteur, de sorte que chaque élève est évalué par rapport aux mêmes normes. Vous pouvez utiliser chaque fonction séparément ou ensemble. Une rubrique fonctionne pour les soumissions individuelles et d’équipe.
 
 >[!NOTE]
 >
@@ -27,7 +29,7 @@ Ces fonctionnalités s’adaptent aux programmes basés sur des cohortes, tels q
 * **Évaluation cohérente entre les entraîneurs.** Une organisation veut que tous les entraîneurs appliquent les mêmes normes. L&#39;auteur établit une rubrique avec des critères tels que la brièveté, la personnalisation et le type de question, chacun étant évalué sur une échelle à quatre niveaux. Le score global est calculé à partir des notes, de sorte que les résultats ne dépendent pas de la personne qui évalue.
 * **Commentaires détaillés et exploitables.** Les élèves affichent leur résultat pour chaque critère, leur score global, le retour d&#39;informations écrit de l&#39;instructeur et le nom du réviseur. Ils peuvent appliquer ce retour d’informations à leur prochaine activité.
 * **Charge de travail de révision partagée.** Une cohorte peut avoir plusieurs entraîneurs. Tout instructeur affecté à l’instance de cours peut évaluer ses envois, afin que les coachs puissent diviser le travail et terminer rapidement.
-* **Correction des erreurs.** Un instructeur évalue le mauvais élève, par exemple parce que deux élèves ont des noms similaires. L’instructeur annule l’envoi de cette soumission et évalue le bon élève. Cela fonctionne lorsque le cours n’est pas encore terminé pour l’élève.
+* **Correction des erreurs.** Un instructeur évalue le mauvais élève, par exemple parce que deux élèves ont des noms similaires. L’instructeur annule l’envoi et évalue le bon élève. Cela fonctionne lorsque le cours n’est pas encore terminé pour l’élève.
 
 Utilisez les soumissions d’équipe lorsque le travail est collaboratif. Utilisez une seule rubrique lorsque chaque élève soumet sa candidature individuellement, mais que vous avez besoin d’une évaluation cohérente.
 
@@ -39,7 +41,7 @@ Les instructeurs divisent ensuite les élèves de chaque instance de cours en é
 
 Tout membre de l’équipe peut télécharger le fichier pour l’équipe, et l’instructeur l’évalue comme une seule soumission. Le résultat s&#39;applique à tous les membres de l&#39;équipe.
 
-## Fonctionnement de l’évaluation basée sur les rubriques
+## Fonctionnement d’un plan d’évaluation
 
 Une rubrique est appelée plan d&#39;évaluation dans le module de soumission de dossier. Chaque module comporte au maximum un plan, et vous ne pouvez pas réutiliser un plan dans un autre module. L&#39;auteur décrit l&#39;évaluation et ajoute des critères. Les instructeurs répondent à chaque paramètre d&#39;évaluation lorsqu&#39;ils évaluent une soumission.
 
@@ -53,7 +55,7 @@ Les auteurs peuvent rendre un paramètre facultatif et activer des remarques pou
 * **Les auteurs** ajoutent un module d&#39;envoi de fichiers basé sur l&#39;équipe et un plan d&#39;évaluation à un cours, puis le publient. Découvrez comment ajouter un module basé sur une équipe.
 * **Les instructeurs** créent des équipes pour chaque instance de cours et évaluent l’envoi de chaque équipe. Découvrez comment créer et gérer des équipes.
 * **Les élèves** travaillent avec leur équipe, soumettent un fichier pour toute l&#39;équipe et affichent le résultat de l&#39;évaluation. Découvrez comment soumettre un projet en tant qu’équipe.
-* Les **administrateurs** peuvent éventuellement activer la formation automatique d’équipe pour le compte. Les soumissions d’équipe fonctionnent sans cela et les instructeurs peuvent toujours créer des équipes manuellement. Découvrez comment activer la formation automatique d’équipe.
+* Les **administrateurs** peuvent éventuellement activer la formation automatique d’équipe pour le compte. Les soumissions d’équipe fonctionnent sans elles, et les instructeurs peuvent toujours créer des équipes manuellement. Découvrez comment activer la formation automatique d’équipe.
 
 ## Lorsque les soumissions d’équipe s’appliquent
 
@@ -71,16 +73,16 @@ Adobe Learning Manager peut éventuellement créer des équipes automatiquement 
 
 ## Fonctionnement de la formation automatique d’équipe
 
-Les instructeurs peuvent créer des équipes manuellement. Si vous souhaitez que Adobe Learning Manager crée des équipes pour vous, un administrateur peut activer la formation automatique d’équipe pour le compte, puis les auteurs définissent les règles pour chaque cours. Adobe Learning Manager crée ensuite des équipes pour chaque instance avant son démarrage. La fonctionnalité n&#39;a aucun effet à moins que le cours ne dispose d&#39;un module d&#39;envoi de fichiers basé sur l&#39;équipe et que l&#39;instance ne dispose d&#39;une date de début.
+Les instructeurs peuvent créer des équipes manuellement. Si vous souhaitez que Adobe Learning Manager crée des équipes pour vous, un administrateur peut activer la formation automatique d’équipe pour le compte, puis les auteurs peuvent définir les règles pour chaque cours. Adobe Learning Manager crée ensuite des équipes pour chaque instance avant son démarrage. La fonctionnalité n&#39;a aucun effet à moins que le cours ne dispose d&#39;un module d&#39;envoi de fichiers basé sur l&#39;équipe et que l&#39;instance ne dispose d&#39;une date de début.
 
-**Quand sont créées les équipes**
+**Quand les équipes sont-elles créées ?**
 
 * Les équipes sont créées une fois pour chaque instance, à 12 h le jour de l’avance, dans le fuseau horaire de l’instance. Avec un délai de 3 jours, les équipes sont créées à 00h00 trois jours avant la date de début.
 * La création se produit avant toute soumission, et non au moment de la soumission.
 * Aucune tâche de création ne s&#39;exécute si l&#39;instance n&#39;a pas de date de début ou si la date de début est plus proche que le délai. Les instructeurs créent ensuite des équipes manuellement.
 * Si la date de début est reportée, la tâche est de nouveau planifiée.
 
-**Quels élèves sont inclus**
+**Quels élèves sont inclus ?**
 
 * Seuls les élèves inscrits et qui ne font pas encore partie d’une équipe lors de l’exécution de la tâche.
 * Les élèves qui s&#39;inscrivent ultérieurement restent non affectés jusqu&#39;à ce qu&#39;un instructeur les ajoute.
@@ -96,7 +98,7 @@ Les instructeurs peuvent créer des équipes manuellement. Si vous souhaitez que
   * S’il n’y a pas assez d’élèves pour former ne serait-ce qu’une seule équipe complète, ils forment tous une seule équipe.
   * Si certaines équipes existent déjà et ont moins de membres que la taille que vous avez définie, Adobe Learning Manager les remplit en premier.
 
-  Avec une taille d’équipe de 5, un ou deux élèves restants rejoignent les équipes existantes. Trois ou quatre élèves restants forment une nouvelle équipe.
+  Avec une taille d’équipe de cinq, un ou deux élèves restants rejoignent les équipes existantes. Trois ou quatre élèves restants forment une nouvelle équipe.
 
   | Élèves | Résultat avec une équipe de 5 personnes | Cause |
   |---|---|---|
@@ -123,7 +125,7 @@ Les instructeurs peuvent créer des équipes manuellement. Si vous souhaitez que
 **Après la création des équipes**
 
 * Les instructeurs peuvent renommer des équipes, déplacer des élèves, créer des équipes et supprimer des équipes. Les élèves ne peuvent pas changer d’équipe.
-* Les équipes automatiques se comportent comme des équipes manuelles. Tout membre peut soumettre une candidature. La soumission appartient à l’équipe et l’évaluation de l’instructeur s’applique à tous les membres.
+* Les équipes automatiques se comportent comme des équipes manuelles. Tout membre peut soumettre une candidature. La candidature appartient à l&#39;équipe et l&#39;évaluation de l&#39;instructeur s&#39;applique à tous les membres.
 * Une équipe se verrouille après sa première soumission. Annuler l’envoi le déverrouille.
 
 ## Comment l&#39;approbation et le score affectent l&#39;achèvement
@@ -133,18 +135,15 @@ L’auteur contrôle ce qui se passe après la soumission d’une équipe.
 * **L&#39;approbation du réviseur est requise :** l&#39;instructeur doit approuver ou rejeter l&#39;envoi. Le module ne se termine qu’après approbation.
 * **L&#39;approbation du réviseur n&#39;est pas requise :** le module est terminé pour chaque membre de l&#39;équipe dès que celle-ci l&#39;envoie.
 
-Pour l&#39;évaluation, l&#39;auteur choisit l&#39;évaluation manuelle ou l&#39;évaluation basée sur des critères. Avec l’évaluation manuelle, l’instructeur saisit une évaluation globale. Avec l&#39;évaluation basée sur des critères, le système calcule le score à partir des points sur les options sélectionnées.
+Pour l&#39;évaluation, l&#39;auteur choisit l&#39;évaluation manuelle ou l&#39;évaluation basée sur des critères. Avec l&#39;évaluation manuelle, l&#39;instructeur saisit une évaluation globale. Avec l&#39;évaluation basée sur des critères, le système calcule le score à partir des points sur les options sélectionnées.
 
-## Que se passe-t-il lorsqu’un instructeur annule sa soumission ?
+## Que se passe-t-il lorsqu’un instructeur annule l’envoi ?
 
 L’annulation de l’envoi permet à un instructeur de renvoyer une soumission afin que l’équipe puisse la soumettre à nouveau. Par exemple, une équipe peut avoir chargé le mauvais fichier, ou un membre de l’équipe peut être parti et l’équipe doit changer. Un instructeur ne peut annuler l’envoi que si le cours n’est pas encore terminé pour les membres de l’équipe.
 
 L’annulation de l’envoi implique les opérations suivantes :
 
 1. **L&#39;instructeur annule** l&#39;envoi et saisit des remarques. Le module revient à l’état d’envoi en attente et l’équipe se déverrouille. Les membres de l’équipe reçoivent une notification et un e-mail. Ils ne voient pas le mémoire ou les commentaires antérieurs.
-
-1. **L’instructeur modifie l’équipe, si nécessaire.** Par exemple, l&#39;instructeur supprime un membre qui est parti.
-
-1. **Un membre de l’équipe charge un nouveau fichier.** Aucun élément n’est automatiquement soumis à nouveau. Le nouveau fichier remplace le fichier précédent.
-
-1. **Un instructeur évalue la nouvelle soumission.** La nouvelle évaluation remplace la précédente, et Adobe Learning Manager ne conserve pas l’évaluation précédente.
+2. **L’instructeur modifie l’équipe, si nécessaire.** Par exemple, l&#39;instructeur supprime un membre qui est parti.
+3. **Un membre de l’équipe charge un nouveau fichier.** Aucun élément n’est automatiquement soumis à nouveau. Le nouveau fichier remplace le fichier précédent.
+4. **Un instructeur évalue la nouvelle soumission.** La nouvelle évaluation remplace la précédente, et Adobe Learning Manager ne conserve pas l’évaluation précédente.

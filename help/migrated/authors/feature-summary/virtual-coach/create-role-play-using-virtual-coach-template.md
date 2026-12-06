@@ -6,9 +6,9 @@ exl-id: f37e93ef-6d76-4b7c-b4c3-f3f8c57b143c
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 374e4c4191fad77cf58e9261bc15b050cd5c074b
 workflow-type: tm+mt
-source-wordcount: '365'
+source-wordcount: '406'
 ht-degree: 0%
 ---
 
@@ -23,7 +23,9 @@ Les modèles sont organisés par domaine, type de simulation et langue. Utilisez
 >[!TIP]
 >
 >La sélection d’un modèle ne vous verrouille pas dans sa configuration par défaut. Chaque champ, y compris l’arrière-plan personnel, les rubriques, les pondérations de score et l’ouverture de la conversation, peut être modifié une fois le modèle sélectionné. Considérez les modèles comme un point de départ et non comme un design final. Pour obtenir une explication complète de chaque champ configurable, voir [Créer et publier un jeu de rôle d&#39;entraîneur virtuel](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md).
-
+>
+>
+>Avant de publier, notez que le score de réussite, les pondérations de rubrique, le ratio Connaissances/Style et l’option de chargement de la présentation de l’élève ne peuvent être modifiés que jusqu’à la publication du jeu de rôles. Après cela, ils sont verrouillés. Afficher [Paramètres verrouillés après la publication](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing) pour plus d&#39;informations.
 
 1. Se connecter à Adobe Learning Manager en tant qu’auteur.
 2. Sélectionnez **Virtual Coach** dans le volet de navigation de gauche.

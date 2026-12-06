@@ -1,9 +1,9 @@
 ---
 title: Visualisations dans Report Builder
 description: Créez des graphiques et des tableaux de bord à partir des rapports enregistrés dans le Report Builder Adobe Learning Manager pour comparer les groupes, repérer les tendances et partager les résultats.
-source-git-commit: 27a1b9f6669097ce85d1c4994537fb8cdf571abe
+source-git-commit: acea248d4250f987f6e8d69cdea9865b7dc33b9f
 workflow-type: tm+mt
-source-wordcount: '3975'
+source-wordcount: '4187'
 ht-degree: 0%
 ---
 
@@ -57,6 +57,37 @@ Choisissez le type de graphique en fonction de la question à laquelle vous souh
 
 Créez un graphique à partir d&#39;un rapport enregistré pour afficher d&#39;un seul coup d&#39;œil les données d&#39;inscription, d&#39;achèvement ou de temps passé. Vous configurez le graphique une fois, et il est extrait de vos données de rapport chaque fois que vous l&#39;ouvrez.
 
+## Temps de chargement et performances du graphique {#chart-load-time}
+
+### Fonctionnement de la visualisation {#how-visualization-works}
+
+Un graphique est construit sur un rapport de Report Builder et un tableau de bord peut regrouper des graphiques provenant de plusieurs rapports. Un rapport doit être chargé avec succès pour que son graphique puisse être tracé. Le temps de chargement du graphique dépend donc des données du rapport et non du graphique seul.
+
+### Ce qui affecte le temps de chargement du graphique {#load-time-factors}
+
+Les facteurs suivants se combinent pour déterminer la durée de chargement d&#39;un graphique :
+
+* **Filtres appliqués.** Les filtres qui réduisent les données traitées ont l’effet le plus important.
+* **Quantité de données dans le rapport.** Par exemple, le nombre d&#39;inscriptions, d&#39;utilisateurs, de groupes d&#39;utilisateurs ou de fins de contrat.
+* **Ensembles de données et colonnes.** Nombre de jeux de données et de colonnes spécifiques combinés dans le rapport.
+* **Complexité du graphique.** Nombre de dimensions et de mesures, de comptes distincts, de moyennes et de graphiques croisés dynamiques.
+
+### Chargement fiable des graphiques {#charts-expected-to-work}
+
+* Graphiques créés à partir de modèles existants ou de modèles étendus avec des champs associés logiquement à partir d&#39;ensembles de données déjà présents dans le modèle.
+* Rapports dans lesquels les filtres, tels qu’une plage de dates, réduisent suffisamment les données traitées.
+
+### Où les graphiques peuvent ne pas se charger {#charts-may-not-work}
+
+* Les graphiques peuvent expirer ou ne pas se charger lorsque le rapport traite un très grand volume de données. Cela est plus probable sur les modèles qui rejoignent les hiérarchies des responsables, les groupes d’utilisateurs et les inscriptions.
+* Une demande de graphique qui s&#39;exécute plus longtemps que la limite de temps est arrêtée et le graphique affiche un message d&#39;erreur.
+
+### Améliorer le temps de chargement du graphique {#improve-load-time}
+
+* Réduisez la plage de dates, telle que la date d&#39;inscription, afin que l&#39;état couvre moins de données.
+* Ajoutez des filtres, tels qu’un groupe d’utilisateurs, un cours, un objet d’apprentissage ou un responsable, pour réduire le volume.
+* Réduisez la complexité. Réduisez le nombre de dimensions et de mesures par graphique et évitez de combiner des ensembles de données inutiles.
+
 ### Avant de créer un graphique {#before-you-create-chart}
 
 Confirmez ce qui suit :
@@ -64,7 +95,7 @@ Confirmez ce qui suit :
 * **Enregistrez le rapport.** L’option permettant d’ajouter un graphique apparaît sur la page de Report Builder après l’enregistrement du rapport.
 * **Utilisez votre propre rapport.** Dupliquez un rapport partagé pour créer votre propre copie, puis utilisez-le pour créer des graphiques.
 * **Vérifier la taille.** Impossible de tracer un rapport de plus de 10 millions de lignes. Un rapport résumé avec plus de 10 000 points de données n&#39;est pas tracé. Voir Limites des graphiques et des tableaux de bord.
-* **Optimiser les données pour la visualisation.** Appliquez les filtres appropriés au niveau du rapport ou du graphique pour limiter la quantité de données tracées. Le temps nécessaire pour charger un graphique dépend de facteurs tels que le volume des données du rapport, la plage de dates sélectionnée et la combinaison de jeux de données et de tables utilisée dans le rapport. Le chargement des rapports qui traitent de gros volumes de données ou des combinaisons complexes de jeux de données peut prendre plus de temps ou peut expirer. Si cela se produit, réduisez les filtres ou la plage de dates et réessayez.
+* **Optimiser les données pour la visualisation.** Appliquez des filtres au niveau du rapport ou du graphique pour limiter les données tracées. Voir [Temps de chargement et performances du graphique](#chart-load-time).
 * **Connaître vos colonnes.** L&#39;axe X (dimension) et l&#39;axe Y (mesure) du graphique proviennent des colonnes de votre rapport. Pour résumer le rapport lui-même, utilisez **Grouper par** et les agrégats. Pour plus d&#39;informations, voir Application de groupes par et d&#39;agrégations.
 
 ### Configuration d&#39;un graphique {#configure-chart}
