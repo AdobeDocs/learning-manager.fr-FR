@@ -418,7 +418,7 @@ Une fois qu’un jeu de rôle est publié, les quatre paramètres ci-dessous son
 
 ### Épaisseurs de rubrique
 
-****En quoi consiste :**** le pourcentage attribué à chaque rubrique d&#39;évaluation (par exemple, Gestion des objections = 25 % et Connaissance des produits = 30 %). Toutes les pondérations de rubrique doivent totaliser 100 %.
+**&#x200B;**&#x200B;En quoi consiste :**&#x200B;** le pourcentage attribué à chaque rubrique d&#39;évaluation (par exemple, Gestion des objections = 25 % et Connaissance des produits = 30 %). Toutes les pondérations de rubrique doivent totaliser 100 %.
 
 **Pourquoi il est verrouillé :** les pondérations des rubriques déterminent directement la façon dont les scores sont calculés. Si vous les modifiez après la publication, les élèves initiaux sont notés selon des critères différents de ceux des élèves ultérieurs. Les données historiques sur le rendement ne seraient plus comparables et les évaluations terminées pourraient être invalidées.
 
