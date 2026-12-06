@@ -164,7 +164,7 @@ Ne copiez pas les cookies du navigateur, les informations d’identification de 
 
 ### Obtention d’un jeton d’accès d’élève {#obtain-token}
 
-Le point d’entrée A2A utilise le flux de code d’autorisation Adobe Learning Manager OAuth 2.0 standard. Toutes les URL OAuth utilisent la même `<your-alm-domain>` que la carte de l&#39;agent. Pour plus d&#39;informations, consultez le [Manuel du développeur](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual).
+Le point d’entrée A2A utilise le flux de code d’autorisation Adobe Learning Manager OAuth 2.0 standard. Toutes les URL OAuth utilisent la même `<your-alm-domain>` que la carte de l&#39;agent. Pour plus d&#39;informations, consultez le [Manuel du développeur](https://experienceleague.adobe.com/fr/docs/learning-manager/using/integration/developer-manual).
 
 1. **Enregistrer une application.** Un administrateur d&#39;intégration crée une application dans Adobe Learning Manager (*L&#39;administrateur d&#39;intégration → les applications → s&#39;enregistrer*) avec votre URL de redirection et les portées `learner:read` et `learner:write`. `learner:write` est nécessaire pour les actions qui modifient les données de l’élève, telles que l’enregistrement d’un parcours d’apprentissage personnalisé. Notez `client_id` et `client_secret`.
 2. **Envoyer l’élève pour qu’il se connecte.**
