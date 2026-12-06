@@ -3,10 +3,10 @@ user-guide-title: Guide Adobe Learning Manager
 breadcrumb-title: Learning Manager
 user-guide-description: Documentation pour Adobe Learning Manager
 nudge: true
-source-git-commit: f00d2be7e631c4c16cde39f504897731a12acd37
+source-git-commit: a5927951997c5901a39d8c8c040d9996eca4435f
 workflow-type: tm+mt
-source-wordcount: '1941'
-ht-degree: 32%
+source-wordcount: '1948'
+ht-degree: 31%
 ---
 
 # Guide de l’utilisateur Adobe Learning Manager {#using}
@@ -14,7 +14,7 @@ ht-degree: 32%
 * [Guide de l’utilisateur Adobe Learning Manager](user-guide.md)
 * {hide-from-toc}[Guide de l&#39;utilisateur de Adobe Learning Manager](user-guide-redesign.md)
 * Introduction {#introduction}
-  * [Résumé des nouvelles fonctionnalités décembre 2026](whats-new.md)
+  * [Résumé des nouvelles fonctionnalités - Décembre 2026](whats-new.md)
   * [Résumé des nouvelles fonctionnalités - Août 2026](whats-new-aug-2026.md)
   * [Résumé des nouvelles fonctionnalités - Avril 2026](whats-new-april-2026.md)
   * [Résumé des nouvelles fonctionnalités d’octobre 2025](/help/migrated/whats-new-october-2025.md)
@@ -67,6 +67,7 @@ ht-degree: 32%
     * [Champs actifs](/help/migrated/administrators/feature-summary/active-fields.md)
   * [Activer l&#39;Explorateur d&#39;examens sécurisé](./administrators/feature-summary/safe-exam-browser.md)
   * [Ajouter des emplacements de salle de classe](administrators/feature-summary/classroom.md)
+  * [Formation hors connexion dans Adobe Learning Manager](/help/migrated/administrators/feature-summary/non-logged-in-experience.md)
   * [Création d’instances de cours et de parcours d’apprentissage](administrators/feature-summary/courses.md)
   * [Soumissions de groupe (équipe) et évaluations basées sur des rubriques](/help/migrated/administrators/feature-summary/team-submissions-and-rubrics.md)
   * [Contrôle du temps d&#39;accès au module](/help/migrated/administrators/feature-summary/module-access-time-control.md)
@@ -88,7 +89,6 @@ ht-degree: 32%
       * [Présentation](/help/migrated/administrators/feature-summary/experience-builder/customization-overview.md)
       * [Personnaliser Experience Builder](/help/migrated/administrators/feature-summary/experience-builder/customization-experience-builder.md)
     * [Directives et limitations d’Experience Builder](/help/migrated/administrators/feature-summary/experience-builder/experience-builder-guidelines.md)
-    * [Expérience hors connexion dans Experience Builder](/help/migrated/administrators/feature-summary/experience-builder/non-logged-in-experience.md)
     * [Utiliser une URL de menu non connectée pour l&#39;auto-inscription](/help/migrated/administrators/feature-summary/experience-builder/non-logged-in-menu-url-self-registration.md)
   * Paramètres {#settings}
     * [Présentation](/help/migrated/administrators/feature-summary/settings/settings-overview.md)
@@ -170,7 +170,6 @@ ht-degree: 32%
   * [Mappage de compétences avec les domaines de compétence](administrators/feature-summary/curation-skills.md)
   * [Extensibilité native](administrators/feature-summary/native-extensibility.md)
   * [Inscription multiple](administrators/feature-summary/multiple-enrollment.md)
-  * [Expérience hors connexion pour les élèves](administrators/feature-summary/non-logged-in-experience-learners.md)
   * [Programmes d’apprentissage](administrators/feature-summary/learning-programs.md)
   * [Terminologie du produit](administrators/feature-summary/product-terminology.md)
 * Administrateur d’intégration {#integration}
@@ -203,7 +202,7 @@ ht-degree: 32%
     * [Webhooks](/help/migrated/integration-admin/feature-summary/webhooks.md)
     * [Guide d’utilisation des webhooks](/help/migrated/integration-admin/feature-summary/webhooks-usage-guide.md)
     * [Événements de webhook pour les modifications d’instance LO par les instructeurs](/help/migrated/integration-admin/feature-summary/webhook-instructor-edits.md)
-    * [Suivi de l’achèvement de Go1 avec webhooks](/help/migrated/integration-admin/feature-summary/go1-webhooks.md)
+    * Suivi de l’achèvement de [Go1 avec webhooks](/help/migrated/integration-admin/feature-summary/go1-webhooks.md)
   * [Credly](integration-admin/feature-summary/credly-integration.md)
   * [Interopérabilité des outils d’apprentissage](/help/migrated/integration-admin/feature-summary/learning-tools-interoperability.md)
   * [Liens profonds LTI](/help/migrated/integration-admin/feature-summary/lti-deep-links.md)
@@ -226,6 +225,7 @@ ht-degree: 32%
   * [Connexion utilisateur](authors/feature-summary/user-login.md)
   * [Bibliothèque de contenu](authors/feature-summary/content-library.md)
   * [Création, modification et publication de cours](authors/feature-summary/courses.md)
+  * [Création d’un cours hors connexion](./authors/feature-summary/non-logged-in-course.md)
   * [Création d&#39;un cours avec l&#39;Explorateur d&#39;examens sécurisé](./authors/feature-summary/create-a-course-with-safe-exam-browser.md)
   * [Création d’un parcours d’apprentissage](/help/migrated/authors/feature-summary/create-learning-path.md)
   * [Catalogues](authors/feature-summary/catalogs.md)
@@ -311,6 +311,7 @@ ht-degree: 32%
   * [Se connecter](learners/feature-summary/user-login.md)
   * [Paramètres de profils](learners/feature-summary/settings.md)
   * [Catalogues](learners/feature-summary/catalogs.md)
+  * [Exploration des cours dans le catalogue public](../migrated/learners/feature-summary/non-logged-in-course-learners.md)
   * Entraînement virtuel {#virtualcoach}
     * [Entraînez-vous à jouer avec Virtual Coach](learners/feature-summary/virtual-coach/practice-role-play-with-virtual-coach.md)
     * [Comprendre votre rapport de performances Virtual Coach](learners/feature-summary/virtual-coach/understand-virtual-coach-performance-report.md)

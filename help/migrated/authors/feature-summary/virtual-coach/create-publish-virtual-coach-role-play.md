@@ -6,9 +6,9 @@ exl-id: f37e93ef-6d76-4b7c-b4c3-f3f8c57b143c
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 374e4c4191fad77cf58e9261bc15b050cd5c074b
 workflow-type: tm+mt
-source-wordcount: '4850'
+source-wordcount: '5730'
 ht-degree: 0%
 ---
 
@@ -147,6 +147,8 @@ Une fois que vous avez renseigné les informations pertinentes, sélectionnez **
 >[!NOTE]
 >
 >Les modifications apportées aux paramètres de persona prennent effet immédiatement pour tout jeu de rôle non publié. Si vous modifiez un jeu de rôles déjà publié et attribué aux élèves, republiez-le pour appliquer le personnage mis à jour aux sessions futures.
+>
+>Cela s’applique uniquement aux paramètres de persona. La note de passage, les pondérations de rubrique, le ratio Connaissances/Style et l’option de chargement de la présentation de l’élève sont verrouillés une fois le jeu de rôle publié, de sorte que la modification et la republication ne peuvent pas les modifier. Afficher [Paramètres verrouillés après la publication](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing) pour plus d&#39;informations.
 
 ## Configuration d’une présentation pour votre simulation
 
@@ -166,6 +168,8 @@ Une fois que vous avez chargé une présentation, l&#39;option **Autoriser les �
 Sélectionnez **Autoriser les élèves à télécharger leur propre présentation** si vous souhaitez que chaque élève s&#39;entraîne avec sa propre version d&#39;un jeu de diapositives plutôt qu&#39;avec une présentation partagée. Cela se révèle utile lorsque les élèves sont évalués sur la base d&#39;une présentation qu&#39;ils ont préparée personnellement, telle qu&#39;une analyse commerciale ou un argumentaire de vente personnalisé. Cette option est désactivée par défaut. Lorsque cette option est activée, les élèves voient une invite de téléchargement au début de leur session.
 
 >[!NOTE]
+>
+>L&#39;option de téléchargement de la présentation de l&#39;élève est verrouillée après la publication. L’option Autoriser les élèves à télécharger leur propre présentation ne peut pas être modifiée une fois le jeu de rôle publié. Les paramètres de présentation se verrouillent lors de la publication pour assurer la cohérence de l’expérience d’apprentissage et des critères d’évaluation. Changer ce bouton par la suite créerait deux expériences différentes : certains élèves n’auraient utilisé que la présentation standard, tandis que d’autres auraient pu charger la leur. Les élèves effectueraient effectivement différentes versions de la même évaluation, de sorte que leur performance ne pourrait pas être comparée équitablement. Cela pourrait également affecter la cohérence du retour d&#39;informations du persona IA, puisque ses réponses peuvent être calibrées par rapport au contenu de présentation attendu. Vous devez télécharger une présentation par défaut avant de pouvoir activer cette option, afin que chaque élève dispose d’au moins une présentation, même s’il ne télécharge pas la sienne. Afficher [Paramètres verrouillés après la publication](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing) pour plus d&#39;informations.
 >
 >Assurez-vous que toutes les présentations que vous téléchargez sont accessibles. Utilisez un contraste de couleur suffisant, incluez du texte optionnel pour les images et évitez le contenu qui ne repose que sur la couleur pour donner du sens.
 
@@ -277,6 +281,10 @@ Chaque ligne du tableau des rubriques représente un domaine de conversation req
 | Lien utile | URL facultative affichée sur la page d’analyse de l’élève en regard des critères d’évaluation |
 | Créer ou interrompre | Lorsque cette option est activée, si l’élève ne traite pas ce sujet du tout, le score final de la simulation est de 0, indépendamment des performances sur les autres sujets |
 
+>[!NOTE]
+>
+>Le poids des rubriques est verrouillé après la publication. Le pourcentage attribué à chaque rubrique d&#39;évaluation (par exemple, Gestion des objections = 25 % et Connaissances sur les produits = 30 %) doit totaliser 100 %. Le poids des rubriques détermine directement la manière dont les scores sont calculés. Si vous les modifiez après la publication, les élèves initiaux sont notés selon des critères différents de ceux des élèves ultérieurs. Les données historiques sur le rendement ne seraient plus comparables et les évaluations terminées pourraient être invalidées. Afficher [Paramètres verrouillés après la publication](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing) pour plus d&#39;informations.
+
 ![](/help/migrated/authors/feature-summary/assets/virtual_coach6.png)
 *Chaque ligne de rubrique définit ce qu&#39;il faut évaluer, sa valeur et s&#39;il est nécessaire de la passer.*
 
@@ -286,7 +294,7 @@ Chaque ligne du tableau des rubriques représente un domaine de conversation req
 2. Sélectionnez **Ajouter une rubrique**. Une nouvelle ligne s’affiche avec des champs vides.
 3. Entrez le nom de la rubrique dans le champ **Rubrique**. Utilisez un libellé court et descriptif qui reflète la zone de conversation, par exemple `Opening and Rapport`, `Handling Objections` ou `Agreeing Next Steps`.
 4. Saisissez les directives d&#39;évaluation dans le champ **Directives d&#39;évaluation**. Rédigez-les sous la forme d’une déclaration d’achèvement en commençant par « Pour couvrir ce sujet avec succès, l’élève doit... ».
-5. Entrez un pourcentage dans le champ **Poids**. Répartissez les pondérations sur toutes les rubriques afin que le total soit égal à 100 %.
+5. Entrez un pourcentage dans le champ **Poids**. Répartissez les pondérations sur toutes les rubriques afin que le total soit égal à 100 %. Les poids se verrouillent une fois le jeu de rôle publié.
 6. Vous pouvez également sélectionner **Cliquer pour ajouter une vidéo** pour joindre un exemple de vidéo ou **Cliquer pour ajouter une URL** pour joindre un lien utile, tel qu&#39;un article de la base de connaissances ou un document d&#39;une page produit.
 7. Activez éventuellement **Marquer ou interrompre** pour les rubriques non négociables.
 8. Répétez l&#39;opération pour chaque rubrique à inclure, puis sélectionnez **Terminé**.
@@ -348,6 +356,10 @@ Lors de l’enregistrement d’une vidéo conforme aux bonnes pratiques, décriv
 >
 >Pour les évaluations formelles, un score de réussite de 75 à 80 est typique. Pour les jeux de rôle en mode pratique dont l&#39;objectif est le développement des compétences plutôt que la certification, envisagez un seuil inférieur ou activez le **mode pratique**.
 
+>[!NOTE]
+>
+>**Le score de réussite est verrouillé après la publication**. Il s’agit du score minimum (par exemple 70 %, 80 % ou 90 %) qu’un élève doit obtenir pour terminer le jeu de rôle. Une fois que les élèves ont commencé à terminer le jeu de rôle, la modification de la note de passage rendrait les données d&#39;achèvement et les rapports incohérents : les élèves qui ont réussi à 70 % seraient tenus à une norme différente de celles évaluées à 80 %, de sorte que les comparaisons de performances et le suivi de la conformité ne seraient plus fiables. Afficher [Paramètres verrouillés après la publication](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing) pour plus d&#39;informations.
+
 **Les pondérations de score de l’IA** définissent la contribution du composant Connaissances (si l’élève a couvert les sujets requis et donné des informations précises) et du composant Style (rythme, clarté, mots de remplissage, longueur de phrase, énergie) au score global. Faites glisser le curseur pour régler la balance. Les deux valeurs totalisent toujours 100 %, et la valeur par défaut est Connaissance 70 % / Style 30 %. Pour obtenir des conseils sur la façon dont les élèves interprètent ces scores, consultez [Comprendre votre rapport de performance d&#39;entraîneur virtuel](/help/migrated/learners/feature-summary/virtual-coach/understand-virtual-coach-performance-report.md).
 
 | Type de scénario | Rapport recommandé | Cause |
@@ -356,6 +368,10 @@ Lors de l’enregistrement d’une vidéo conforme aux bonnes pratiques, décriv
 | Activation des ventes | 60 % de connaissances / 40 % de style | La livraison est aussi importante que le message dans les conversations avec le client |
 | Développement du leadership | 70 % de connaissances / 30 % de style | Équilibré : le contenu et le ton sont essentiels dans les conversations entre les personnes |
 | Coaching en communication | 40 % de connaissances / 60 % de style | Le style est le principal objectif d’apprentissage |
+
+>[!NOTE]
+>
+>Le rapport Connaissances/Style est verrouillé après la publication. Il s’agit de la répartition globale entre la notation basée sur les connaissances (ce que dit l’élève) et la notation basée sur le style (comment il le dit), généralement définie comme des pourcentages tels que 70 % de connaissances / 30 % de style. Comme le poids des rubriques, ce rapport façonne fondamentalement la façon dont l’IA évalue les performances. Changer cela permettrait de mesurer différents élèves par rapport à différentes normes, ce qui compromet l&#39;analyse comparative et le suivi des progrès des élèves. Afficher [Paramètres verrouillés après la publication](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing) pour plus d&#39;informations.
 
 **Activer le mode d&#39;entraînement pour les élèves** permet aux élèves de demander des conseils pendant la simulation pour les aider à rester sur la bonne voie, ce qui est utile pour l&#39;apprentissage en début de carrière. Lorsque cette option est activée, vous pouvez définir **Nombre maximum de conseils par session** (5 par défaut, réglable de 1 à 10) et la durée de visibilité des conseils (30 secondes par défaut).
 
@@ -390,7 +406,45 @@ La **pénalité de session courte** décourage les élèves de mettre fin aux se
 
 **Activer les sous-titres du personnage IA** affiche à l&#39;écran le texte de ce personnage IA en temps réel. Activez cette option pour les élèves ayant des difficultés auditives ou pratiquant dans une deuxième langue, dans des environnements bruyants ou dans des scénarios où la lecture des mots exacts de la personne est importante pour comprendre des objections nuancées.
 
-## Publish du jeu de rôle Virtual Coach
+## Paramètres verrouillés après la publication {#settings-locked-after-publishing}
+
+Une fois qu’un jeu de rôle est publié, les quatre paramètres ci-dessous sont verrouillés. Le verrouillage permet de conserver la cohérence des scores, des données d’achèvement et des rapports, de sorte que chaque élève est évalué par rapport à la même norme.
+
+### Note De Passage
+
+**En quoi consiste :** le score minimum (par exemple 70 %, 80 % ou 90 %) qu’un élève doit obtenir pour terminer le jeu de rôle.
+
+**Pourquoi il est verrouillé :** une fois que les élèves commencent à terminer le jeu de rôle, la modification de la note de passage rendrait les données d&#39;achèvement et les rapports incohérents. Les élèves ayant réussi à 70 % seraient tenus à une norme différente de celles évaluées à 80 %, de sorte que les comparaisons de performances et le suivi de la conformité ne seraient plus fiables.
+
+### Épaisseurs de rubrique
+
+****En quoi consiste :**** le pourcentage attribué à chaque rubrique d&#39;évaluation (par exemple, Gestion des objections = 25 % et Connaissance des produits = 30 %). Toutes les pondérations de rubrique doivent totaliser 100 %.
+
+**Pourquoi il est verrouillé :** les pondérations des rubriques déterminent directement la façon dont les scores sont calculés. Si vous les modifiez après la publication, les élèves initiaux sont notés selon des critères différents de ceux des élèves ultérieurs. Les données historiques sur le rendement ne seraient plus comparables et les évaluations terminées pourraient être invalidées.
+
+### Rapport connaissances/style
+
+**En quoi consiste :** la répartition globale entre la notation fondée sur les connaissances (ce que dit l’élève) et la notation fondée sur le style (comment il le dit), généralement définie comme des pourcentages tels que 70 % de connaissances/30 % de style.
+
+**Pourquoi il est verrouillé :** tout comme les poids des rubriques, ce rapport façonne fondamentalement la façon dont l’IA évalue les performances. Changer cela permettrait de mesurer différents élèves par rapport à différentes normes, ce qui compromet l&#39;analyse comparative et le suivi des progrès des élèves.
+
+### Autoriser les élèves à charger leur propre présentation
+
+**Ce que c&#39;est :** dans les paramètres de présentation d&#39;un jeu de rôles, activez l&#39;option permettant aux élèves de charger leur propre présentation au lieu d&#39;utiliser celle que vous avez fournie.
+
+**Pourquoi est-il verrouillé :** les paramètres de présentation sont verrouillés lors de la publication pour garantir la cohérence de l&#39;expérience d&#39;apprentissage et des critères d&#39;évaluation. Changer ce bouton par la suite créerait deux expériences différentes : certains élèves n’auraient utilisé que la présentation standard, tandis que d’autres auraient pu charger la leur. Les élèves effectueraient effectivement différentes versions de la même évaluation, de sorte que leur performance ne pourrait pas être comparée équitablement. Cela pourrait également affecter la cohérence du retour d&#39;informations du persona IA, puisque ses réponses peuvent être calibrées par rapport au contenu de présentation attendu.
+
+>[!NOTE]
+>
+>Vous devez télécharger une présentation par défaut avant de pouvoir activer cette option. De cette façon, chaque élève dispose d’au moins une présentation, même s’il ne charge pas la sienne.
+>
+>Avant de sélectionner Publish, vérifiez le score de réussite, les pondérations des rubriques, le ratio Connaissances/Style et les paramètres de chargement de la présentation de l’élève. Ces quatre paramètres ne peuvent pas être modifiés une fois le jeu de rôle publié. Afficher [Paramètres verrouillés après la publication](#settings-locked-after-publishing) pour plus d&#39;informations.
+
+### Publish du jeu de rôle Virtual Coach
+
+>[!NOTE]
+>
+>Avant de sélectionner **Publish**, vérifiez le score de réussite, les poids des rubriques, le ratio Connaissances/Style et le paramètre de chargement de la présentation de l&#39;élève. Ces quatre paramètres ne peuvent pas être modifiés une fois le jeu de rôle publié. Afficher [Paramètres verrouillés après la publication](#settings-locked-after-publishing) pour plus d&#39;informations.
 
 Après avoir configuré toutes les sections, sélectionnez **Publish**.
 

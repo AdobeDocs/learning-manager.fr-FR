@@ -6,9 +6,9 @@ exl-id: 7047c89f-5f1c-4e0a-a908-20ef0eb9667d
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: d0e6ca1bc7e74c18b555ee253caae2ee4b7c8943
 workflow-type: tm+mt
-source-wordcount: '2307'
+source-wordcount: '2430'
 ht-degree: 1%
 ---
 # Paramètres avancés dans Adobe Learning Manager
@@ -322,6 +322,23 @@ Voir [Gérer les jours fériés](../../../getting-started-with-live-hub/manage-h
 Créez et gérez une bibliothèque d’emplacements de salle de classe physique ou virtuelle. Ces emplacements peuvent être utilisés par les auteurs et les administrateurs pour configurer des événements de formation dirigée par un instructeur (ILT). Cette fonctionnalité garantit que les détails de la salle de classe, tels que les limites de places et les informations de localisation, sont préconfigurés et facilement accessibles.
 
 Voir [Ajouter des emplacements de salle de classe dans Adobe Learning Manager](/help/migrated/administrators/feature-summary/classroom.md) pour plus d&#39;informations.
+
+## Catalogue public
+
+Le paramètre Catalogue public de Adobe Learning Manager permet aux administrateurs de rendre le contenu d’apprentissage accessible aux visiteurs sans qu’ils aient à se connecter. Les administrateurs peuvent contrôler les catalogues accessibles au public, configurer la façon dont les moteurs de recherche et les assistants d&#39;IA découvrent les pages d&#39;apprentissage publiques et configurer la livraison de données pour des expériences d&#39;apprentissage personnalisées ou sans en-tête à l&#39;aide de points de terminaison de service et de domaines autorisés.
+
+<!-- Administrators can control which catalogs are publicly available, enable content playback for eligible learning modules, and configure how search engines and AI assistants discover public learning pages.-->
+
+**Points clés**
+
+- Sélectionnez des catalogues spécifiques ou rendez tous les catalogues accessibles au public.
+- Autorisez les visiteurs à parcourir les cours, les parcours d’apprentissage et les certifications sans se connecter.
+  <!-- Enable content playback for supported self-paced learning modules marked for public consumption by authors.-->
+- Configurez la découvrabilité publique et contrôlez l&#39;accès pour les analyseurs de liens de recherche et d&#39;IA.
+- Configurez les métadonnées des objets d’apprentissage individuels et par défaut.
+- Gérez les paramètres de diffusion des données pour des expériences d’apprentissage personnalisées ou sans en-tête.
+
+Voir [Apprentissage hors connexion dans Adobe Learning Manager](../non-logged-in-experience.md) pour plus d&#39;informations.
 
 ## Rapports
 

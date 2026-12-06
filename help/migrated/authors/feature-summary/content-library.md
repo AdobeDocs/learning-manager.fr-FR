@@ -6,7 +6,7 @@ exl-id: cc19eca6-6b47-44b2-ad23-2d7ad8975f65
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 7c599e5211bf787e8cdb0d323fa2626d1938e71c
 workflow-type: tm+mt
 source-wordcount: '6083'
 ht-degree: 33%
@@ -803,7 +803,7 @@ Consultez ce [blog](https://elearning.adobe.com/2024/06/how-to-update-the-conten
 
 Adobe Learning Manager offre désormais aux auteurs des options plus claires pour gérer les mises à jour de contenu. Les auteurs peuvent mettre à jour le contenu déjà disponible dans un cours. Lorsqu’une nouvelle version est ajoutée, le numéro de version apparaît en regard du contenu.
 
-Lorsqu&#39;un administrateur consulte un cours dont le contenu est mis à jour, un bouton Mettre à jour apparaît en regard de la nouvelle version. Les administrateurs verront également des options de mise à jour claires pour choisir comment la nouvelle version du contenu est appliquée aux élèves.
+Lorsqu&#39;un auteur consulte un cours dont le contenu est mis à jour, un bouton Mettre à jour apparaît en regard de la nouvelle version. Les auteurs verront également des options de mise à jour claires pour choisir comment la nouvelle version du contenu est appliquée aux élèves.
 
 | État de l’élève | Mettre à jour maintenant | Mettre à jour éventuellement | Mise à jour non commencée |
 |---|---|---|---|
@@ -813,6 +813,8 @@ Lorsqu&#39;un administrateur consulte un cours dont le contenu est mis à jour, 
 | Terminé | V2 * | V2 * | V1 (conservé) |
 
 (*) Indique que le module sera réinitialisé lorsque la version sera mise à jour.
+
+![](assets/content-expiration-date.png)
 
 Avec Mise à jour non commencée, les élèves qui ont déjà terminé le cours continuent de voir la version de contenu d’origine (V1). Cela évite les problèmes de lecture inattendus et garantit une expérience cohérente pour les élèves qui consultent les cours terminés.
 

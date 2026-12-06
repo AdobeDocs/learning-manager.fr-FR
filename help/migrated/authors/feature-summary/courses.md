@@ -7,9 +7,9 @@ exl-id: c5257796-0afa-4021-bd17-d3f1e9a86948
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: f752ede2a7b2980bad014fcbcaa2d7028d695321
+source-git-commit: f087a34e49c4bb160e5a92797415abc637ff5934
 workflow-type: tm+mt
-source-wordcount: '12311'
+source-wordcount: '12319'
 ht-degree: 47%
 ---
 # Création, modification et publication de cours
@@ -151,7 +151,7 @@ Après avoir activé le Gradebook, ajoutez vos modules de contenu et affectez un
 >
 >L&#39;échelle de notation ne doit pas nécessairement correspondre entre les types de livraison. Une session de classe notée sur 100 et un module SCORM noté sur 10 peuvent coexister dans le même Gradebook. La formule normalise automatiquement chaque contribution.
 
-### Ajout d’un module de soumission basé sur l’équipe dans Adobe Learning Manager
+### Ajout d’un module de soumission basé sur l’équipe dans Adobe Learning Manager {#add-team-based-submission-module}
 
 Ajoutez un module de soumission de fichier basé sur l’équipe afin qu’un membre de l’équipe puisse charger un fichier pour toute l’équipe, et choisissez comment il est révisé et noté.
 
@@ -160,33 +160,27 @@ Un module d’envoi de fichiers basé sur une équipe permet à un élève d’e
 ### Ajout du module à un cours
 
 1. Se connecter à Adobe Learning Manager en tant qu’auteur.
-
-1. Dans l&#39;application de création, créez un cours ou ouvrez un cours non publié.
-
-1. Ajoutez un nouveau module d’activité.
-
-1. Sélectionnez le type d&#39;activité d&#39;envoi de fichier.
-
-1. Sélectionnez l’option Équipe. L&#39;option individuelle correspond au module d&#39;envoi de fichier précédent pour les élèves uniques.
+2. Dans l&#39;application de création, créez un cours ou ouvrez un cours non publié.
+3. Ajoutez un nouveau module d’activité.
+4. Sélectionnez le type d&#39;activité d&#39;envoi de fichier.
+5. Sélectionnez l’option Équipe. L&#39;option individuelle correspond au module d&#39;envoi de fichier précédent pour les élèves uniques.
 
    ![](assets/Group-Team-submission-and-rubric-based-assessments-image4.png)
 
-1. Sélectionnez le ou les instructeurs.
-
-1. Définissez la durée du module.
+6. Sélectionnez le ou les instructeurs.
+7. Définissez la durée du module.
 
 Un cours peut comporter des modules de soumission individuels et basés sur une équipe. Tous les modules d&#39;équipe d&#39;une instance de cours partagent les mêmes équipes.
 
 ### Choisir les options de révision et de notation
 
 1. Ouvrez le module d’envoi de fichiers basé sur l’équipe.
-
-1. Choisissez si l&#39;approbation du **réviseur est requise**.
+2. Choisissez si l&#39;approbation du **réviseur est requise**.
 
    * Si vous l’activez, un instructeur doit approuver ou rejeter chaque envoi avant que le module ne se termine.
    * Si vous la désactivez, le module est complété pour tous les membres de l&#39;équipe dès que celle-ci envoie son contenu.
 
-1. Choisir une méthode de notation :
+3. Choisir une méthode de notation :
 
    * Sélectionnez l’évaluation manuelle pour permettre à l’instructeur de saisir une évaluation globale.
    * Sélectionnez l&#39;évaluation basée sur des critères pour calculer le score à partir des points de chaque option de plan d&#39;évaluation. Cette méthode nécessite un plan d&#39;évaluation.
@@ -206,10 +200,8 @@ Un plan d&#39;évaluation est l&#39;ensemble de questions que les instructeurs u
 #### Activer le plan d’évaluation
 
 1. Activez le plan d’évaluation.
-
-1. Saisissez une description de l&#39;évaluation.
-
-1. Indiquez si les élèves peuvent consulter le plan d&#39;évaluation avant de le soumettre. Cette option est désactivée par défaut. Les élèves voient la description de l&#39;évaluation et la description de chaque critère. Ils ne voient pas les options de réponse, les points ou la pondération.
+2. Saisissez une description de l&#39;évaluation.
+3. Indiquez si les élèves peuvent consulter le plan d&#39;évaluation avant de le soumettre. Cette option est désactivée par défaut. Les élèves voient la description de l&#39;évaluation et la description de chaque critère. Ils ne voient pas les options de réponse, les points ou la pondération.
 
    ![Paramètres du plan d&#39;évaluation pour un module de soumission de fichiers](assets/Group-Team-submission-and-rubric-based-assessments-image6.png "Paramètres du plan d&#39;évaluation")
 
@@ -221,7 +213,7 @@ Vous pouvez ajouter jusqu’à 100 paramètres d’évaluation. Chaque paramètr
 
    ![Définir les paramètres avec le champ Paramètre/Question](assets/Group-Team-submission-and-rubric-based-assessments-image7.png "Définir les paramètres")
 
-1. Sélectionnez le type de paramètre :
+2. Sélectionnez le type de paramètre :
 
    * **Objectif :** l&#39;instructeur sélectionne parmi les options de réponse. Ajoutez les options.
 
@@ -231,18 +223,15 @@ Vous pouvez ajouter jusqu’à 100 paramètres d’évaluation. Chaque paramètr
 
      ![Paramètre subjectif avec une réponse descriptive](assets/Group-Team-submission-and-rubric-based-assessments-image9.png "Paramètre subjectif")
 
-1. Dans le cas d&#39;un paramètre d&#39;objectif avec notation basée sur des critères, entrez le nombre entier de points pour chaque option. Les nombres négatifs sont autorisés. Chaque option requiert une valeur de point.
-
-1. Choisissez les paramètres suivants :
+3. Dans le cas d&#39;un paramètre d&#39;objectif avec notation basée sur des critères, entrez le nombre entier de points pour chaque option. Les nombres négatifs sont autorisés. Chaque option requiert une valeur de point.
+4. Choisissez les paramètres suivants :
 
    * **Obligatoire :** l&#39;instructeur doit répondre au paramètre. Les paramètres non obligatoires affichent une balise facultative pour l’instructeur.
    * **Autoriser les remarques des réviseurs :** l&#39;instructeur peut ajouter des remarques au paramètre. Cette option s’affiche uniquement pour les paramètres d’objectif.
 
-1. Pour permettre aux instructeurs d’ajouter un commentaire pour l’ensemble du plan d’évaluation, activez les remarques générales.
-
-1. Répétez l’opération pour chaque question.
-
-1. Sélectionnez **Enregistrer**.
+5. Pour permettre aux instructeurs d’ajouter un commentaire pour l’ensemble du plan d’évaluation, activez les remarques générales.
+6. Répétez l’opération pour chaque question.
+7. Sélectionnez **Enregistrer**.
 
 >[!NOTE]
 >
@@ -320,29 +309,25 @@ La création automatique d’équipes fait office de solution de secours lorsque
 
 Le cours doit inclure un module de soumission basé sur l’équipe. Chaque instance a besoin d’une date de début.
 
-## Définition des règles d’équipe pour un cours
+### Définition des règles d’équipe pour un cours
 
 1. Dans l&#39;application d&#39;auteur, ouvrez un cours comportant un module de soumission basé sur l&#39;équipe.
-
-1. Ouvrez les paramètres du cours, puis recherchez le paramètre **Formation automatique d&#39;équipe pour les soumissions d&#39;équipe**. Il s’affiche uniquement lorsque le cours comporte au moins un module d’envoi de fichiers basé sur l’équipe.
-
-1. Sélectionnez **Activer**.
+2. Ouvrez les paramètres du cours, puis recherchez le paramètre **Formation automatique d&#39;équipe pour les soumissions d&#39;équipe**. Il s’affiche uniquement lorsque le cours comporte au moins un module d’envoi de fichiers basé sur l’équipe.
+3. Sélectionnez **Activer**.
 
    ![Activer l&#39;option de formation automatique d&#39;équipe dans les paramètres du cours](assets/Group-Team-submission-and-rubric-based-assessments-image10.png "Activer la formation automatique d&#39;équipe")
 
-1. Consultez le **planning de formation d&#39;équipe**. Si votre administrateur a activé le paramètre de compte, il affiche le nombre de jours qu’il a définis. Des équipes sont créées plusieurs jours avant la date de début de l’instance.
-
-1. Facultatif : pour modifier le nombre de jours de ce cours, sélectionnez **Modifier**, sélectionnez **Oui** dans l&#39;avertissement, puis entrez un nouveau nombre.
+4. Consultez le **planning de formation d&#39;équipe**. Si votre administrateur a activé le paramètre de compte, il affiche le nombre de jours qu’il a définis. Des équipes sont créées plusieurs jours avant la date de début de l’instance.
+5. Facultatif : pour modifier le nombre de jours de ce cours, sélectionnez **Modifier**, sélectionnez **Oui** dans l&#39;avertissement, puis entrez un nouveau nombre.
 
    ![Avertissement affiché lors de la modification du planning de formation d&#39;équipe](assets/Group-Team-submission-and-rubric-based-assessments-image11.png "Modifier l&#39;avertissement")
 
-1. Modifiez la valeur.
+6. Modifiez la valeur.
 
    ![Champ de valeur du planning de formation d&#39;équipe](assets/Group-Team-submission-and-rubric-based-assessments-image12.png "Valeur du planning de formation d&#39;équipe")
 
-1. Consultez le **planning de formation d&#39;équipe**. Il commence par la valeur du compte. Pour utiliser un délai différent, entrez un nouveau nombre de jours.
-
-1. Choisissez comment former des équipes. Entrez 1 ou une valeur supérieure. Une équipe peut compter jusqu’à 100 membres.
+7. Consultez le **planning de formation d&#39;équipe**. Il commence par la valeur du compte. Pour utiliser un délai différent, entrez un nouveau nombre de jours.
+8. Choisissez comment former des équipes. Entrez 1 ou une valeur supérieure. Une équipe peut compter jusqu’à 100 membres.
 
    * Sélectionnez **Membres par équipe** et entrez le nombre d&#39;élèves par équipe.
 
@@ -352,7 +337,7 @@ Le cours doit inclure un module de soumission basé sur l’équipe. Chaque inst
 
      Option ![Nombre d’équipes](assets/Group-Team-submission-and-rubric-based-assessments-image14.png "Nombre d’équipes")
 
-1. Enregistrez vos modifications, puis publiez le cours.
+9. Enregistrez vos modifications, puis publiez le cours.
 
 >[!WARNING]
 >
@@ -360,29 +345,30 @@ Le cours doit inclure un module de soumission basé sur l’équipe. Chaque inst
 
 ![Cours publié avec paramètres de formation d’équipe automatiques](assets/Group-Team-submission-and-rubric-based-assessments-image15.png "Paramètres de cours publiés")
 
-## Définir la date de début de l&#39;instance
+### Définir la date de début de l&#39;instance
 
 1. Ouvrez l&#39;instance de cours.
-
-1. Entrez une date de début et sélectionnez **Enregistrer**.
+2. Entrez une date de début et sélectionnez **Enregistrer**.
 
    ![Champ de date de début de l&#39;instance](assets/Group-Team-submission-and-rubric-based-assessments-image16.png "Date de début de l&#39;instance")
 
 Les équipes sont créées à 12 h le jour de l’avance, dans le fuseau horaire de l’instance. Par exemple, avec un délai de 3 jours, les équipes sont créées à 00h00 trois jours avant la date de début. La date de début définit uniquement cette durée. Cela ne bloque pas l&#39;inscription.
 
-## Modification des règles d’équipe après la publication
+### Modification des règles d’équipe après la publication
 
 Vous pouvez modifier la règle, **Membres par équipe** ou **Nombre d&#39;équipes** à tout moment. La modification s’applique à toutes les instances, mais ne prend effet que lorsque des équipes n’ont pas encore été créées. Les équipes qui existent déjà ne sont jamais regroupées.
 
-## Utiliser des cours en équipe dans les parcours d’apprentissage
+### Utiliser des cours en équipe dans les parcours d’apprentissage
 
 Les équipes appartiennent à l’instance de cours. Si vous ajoutez un cours basé sur l’équipe à un parcours d’apprentissage, définissez le délai et la date de début sur l’instance de cours, pas sur le parcours d’apprentissage. Pour connaître la répartition des élèves, voir Paramètres et limites de l’équipe.
 
-## Dépannage
+### Dépannage
 
-**Les équipes n&#39;ont pas été créées pour une instance.** Vérifiez que l&#39;instance a une date de début. La création automatique ne s’exécute pas sans. Vérifiez également que la formation automatique d’équipe est activée pour le cours. Les équipes n’ont pas été créées pour une instance qui démarre bientôt.
+**Les équipes n&#39;ont pas été créées pour une instance.**
+Vérifiez que l&#39;instance a une date de début. La création automatique ne s’exécute pas sans. Vérifiez également que la formation automatique d’équipe est activée pour le cours. Les équipes n’ont pas été créées pour une instance qui démarre bientôt.
 
-**Le paramètre de niveau cours est introuvable.** Le paramètre s’affiche uniquement lorsque le cours comporte au moins un module basé sur l’équipe. Ajoutez-en un avant de publier.
+**Le paramètre de niveau de cours est introuvable.**
+Le paramètre s’affiche uniquement lorsque le cours comporte au moins un module basé sur l’équipe. Ajoutez-en un avant de publier.
 
 **Vous avez modifié les règles, mais les équipes n&#39;ont pas changé.** Les règles s’appliquent uniquement si des équipes n’ont pas été créées pour l’instance. Pour modifier des équipes existantes, demandez à l’instructeur de les modifier.
 
@@ -1497,7 +1483,7 @@ Vous pouvez également publier les modules de cours vers Learning Manager à pa
 1. Connectez-vous avec les informations d’identification Adobe. Si vous n’avez pas d’Adobe ID, cliquez sur **[!UICONTROL Créer un compte]**. Après autorisation, vous êtes redirigé vers la page de publication de module.
 1. Fournissez toutes les informations de base sur le module, puis cliquez sur Publier.
 
-Vous pouvez voir le module publié à la page de modules de Learning Manager Pour plus d’informations, consultez [Publier un projet sur Adobe Learning Manager](https://helpx.adobe.com/fr/captivate/classic/publish-project-to-captivate-prime.html).
+Vous pouvez voir le module publié à la page de modules de Learning Manager Pour plus d’informations, consultez [Publier un projet sur Adobe Learning Manager](https://helpx.adobe.com/captivate/classic/publish-project-to-captivate-prime.html).
 
 ## Efficacité des cours {#courseeffectiveness}
 

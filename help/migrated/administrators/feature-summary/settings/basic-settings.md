@@ -6,7 +6,7 @@ exl-id: b5cbe224-e3ee-4ac2-8d9b-95249044dfa6
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: be7170bc8e384e0084eaa62b6f31ac0332bac6b5
+source-git-commit: f087a34e49c4bb160e5a92797415abc637ff5934
 workflow-type: tm+mt
 source-wordcount: '7194'
 ht-degree: 4%
@@ -357,7 +357,7 @@ Fonctionnement :
 >* Adobe Learning Manager ne fournit pas de compte Badgr dans le cadre de l’intégration. Les élèves doivent créer leur propre compte Badgr.
 >* Les élèves peuvent configurer leur compte Badgr directement à partir de la page Badges de l’application de l’élève.
 
-Pour plus d&#39;informations, voir Prise en charge des badges Badgr[&#128279;](/help/migrated/learners/feature-summary/badges.md#support-for-badgr-badges).
+Pour plus d&#39;informations, voir Prise en charge des badges Badgr](/help/migrated/learners/feature-summary/badges.md#support-for-badgr-badges).[
 
 ### Afficher les évaluations
 
@@ -404,27 +404,26 @@ Lorsque les cours sont payants, les auteurs peuvent spécifier le cours, le parc
 
 ### Formation automatique des équipes pour les envois en équipe {#enable-auto-team-formation}
 
-Activez la formation automatique d&#39;équipe dans les paramètres de l&#39;administrateur, afin que les groupes Adobe Learning Manager inscrivent les élèves dans des équipes avant le démarrage de chaque instance de cours.
+Activez la formation automatique d’équipe dans les paramètres Administrateur, afin que Adobe Learning Manager regroupe les élèves inscrits dans des équipes avant le démarrage de chaque instance de cours.
 
 Ce paramètre est facultatif. Les soumissions d’équipe fonctionnent sans cela et les instructeurs peuvent créer des équipes manuellement.
 
 Lorsque vous activez ce paramètre de compte, Adobe Learning Manager regroupe automatiquement les élèves inscrits en équipes un nombre défini de jours avant le début de chaque instance de cours. Ce paramètre est désactivé par défaut. Les auteurs peuvent ajuster la planification de leurs cours, et les instructeurs peuvent toujours créer des équipes manuellement.
 
 1. Dans l&#39;application administrateur, sélectionnez **Paramètres** > **Général**.
-
-1. Dans la section **Formation automatique d&#39;équipe pour les soumissions basées sur l&#39;équipe**, sélectionnez **Modifier**. L’option reste désactivée par défaut.
+2. Dans la section **Formation automatique d&#39;équipe pour les soumissions basées sur l&#39;équipe**, sélectionnez **Modifier**. L’option reste désactivée par défaut.
 
    ![Section Formation automatique d&#39;équipe dans les paramètres généraux](assets/Group-Team-submission-and-rubric-based-assessments-image1.png "Section Formation automatique d&#39;équipe")
 
-1. Cochez la case **Activer**.
+3. Cochez la case **Activer**.
 
    ![Activer la case à cocher pour la formation automatique d&#39;équipe](assets/Group-Team-submission-and-rubric-based-assessments-image2.png "Activer la case à cocher")
 
-1. Sous **Planning de formation d&#39;équipe**, entrez le nombre de jours dans le champ **Créer des équipes**. La valeur doit être égale ou supérieure à 0. Ce champ est obligatoire.
+4. Sous **Planning de formation d&#39;équipe**, entrez le nombre de jours dans le champ **Créer des équipes**. La valeur doit être égale ou supérieure à 0. Ce champ est obligatoire.
 
    ![Champ Créer des équipes dans le planning de formation d&#39;équipe](assets/Group-Team-submission-and-rubric-based-assessments-image3.png "Planning de formation d&#39;équipe")
 
-1. Sélectionnez **Enregistrer**.
+5. Sélectionnez **Enregistrer**.
 
 Ce paramètre fonctionne uniquement pour les cours disposant d&#39;un module d&#39;envoi de fichiers basé sur l&#39;équipe et d&#39;une date de début d&#39;instance.
 
@@ -438,7 +437,7 @@ Vous pouvez modifier ce paramètre à tout moment. Tout ce que vous choisissez s
 
 * Si vous désactivez ce paramètre, les cours qui utilisent déjà la formation automatique d’équipe continuent de fonctionner comme configurés.
 * Les équipes déjà formées restent en place et les instructeurs peuvent toujours les modifier.
-* Lorsque les auteurs créent un nouveau cours, ils peuvent ajuster la planification pour ce cours. Découvrez comment les auteurs définissent les règles d’équipe.
+* Lorsque les auteurs créent un nouveau cours, ils peuvent ajuster la planification de ce cours. Découvrez comment les auteurs définissent les règles de l’équipe.
 
 Une fois le paramètre désactivé, les équipes déjà formées restent en place. Les instructeurs peuvent toujours les modifier.
 

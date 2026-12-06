@@ -6,9 +6,9 @@ exl-id: b8955b04-4655-413a-b570-a05b1f76285c
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 374e4c4191fad77cf58e9261bc15b050cd5c074b
 workflow-type: tm+mt
-source-wordcount: '1904'
+source-wordcount: '1960'
 ht-degree: 0%
 ---
 
@@ -29,9 +29,10 @@ Cela dépend du type de personnage que vous sélectionnez. **Les personnages sys
 
 4. **Comment rédiger une bonne invite pour l’assistant de co-création d’IA ?**
 Saisissez une brève description qui décrit le scénario, par exemple `Handling price objections in enterprise sales` ou `Pitching our new product to a buying committee`. L&#39;assistant AI pose ensuite des questions de suivi pour vous aider à créer la présentation, le personnage IA et les rubriques d&#39;évaluation. Fournissez autant de contexte que possible sur la situation, le rôle et les préoccupations de la personne, et la façon dont vous souhaitez mesurer le succès. Plus de détails dans votre description initiale signifie moins de va-et-vient dans le chat. Voir [Rassembler des matériaux pour un jeu de rôle d&#39;entraîneur virtuel](/help/migrated/authors/feature-summary/virtual-coach/gather-materials-for-virtual-coach-role-play.md) pour un modèle d&#39;invite plus complet.
-
 5. **Puis-je modifier un jeu de rôle après sa publication ?**
 Oui. Les modifications apportées aux paramètres des personas, aux rubriques et à d’autres configurations prennent effet immédiatement pour tout jeu de rôle non publié. Si un jeu de rôles est déjà publié et attribué aux élèves, republiez-le après avoir apporté des modifications afin que les élèves puissent voir la dernière version.
+
+   **Exception :** quatre paramètres sont verrouillés après la publication et ne peuvent pas être modifiés : le score de réussite, les pondérations de rubrique, le ratio Connaissances/Style et l’option Autoriser les élèves à charger leur propre présentation. Le verrouillage permet de conserver la cohérence des scores, des données d&#39;achèvement et des rapports, de sorte que chaque élève est évalué par rapport à la même norme. Afficher [Paramètres verrouillés après la publication](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing) pour plus d&#39;informations.
 
 Pour des questions générales sur les produits, les licences et l’administration, consultez la [FAQ sur Adobe Learning Manager Virtual Coach](/help/migrated/authors/feature-summary/virtual-coach/virtual-coach-faq.md).
 
