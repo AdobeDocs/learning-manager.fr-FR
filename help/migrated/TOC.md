@@ -3,9 +3,9 @@ user-guide-title: Guide Adobe Learning Manager
 breadcrumb-title: Learning Manager
 user-guide-description: Documentation pour Adobe Learning Manager
 nudge: true
-source-git-commit: a5927951997c5901a39d8c8c040d9996eca4435f
+source-git-commit: 4eebb1521dcc68588d33c9ed4e73b60566b058d7
 workflow-type: tm+mt
-source-wordcount: '1948'
+source-wordcount: '1952'
 ht-degree: 31%
 ---
 
@@ -179,6 +179,7 @@ ht-degree: 31%
   * [Manuel de migration](integration-admin/feature-summary/migration-manual.md)
   * [Déclencheur d’annulation/de mise à jour ALM-Workfront](integration-admin/feature-summary/alm-workfront-cancellation.md)
   * [Suivi de l’assiduité via les vues d’enregistrement Adobe Connect](integration-admin/feature-summary/track-attendance-through-adobe-connect.md)
+  * [Prise en charge d’Agent2Agent pour ALM](integration-admin/feature-summary/a2a-support.md)
   * Connecteurs Learning Manager {#connectors}
     * [Présentation des connecteurs](integration-admin/feature-summary/connectors.md)
     * [CONNECTEUR ADFS](integration-admin/feature-summary/adfs-connector.md)
@@ -202,7 +203,7 @@ ht-degree: 31%
     * [Webhooks](/help/migrated/integration-admin/feature-summary/webhooks.md)
     * [Guide d’utilisation des webhooks](/help/migrated/integration-admin/feature-summary/webhooks-usage-guide.md)
     * [Événements de webhook pour les modifications d’instance LO par les instructeurs](/help/migrated/integration-admin/feature-summary/webhook-instructor-edits.md)
-    * [Suivi de l’achèvement de Go1 avec webhooks](/help/migrated/integration-admin/feature-summary/go1-webhooks.md)
+    * Suivi de l’achèvement de [Go1 avec webhooks](/help/migrated/integration-admin/feature-summary/go1-webhooks.md)
   * [Credly](integration-admin/feature-summary/credly-integration.md)
   * [Interopérabilité des outils d’apprentissage](/help/migrated/integration-admin/feature-summary/learning-tools-interoperability.md)
   * [Liens profonds LTI](/help/migrated/integration-admin/feature-summary/lti-deep-links.md)
