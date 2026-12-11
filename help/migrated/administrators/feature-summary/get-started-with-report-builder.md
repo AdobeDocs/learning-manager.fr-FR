@@ -6,10 +6,8 @@ contentowner: mmanuel
 source-git-commit: 8823a5481bc3b34266f7ec36a8f3c26cb923e1ce
 workflow-type: tm+mt
 source-wordcount: '3332'
-ht-degree: 1%
-
+ht-degree: 3%
 ---
-
 
 # Prise en main de Report Builder
 
@@ -23,7 +21,7 @@ Les modèles sont des configurations de rapport prêtes à l’emploi fournies p
 
 ## Catalogue de modèles
 
-### Relevé de notes de l’utilisateur
+### Transcript d’apprentissage de l’utilisateur
 
 **Catégorie :** Transcriptions, Achèvement Et Suivi De La Progression
 
@@ -39,7 +37,7 @@ Les modèles sont des configurations de rapport prêtes à l’emploi fournies p
 
 **Filtres appliqués :** date d&#39;inscription au cours de l&#39;année précédente ; catalogue = catalogue par défaut
 
-### Résumé de la progression de l’élève
+### Résumé de la progression des élèves
 
 **Catégorie :** Transcriptions, Achèvement Et Suivi De La Progression
 
@@ -95,7 +93,7 @@ Les modèles sont des configurations de rapport prêtes à l’emploi fournies p
 
 **Agrégats :** max. à la date d&#39;inscription (date de la dernière inscription), max. à la date d&#39;achèvement (date de la dernière inscription)
 
-### Adoption d’un nouvel élève
+### Ajout de nouveaux élèves
 
 **Catégorie :** Engagement des élèves et utilisation de la plateforme
 
@@ -139,7 +137,7 @@ Les modèles sont des configurations de rapport prêtes à l’emploi fournies p
 
 **Agrégats :** nombre unique sur l&#39;ID utilisateur (élèves actifs), nombre unique sur l&#39;ID d&#39;objet d&#39;apprentissage (nombre total de cours uniques consultés), nombre si état = Terminé (inscriptions terminées), somme du temps passé (temps total passé)
 
-### Apprentissage par emplacement
+### Apprentissage par zone géographique
 
 **Catégorie :** Utilisateurs, groupes et structure de l’organisation
 
@@ -159,7 +157,7 @@ Les modèles sont des configurations de rapport prêtes à l’emploi fournies p
 
 **Agrégats :** nombre unique sur l&#39;ID utilisateur (élèves actifs), nombre unique sur l&#39;ID d&#39;objet d&#39;apprentissage (nombre total de cours uniques consultés), nombre si état = Terminé (inscriptions terminées), somme du temps passé (temps total passé)
 
-### Formation par le responsable
+### Apprentissage par le responsable
 
 **Catégorie :** Utilisateurs, groupes et structure de l’organisation
 
@@ -183,7 +181,7 @@ Les modèles sont des configurations de rapport prêtes à l’emploi fournies p
 >
 >Ce modèle utilise le jeu de données Groupe d’utilisateurs (équipe), qui capture la hiérarchie complète de l’équipe sous chaque responsable. Aucun filtre de groupe d’utilisateurs supplémentaire n’est nécessaire.
 
-### Résumé de l’inscription
+### Résumé des inscriptions
 
 **Catégorie :** Transcriptions, Achèvement Et Suivi De La Progression
 
@@ -203,7 +201,7 @@ Les modèles sont des configurations de rapport prêtes à l’emploi fournies p
 
 **Agrégats :** nombre unique sur l&#39;ID utilisateur (nombre total d&#39;élèves inscrits), nombre si état = Terminé, nombre si état = En cours, nombre si état = Non commencé
 
-### Analyse de la tendance des inscriptions
+### Analyse des tendances d’inscription
 
 **Catégorie :** Transcriptions, Achèvement Et Suivi De La Progression
 
@@ -223,7 +221,7 @@ Les modèles sont des configurations de rapport prêtes à l’emploi fournies p
 
 **Agrégats :** nombre unique sur l&#39;ID utilisateur (nombre total d&#39;élèves inscrits), nombre si état = Terminé (inscriptions terminées)
 
-### Rapport d’achèvement du cours
+### Rapport sur l’achèvement des cours
 
 **Catégorie :** Transcriptions, Achèvement Et Suivi De La Progression
 
@@ -289,7 +287,7 @@ Les modèles sont des configurations de rapport prêtes à l’emploi fournies p
 
 **Remarque :** la durée (la longueur de cours prévue) est incluse dans l&#39;option Regrouper par afin qu&#39;elle apparaisse sur la même ligne que le temps réel passé, ce qui permet une comparaison directe sans champ calculé. Un écart important entre le temps min et max passé suggère des expériences d’apprentissage incohérentes.
 
-### Affectations d’apprentissage en retard
+### Tâches d’apprentissage en retard
 
 **Catégorie :** Conformité et certification
 
@@ -329,26 +327,26 @@ Les modèles sont des configurations de rapport prêtes à l’emploi fournies p
 
 **Aucun groupe par appliqué** Tous les statuts inclus (terminé, en cours, non commencé, en retard), donnant une image complète de la conformité.
 
-**Remarque :** le filtrage sur « La date limite d&#39;achèvement n&#39;est pas vide » est la logique clé qui identifie systématiquement la formation obligatoire pour tous les types de cours, quelle que soit la configuration du statut obligatoire.
+**Remarque :** le Filtrage sur « L&#39;échéance de l&#39;accomplissement n&#39;est pas vide » est la logique essentielle qui identifie systématiquement la formation obligatoire pour tous les types de cours, quelle que soit la configuration du statut obligatoire.
 
 ## Référence rapide de modèle
 
 | **#** | **Nom du modèle** | **Catégorie** | **Enseignement interne** | **Éducation externe (client/partenaire)** |
 |--------|------------------------------|-------------------------------------|------------------|-------------------------------------|
-| 1 | Relevé de notes de l’utilisateur | Transcriptions, achèvement et progression | ✓ | ✓ |
-| 2 | Résumé de la progression de l’élève | Transcriptions, achèvement et progression | ✓ | ✓ |
+| 1 | Transcript d’apprentissage de l’utilisateur | Transcriptions, achèvement et progression | ✓ | ✓ |
+| 2 | Résumé de la progression des élèves | Transcriptions, achèvement et progression | ✓ | ✓ |
 | 3 | Tableau de bord des élèves actifs | Engagement de l’élève et utilisation de la plateforme | ✓ | ✓ |
 | 4 | Rapport sur les élèves inactifs | Engagement de l’élève et utilisation de la plateforme | ✓ | ✓ |
-| 5 | Adoption d’un nouvel élève | Engagement de l’élève et utilisation de la plateforme | ✓ | ✓ |
+| 5 | Ajout de nouveaux élèves | Engagement de l’élève et utilisation de la plateforme | ✓ | ✓ |
 | 6 | Apprentissage par groupe d’utilisateurs | Utilisateurs, groupes et structure de l’organisation | ✓ | ✓ |
-| 7 | Apprentissage par emplacement | Utilisateurs, groupes et structure de l’organisation | ✓ | ✓ |
-| 8 | Formation par le responsable | Utilisateurs, groupes et structure de l’organisation | ✓ | ✗ |
-| 9 | Résumé de l’inscription | Transcriptions, achèvement et progression | ✓ | ✓ |
-| 10 | Analyse de la tendance des inscriptions | Transcriptions, achèvement et progression | ✓ | ✓ |
-| 11 | Rapport d’achèvement du cours | Transcriptions, achèvement et progression | ✓ | ✓ |
+| 7 | Apprentissage par zone géographique | Utilisateurs, groupes et structure de l’organisation | ✓ | ✓ |
+| 8 | Apprentissage par le responsable | Utilisateurs, groupes et structure de l’organisation | ✓ | ✗ |
+| 9 | Résumé des inscriptions | Transcriptions, achèvement et progression | ✓ | ✓ |
+| 10 | Analyse des tendances d’inscription | Transcriptions, achèvement et progression | ✓ | ✓ |
+| 11 | Rapport sur l’achèvement des cours | Transcriptions, achèvement et progression | ✓ | ✓ |
 | 12 | Tableau de bord Tendance d&#39;achèvement | Transcriptions, achèvement et progression | ✓ | ✓ |
 | 13 | Délai d’achèvement | Transcriptions, achèvement et progression | ✓ | ✓ |
-| 14 | Affectations d’apprentissage en retard | Conformité et certification | ✓ | ✓ |
+| 14 | Tâches d’apprentissage en retard | Conformité et certification | ✓ | ✓ |
 | 15 | Statut de formation obligatoire | Conformité et certification | ✓ | ✗ |
 
 ## Utilisation d’un modèle de Report Builder
