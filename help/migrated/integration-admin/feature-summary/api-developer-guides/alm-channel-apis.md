@@ -1637,7 +1637,7 @@ Non. Envoyez un objet JSON plat avec du texte de niveau supérieur, en utilisant
 Pas avec cette opération de canal. Il récupère un nombre fixe de 20 premiers commentaires au décalage 0 et n’expose aucun paramètre de pagination ou de tri. Utilisez la section Démarrer la discussion de la vidéo de l&#39;élève pour confirmer un commentaire en dehors de ce premier résultat ; ne déduisez pas qu&#39;il n&#39;a pas été publié.
 
 **Pourquoi la page[limit]=20 échoue-t-elle lorsque la limite de canaux prend en charge 500 ?**
-Ces points de terminaison utilisent une limite simple et non une limite de page[1}. ]Le nom de la page [...] ne contrôle pas la page et peut déclencher une erreur de dépassement de la limite de pages distincte. Supprimez-le et envoyez limit=20 ou une autre valeur normale prise en charge.
+Ces points de terminaison utilisent une limite simple et non une limite de page[1&rbrace;. ]Le nom de la page [...] ne contrôle pas la page et peut déclencher une erreur de dépassement de la limite de pages distincte. Supprimez-le et envoyez limit=20 ou une autre valeur normale prise en charge.
 
 **Puis-je demander uniquement des canaux abonnés ou uniquement des enregistrements aimés avec un filtre ?**
 Il n’existe aucun filtre pris en charge pour ces vues. Build Subscribed from channel isSubscribed values and Liked en comparant meta.likedPostId aux attributs d’enregistrement disponibles. La liste d’ID liés est plus large que les enregistrements de canal et ne constitue pas une vérification d’autorisation.
