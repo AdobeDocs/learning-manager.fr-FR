@@ -3,7 +3,7 @@ description: Découvrez comment les auteurs créent un parcours d’apprentissag
 jcr-language: en_us
 title: Interface utilisateur de création de programme d’apprentissage
 exl-id: 5b957eb9-c1ed-4d9a-adee-a886f96977dc
-source-git-commit: 50de25139d7095c930f785bcb8fb6ac2c0b68774
+source-git-commit: bd2dd26307914a7e3317c8e8ba859a8a3d40503d
 workflow-type: tm+mt
 source-wordcount: '581'
 ht-degree: 0%
@@ -38,7 +38,7 @@ Un auteur peut créer un parcours d’apprentissage que les élèves peuvent sui
 
    >[!NOTE]
    >
-   > À tout moment avant d&#39;enregistrer, vous pouvez ajouter une nouvelle langue en sélectionnant l&#39;onglet **Ajouter une nouvelle langue**, en sélectionnant une langue dans la liste, puis en sélectionnant **Enregistrer**. L&#39;anglais est la langue par défaut.
+   >À tout moment avant d&#39;enregistrer, vous pouvez ajouter une nouvelle langue en sélectionnant l&#39;onglet **Ajouter une nouvelle langue**, en sélectionnant une langue dans la liste, puis en sélectionnant **Enregistrer**. L&#39;anglais est la langue par défaut.
 
    ![](assets/lp_auth2.png)
 

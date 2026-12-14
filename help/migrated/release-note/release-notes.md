@@ -7,9 +7,9 @@ exl-id: ae9251b6-5326-42c2-881e-2ab3393d9e17
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: 20a0924f2fb9abe907806aae75fc4da118c33c84
+source-git-commit: 3c6d3dec8801036d695bd80f9d862fbc79213b65
 workflow-type: tm+mt
-source-wordcount: '40487'
+source-wordcount: '40498'
 ht-degree: 55%
 ---
 # Notes de mise à jour de Adobe Learning Manager
@@ -161,9 +161,9 @@ Le connecteur Training Data Access (TDA), précédemment disponible pour les adm
 
 **Interface Live Hub et lecteur d&#39;enregistrement localisés** : Live Hub affiche désormais son interface dans la langue sélectionnée pour Adobe Learning Manager, prenant en charge les mêmes 18 langues. Le lecteur d’enregistrement est localisé en fonction de la langue du cours.
 
-**Informations de badge pour les cours et les parcours d’apprentissage :** lorsque les auteurs ajoutent un cours ou un parcours d’apprentissage, la fenêtre répertorie les cours et parcours d’apprentissage existants avec les informations de badge, l’état de la publication et le format du cours.
+**Informations sur les mosaïques pour les cours et les parcours d’apprentissage :** lorsque les auteurs ajoutent un cours ou un parcours d’apprentissage, la fenêtre répertorie les cours et parcours d’apprentissage existants avec des informations sur les mosaïques, l’état de la publication et le format du cours tel que libre, virtuel, en salle de classe ou fusionné.
 
-[En savoir plus](/help/migrated/authors/feature-summary/create-learning-path.md)
+[En savoir plus](/help/migrated/authors/feature-summary/create-learning-path.md) Voir étape 24.
 
 **URL de page non connectée pour les profils d’auto-inscription :** chaque profil d’auto-inscription peut avoir sa propre URL de menu non connectée partageable, intégrée à Experience Builder. Les utilisateurs qui sélectionnent **S&#39;abonner** à partir de cette URL sont ajoutés au profil auquel ils appartiennent.
 
