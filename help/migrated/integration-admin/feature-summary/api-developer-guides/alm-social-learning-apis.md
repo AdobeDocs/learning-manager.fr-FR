@@ -6568,7 +6568,7 @@ L’administrateur d’intégration gère les autorisations et les autorisations
 
 ## Ressources supplémentaires
 
-- [Manuel du développeur](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual)
-- [Paramètres et modération de l’apprentissage par les réseaux sociaux de l’administrateur](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/social-learning-configurations-as-an-admin)
-- [Expérience d’apprentissage par les réseaux sociaux](https://experienceleague.adobe.com/en/docs/learning-manager/using/learner/social-learning-web-user)
+- [Manuel du développeur](https://experienceleague.adobe.com/fr/docs/learning-manager/using/integration/developer-manual)
+- [Paramètres et modération de l’apprentissage par les réseaux sociaux de l’administrateur](https://experienceleague.adobe.com/fr/docs/learning-manager/using/admin/social-learning-configurations-as-an-admin)
+- [Expérience d’apprentissage par les réseaux sociaux](https://experienceleague.adobe.com/fr/docs/learning-manager/using/learner/social-learning-web-user)
 - [Choisissez la référence API compte-région](#api-reference)

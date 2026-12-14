@@ -134,7 +134,7 @@ Les portées OAuth sont des attributions d’applications, pas des rôles de com
 5. Avant de modifier un groupe existant, vérifiez son état actuel, son caractère modifiable, ses inclusions directes et son appartenance héritée. Il n&#39;est pas nécessaire d&#39;inclure directement un utilisateur figurant dans la liste des membres en vigueur.
 6. Si un répertoire, une intégration de RH, une importation CSV ou tout autre processus administrateur contrôle les attributs utilisateur, coordonnez les modifications avec ce propriétaire. Les modifications apportées aux attributs peuvent affecter les groupes générés automatiquement et les groupes qui en dépendent.
 
-Lisez [Groupes d&#39;utilisateurs dans Adobe Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/user-management/user-group) pour connaître les workflows d&#39;inclusion et d&#39;exclusion pris en charge par l&#39;interface utilisateur.
+Lisez [Groupes d&#39;utilisateurs dans Adobe Learning Manager](https://experienceleague.adobe.com/fr/docs/learning-manager/using/admin/user-management/user-group) pour connaître les workflows d&#39;inclusion et d&#39;exclusion pris en charge par l&#39;interface utilisateur.
 
 ### Enregistrement de l’application
 
@@ -1703,11 +1703,11 @@ Un auteur ne remplace pas les autorisations de groupe ni les autorisations OAuth
 | [Référence de l’API Swagger UE](https://learningmanagereu.adobe.com/docs/primeapi/v2/) | Point d&#39;entrée régional de référence pour un compte de l&#39;UE |
 | [Référence API APAC Swagger](https://learningmanagerapac.adobe.com/docs/primeapi/v2/) | Point d’entrée de référence régional pour un compte APAC |
 | [Référence de l’API France Swagger](https://learningmanagerfr.adobe.com/docs/primeapi/v2/) | Point d&#39;entrée régional de référence pour un compte France |
-| [Manuel du développeur Adobe Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual) | Enregistrement d’applications OAuth et concepts généraux d’API v2 |
-| [Groupes d’utilisateurs dans Adobe Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/user-management/user-group) | Configuration du groupe d’administrateurs, règles d’inclusion/exclusion, modification, membres et suppression |
-| [Catalogues](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/catalogs) | Configuration, activation et partage de catalogue |
-| [Annonces](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/announcements) | Audiences des recommandations et publication/programmation |
-| [API publiques asynchrones pour l’appartenance à un groupe d’utilisateurs](https://experienceleague.adobe.com/en/docs/learning-manager/using/api-changes/api-changes-alm#asynchronous-public-apis-for-user-group-membership) | Recommandations relatives aux requêtes asynchrones publiques et aux corrélations |
-| [Webhooks pour l’ajout et la suppression d’appartenances à un groupe d’utilisateurs](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/webhooks/webhooks#webhooks-for-adding-and-removing-user-group-membership) | Événements d’achèvement, exemples de rappel et configuration de l’administrateur d’intégration |
+| [Manuel du développeur Adobe Learning Manager](https://experienceleague.adobe.com/fr/docs/learning-manager/using/integration/developer-manual) | Enregistrement d’applications OAuth et concepts généraux d’API v2 |
+| [Groupes d’utilisateurs dans Adobe Learning Manager](https://experienceleague.adobe.com/fr/docs/learning-manager/using/admin/user-management/user-group) | Configuration du groupe d’administrateurs, règles d’inclusion/exclusion, modification, membres et suppression |
+| [Catalogues](https://experienceleague.adobe.com/fr/docs/learning-manager/using/admin/catalogs) | Configuration, activation et partage de catalogue |
+| [Annonces](https://experienceleague.adobe.com/fr/docs/learning-manager/using/admin/announcements) | Audiences des recommandations et publication/programmation |
+| [API publiques asynchrones pour l’appartenance à un groupe d’utilisateurs](https://experienceleague.adobe.com/fr/docs/learning-manager/using/api-changes/api-changes-alm#asynchronous-public-apis-for-user-group-membership) | Recommandations relatives aux requêtes asynchrones publiques et aux corrélations |
+| [Webhooks pour l’ajout et la suppression d’appartenances à un groupe d’utilisateurs](https://experienceleague.adobe.com/fr/docs/learning-manager/using/integration/webhooks/webhooks#webhooks-for-adding-and-removing-user-group-membership) | Événements d’achèvement, exemples de rappel et configuration de l’administrateur d’intégration |
 
 Utilisez l’hôte régional attribué au compte pour les demandes d’autorisation et d’API. Biffez les jetons et les informations personnelles avant de partager les enregistrements Demander une URL, Courber, Réponses ou webhook. Tester les modifications avec des enregistrements d&#39;essais approuvés avant utilisation en production.

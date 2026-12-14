@@ -1411,11 +1411,11 @@ L&#39;API signale les enregistrements manquants en HTTP 400 avec `code` `OBJECT_
 
 Continuez à développer votre intégration avec ces ressources Adobe Learning Manager :
 
-- [Manuel du développeur : authentification, modèles d’API, paramètres et exemples](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual).
+- [Manuel du développeur : authentification, modèles d’API, paramètres et exemples](https://experienceleague.adobe.com/fr/docs/learning-manager/using/integration/developer-manual).
 - [Référence de l’API Swagger par zone géographique](#test-in-the-swagger-api-reference). Sélectionnez le rôle correspondant à votre application.
-- [Créer et modifier des compétences et des niveaux](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/skills-levels).
-- [Compétences et niveaux pour les élèves](https://experienceleague.adobe.com/en/docs/learning-manager/using/learner/skills-levels).
-- [Importer des compétences à partir de sources externes](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/import-skills-external-sources).
-- [Impossible d&#39;acquérir une compétence après avoir suivi un cours](https://experienceleague.adobe.com/en/docs/learning-manager/using/knowledge-base/skill-not-achieved).
+- [Créer et modifier des compétences et des niveaux](https://experienceleague.adobe.com/fr/docs/learning-manager/using/admin/skills-levels).
+- [Compétences et niveaux pour les élèves](https://experienceleague.adobe.com/fr/docs/learning-manager/using/learner/skills-levels).
+- [Importer des compétences à partir de sources externes](https://experienceleague.adobe.com/fr/docs/learning-manager/using/admin/import-skills-external-sources).
+- [Impossible d&#39;acquérir une compétence après avoir suivi un cours](https://experienceleague.adobe.com/fr/docs/learning-manager/using/knowledge-base/skill-not-achieved).
 
 En cas d’erreur persistante, contactez l’assistance Adobe Learning Manager en précisant le point de terminaison, les ID de compte et d’enregistrement concernés, l’état de la réponse et les détails de l’erreur expurgée. N’incluez jamais de jetons d’accès ou de secrets client.

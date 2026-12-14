@@ -3708,11 +3708,11 @@ Non. Cela renvoie les associations de compte, et non la preuve d’identité ou 
 
 Continuez à développer votre intégration avec ces ressources Adobe Learning Manager :
 
-- [Manuel du développeur : authentification, modèles d’API, paramètres et exemples](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual).
+- [Manuel du développeur : authentification, modèles d’API, paramètres et exemples](https://experienceleague.adobe.com/fr/docs/learning-manager/using/integration/developer-manual).
 - [Référence de l’API Swagger par zone géographique](#test-in-the-swagger-api-reference). Sélectionnez le rôle correspondant à votre application.
-- [Ajouter et gérer des utilisateurs](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/user-management/add-users-user-groups).
-- [Configurer les catalogues et le partage](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/catalogs).
-- [Créer des cours et configurer des instances](https://experienceleague.adobe.com/en/docs/learning-manager/using/authors/courses).
-- [Configurez la ludification](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/gamification).
+- [Ajouter et gérer des utilisateurs](https://experienceleague.adobe.com/fr/docs/learning-manager/using/admin/user-management/add-users-user-groups).
+- [Configurer les catalogues et le partage](https://experienceleague.adobe.com/fr/docs/learning-manager/using/admin/catalogs).
+- [Créer des cours et configurer des instances](https://experienceleague.adobe.com/fr/docs/learning-manager/using/authors/courses).
+- [Configurez la ludification](https://experienceleague.adobe.com/fr/docs/learning-manager/using/admin/gamification).
 
 En cas d’erreur persistante, contactez l’assistance Adobe Learning Manager en précisant le point de terminaison, les ID de compte/d’enregistrement concernés, l’état de la réponse et les détails de l’erreur expurgée. N’incluez jamais de jetons d’accès ou de secrets client.

@@ -127,7 +127,7 @@ Chaque opération publie un taux pris en charge de **15 demandes par minute**. L
 
 ### Configuration de l’expérience de recommandation
 
-Suivez [Recommendations dans Adobe Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/introduction/recommendations-adobe-learning-manager) pour le workflow de configuration du compte.
+Suivez [Recommendations dans Adobe Learning Manager](https://experienceleague.adobe.com/fr/docs/learning-manager/using/introduction/recommendations-adobe-learning-manager) pour le workflow de configuration du compte.
 
 1. **Administrateur :** ouvrez Recommendations dans l&#39;application d&#39;administration. Le cas échéant, utilisez le workflow Mettre à niveau et poursuivre, puis configurez les critères de produit, de rôle et de niveau requis par le compte.
 2. **Administrateur :** ajoutez les valeurs de critères prévues et vérifiez leur statut actif. La configuration de produit documentée commence par au moins deux produits. Ceci est différent de l’exigence du POST de l’élève d’au moins un choix par famille activée ; suivez le workflow de configuration des critères de rôle du compte pour les valeurs de rôle.
@@ -2012,9 +2012,9 @@ Gérez l’état de réussite répertorié pour l’opération dans ce guide : l
 
 | Ressource | Ce qu’il couvre |
 | --- | --- |
-| [Manuel du développeur Adobe Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual) | Inscription d’applications, autorisations OAuth, conventions d’API et workflows généraux des développeurs |
-| [Recommendations dans Adobe Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/introduction/recommendations-adobe-learning-manager) | Configuration de l’administrateur, préparation des données, mise en ligne, mappages d’auteurs et workflows de recommandations des élèves |
-| [Présentation des recommandations basées sur l&#39;IA](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/ai-based-recommendations) | Contexte de l’expérience de recommandation de l’IA ; utilisez la configuration de compte appropriée pour les workflows basés sur des critères dans ce guide |
+| [Manuel du développeur Adobe Learning Manager](https://experienceleague.adobe.com/fr/docs/learning-manager/using/integration/developer-manual) | Inscription d’applications, autorisations OAuth, conventions d’API et workflows généraux des développeurs |
+| [Recommendations dans Adobe Learning Manager](https://experienceleague.adobe.com/fr/docs/learning-manager/using/introduction/recommendations-adobe-learning-manager) | Configuration de l’administrateur, préparation des données, mise en ligne, mappages d’auteurs et workflows de recommandations des élèves |
+| [Présentation des recommandations basées sur l&#39;IA](https://experienceleague.adobe.com/fr/docs/learning-manager/using/admin/ai-based-recommendations) | Contexte de l’expérience de recommandation de l’IA ; utilisez la configuration de compte appropriée pour les workflows basés sur des critères dans ce guide |
 | [Référence API Swagger américaine](https://learningmanager.adobe.com/docs/primeapi/v2/) | Choisissez Élève pour ces huit opérations ; utilisez l’hôte américain uniquement pour un compte attribué à cette région |
 | [Référence de l’API Swagger UE](https://learningmanagereu.adobe.com/docs/primeapi/v2/) | Sélecteur de rôle régional et référence de point de terminaison pour un compte UE |
 | [Référence API APAC Swagger](https://learningmanagerapac.adobe.com/docs/primeapi/v2/) | Sélecteur de rôle régional et référence de point de terminaison pour un compte APAC |

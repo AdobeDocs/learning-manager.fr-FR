@@ -1404,9 +1404,9 @@ Non. Un ID de profil numérique sans appartenance correspondante peut produire u
 
 ## Ressources supplémentaires
 
-- [Manuel du développeur Adobe Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual)
-- [Ajouter et gérer des utilisateurs, y compris des profils d’inscription externes](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/user-management/add-users-user-groups)
-- [Résoudre les conflits d&#39;inscription d&#39;utilisateurs externes](https://experienceleague.adobe.com/en/docs/learning-manager/using/knowledge-base/register-issue-external-user)
+- [Manuel du développeur Adobe Learning Manager](https://experienceleague.adobe.com/fr/docs/learning-manager/using/integration/developer-manual)
+- [Ajouter et gérer des utilisateurs, y compris des profils d’inscription externes](https://experienceleague.adobe.com/fr/docs/learning-manager/using/admin/user-management/add-users-user-groups)
+- [Résoudre les conflits d&#39;inscription d&#39;utilisateurs externes](https://experienceleague.adobe.com/fr/docs/learning-manager/using/knowledge-base/register-issue-external-user)
 - [Choisissez votre référence API Swagger régionale et testez une opération](#test-in-the-swagger-api-reference)
 
 Utilisez les paramètres utilisateur externe de l’administrateur pour les tâches de profil et d’abonnement, ainsi que les paramètres d’application de l’administrateur d’intégration pour les octrois et les jetons OAuth. Utilisez la référence API utilisateur distincte pour les opérations de gestion des utilisateurs supplémentaires ; ne supposez pas que ces points de terminaison de profil héritent de leurs paramètres ou autorisations.

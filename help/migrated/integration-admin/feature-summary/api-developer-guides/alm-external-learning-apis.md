@@ -1433,7 +1433,7 @@ Non. Inspect affiche le titre réel, le code/errorId et source.info. Certains é
 ## &#x200B;17. Ressources supplémentaires
 
 - [Choisissez la référence API Swagger États-Unis, UE ou APAC](#test-in-the-swagger-api-reference).
-- [Manuel du développeur Adobe Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual).
-- [Guide de l&#39;utilisateur Adobe Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/user-guide).
+- [Manuel du développeur Adobe Learning Manager](https://experienceleague.adobe.com/fr/docs/learning-manager/using/integration/developer-manual).
+- [Guide de l&#39;utilisateur Adobe Learning Manager](https://experienceleague.adobe.com/fr/docs/learning-manager/using/user-guide).
 
 Utilisez la référence régionale pour l’hôte affecté au compte. Sélectionnez Rôle pour modifier la vue API et non les autorisations de l’application. Conservez les jetons et les données personnelles en dehors des exemples de requête, d’URL, de boucle et de réponse partagés.

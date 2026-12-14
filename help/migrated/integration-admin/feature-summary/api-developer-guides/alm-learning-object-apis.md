@@ -4719,17 +4719,17 @@ Non. Ils sont fictifs. Découvrez de vrais ID de compte via les points de termin
 - [Référence de l’API EU Swagger](https://learningmanagereu.adobe.com/docs/primeapi/v2/)
 - [Référence API APAC Swagger](https://learningmanagerapac.adobe.com/docs/primeapi/v2/)
 - [Référence de l’API France Swagger](https://learningmanagerfr.adobe.com/docs/primeapi/v2/)
-- [Manuel du développeur d’applications](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual)
+- [Manuel du développeur d’applications](https://experienceleague.adobe.com/fr/docs/learning-manager/using/integration/developer-manual)
 
 Utilisez l’hôte régional attribué au compte pour les demandes d’autorisation et d’API. Sélectionnez le rôle requis dans la référence et consultez les valeurs exactes d&#39;opération, de modèle et autorisées avant d&#39;ajouter un nouveau workflow.
 
 ### Configuration du produit et expérience de l’élève
 
-- [Création, modification et publication de cours](https://experienceleague.adobe.com/en/docs/learning-manager/using/authors/courses)
-- [Créer des instances de cours, inscrire des élèves et configurer les commentaires](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/courses)
-- [Création et gestion des certifications](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/certifications)
-- [Gestion des catalogues et du partage](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/catalogs)
-- [Cours des élèves, changement d’instance et évaluations](https://experienceleague.adobe.com/en/docs/learning-manager/using/learner/courses)
-- [Configuration de formulaires de retour d&#39;informations L1 réutilisables](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/l1-feedback-form)
+- [Création, modification et publication de cours](https://experienceleague.adobe.com/fr/docs/learning-manager/using/authors/courses)
+- [Créer des instances de cours, inscrire des élèves et configurer les commentaires](https://experienceleague.adobe.com/fr/docs/learning-manager/using/admin/courses)
+- [Création et gestion des certifications](https://experienceleague.adobe.com/fr/docs/learning-manager/using/admin/certifications)
+- [Gestion des catalogues et du partage](https://experienceleague.adobe.com/fr/docs/learning-manager/using/admin/catalogs)
+- [Cours des élèves, changement d’instance et évaluations](https://experienceleague.adobe.com/fr/docs/learning-manager/using/learner/courses)
+- [Configuration de formulaires de retour d&#39;informations L1 réutilisables](https://experienceleague.adobe.com/fr/docs/learning-manager/using/admin/l1-feedback-form)
 
 Ces pages produit décrivent la configuration de l’interface utilisateur et les expériences prises en charge. Ils n’ajoutent pas de méthodes, d’autorisations, de champs inscriptibles ni de paramètres de requête à une opération d’API. Utilisez les règles de requête spécifiques au point de terminaison et au rôle de ce guide lorsque vous connectez ces expériences à votre application.
